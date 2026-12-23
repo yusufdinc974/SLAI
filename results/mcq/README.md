@@ -32,4 +32,24 @@ Qwen3-8B 4-bit, size_1000_overlap_100, 2.267 pasaj, soru ve şıklarla arama, il
 
 Hybrid + Reranker, Hybrid'e göre 19 yanlışı düzeltti ve 15 doğruyu kaybetti (net +4). No RAG karşısında 25 kazanım, 18 kayıp var (net +7). İki yönlü kesin McNemar testinde sırasıyla p=0,608 ve p=0,360. Tekrarlanan soru kökleri bağımsızlık varsayımını zayıflatıyor. Bu keşif deneyi kalıcı üstünlük göstermiyor.
 
-comparison.csv içinde rerank_vs_hybrid sütununda +1 kazanım, -1 kayıp, 0 değişmeyen doğruluk anlamına gelir. Yedi yöntem de aynı 39 soruyu kaçırdı. Hybrid + Reranker 64 kez A, 17 kez B seçti. Anahtarda 35 A ve 39 B var. Şık sırasının etkisi için dengeli rotasyon deneyi önerilir.
+comparison.csv içinde rerank_vs_hybrid sütununda +1 kazanım, -1 kayıp, 0 değişmeyen doğruluk anlamına gelir. Yedi yöntem de aynı 39 soruyu kaçırdı. Hybrid + Reranker 64 kez A, 17 kez B seçti. Anahtarda 35 A ve 39 B var. V3 bu olası konum etkisini inceliyor.
+
+
+## V3 · Teslim özeti
+
+150 çoktan seçmeli İSG sorusunda en yüksek doğruluk %56 (84/150) oldu. Hybrid arama ve yeniden sıralamayla seçilen üç pasaj sabit tutuldu. Qwen3-8B her soruyu dört farklı şık sırasıyla yanıtladı. Puanlar özgün seçeneklere geri eşlenip ortalandı. Tek sıralı yönteme göre 10 hata düzeldi, 9 doğru kaybedildi. Dört kat model çağrısıyla elde edilen net bir soruluk fark sınırlıdır. Bu nedenle uygulama için tek sıralı H3 önerilir.
+
+| Koşul | Doğru / 150 | Doğruluk |
+|---|---:|---:|
+| H3 · Hybrid + Reranker, 3 pasaj | 83 | %55,33 |
+| H5 · 5 pasaj | 79 | %52,67 |
+| H10 · 10 pasaj | 69 | %46,00 |
+| O3 · Şık başına ayrı arama, 3 pasaj | 81 | %54,00 |
+| H3_avg · H3, dört sıranın ortalaması | 84 | %56,00 |
+| O3_avg · O3, dört sıranın ortalaması | 71 | %47,33 |
+
+H3 tahminlerinin 150'si de V2 Hybrid + Reranker ile aynıydı. V2 kaynaksız model 76 doğru yanıt verdi. H3 bu sonucu 7 soruyla geçti. Pasaj sayısını 3'ten 10'a çıkarmak 14 doğru kaybettirdi. Şık sırası değiştiğinde H3 için 82, O3 için 68 soruda en az bir kez farklı seçenek seçildi. Sıraya duyarlılık, ortalamanın her yöntemde başarıyı artıracağını göstermiyor.
+
+**Sınırlılıklar.** Aynı sorular deney tasarımında tekrar kullanıldı ve yalnızca 20 farklı soru kökü vardı. Bu sonuçlar keşif amaçlıdır. Ara rapordaki 39 açık uçlu geliştirme sorusu farklı bir değerlendirmedir. Buradaki oranlardan açık uçlu test başarısı veya genellenebilir bir artış çıkarılamaz.
+
+[Özet tablo](v3/summary.csv) · [1.500 model çıktısı ve 300 ortalama kararı](v3/answers.jsonl)
