@@ -14,6 +14,22 @@ Qwen3-8B 4-bit, size_1000_overlap_100, 2.267 pasaj, soru ve şıklarla arama, il
 
 [Veri setinde](../../benchmark/benchmark_150_multiple_choice.json) 20 farklı soru kökü var. İnsan incelemesi için işaretli 5 soru hesaplamaya dahil. Sonuçlar açık uçlu ara proje puanlarıyla doğrudan karşılaştırılamaz.
 
-## V2 · Deney hazır, sonuç bekleniyor
+## V2 · Colab sonuçları
 
 [Colab defteri](../../SLAI_MCQ_150_v2.ipynb) yedi koşulda ilk token için A/B/C/D puanlarını karşılaştırır. Yeniden sıralamanın ve istemin etkisini V2 içinde ölçün. V1 serbest metin üretimi kullanır.
+
+[Ham tahminler](v2/answers.jsonl) · [Özet](v2/summary.csv) · [Soru bazında karşılaştırma](v2/comparison.csv)
+
+| Yöntem | Doğru / 150 | Doğruluk |
+|---|---:|---:|
+| No RAG | 76 | %50,67 |
+| BM25 | 69 | %46,00 |
+| Dense | 77 | %51,33 |
+| Hybrid | 79 | %52,67 |
+| Dense + Reranker | 78 | %52,00 |
+| Hybrid + Reranker | 83 | %55,33 |
+| Hybrid + alternatif istem | 72 | %48,00 |
+
+Hybrid + Reranker, Hybrid'e göre 19 yanlışı düzeltti ve 15 doğruyu kaybetti (net +4). No RAG karşısında 25 kazanım, 18 kayıp var (net +7). İki yönlü kesin McNemar testinde sırasıyla p=0,608 ve p=0,360. Tekrarlanan soru kökleri bağımsızlık varsayımını zayıflatıyor. Bu keşif deneyi kalıcı üstünlük göstermiyor.
+
+comparison.csv içinde rerank_vs_hybrid sütununda +1 kazanım, -1 kayıp, 0 değişmeyen doğruluk anlamına gelir. Yedi yöntem de aynı 39 soruyu kaçırdı. Hybrid + Reranker 64 kez A, 17 kez B seçti. Anahtarda 35 A ve 39 B var. Şık sırasının etkisi için dengeli rotasyon deneyi önerilir.
