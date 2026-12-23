@@ -19,16 +19,18 @@ def score(rows):
 
 dev = archive('answers_dev.jsonl')
 dev.sort(key=lambda r:r['question_id'])
-test = archive('answers_test.jsonl')
-dev.extend(map(json.loads,(root/'results/hybrid39/answers.jsonl').read_bytes().splitlines()))
-print('System | Frozen test | Development')
-for system in ['norag','bm25','dense','hybrid','hybrid_rerank_fixed5']:
-    print(system,*(score([r for r in rows if r['system']==system]) for rows in (test,dev)),sep=' | ')
+from frozen_results import compute as frozen
 from archived_metrics import compute
-extra = compute()
-print('Frozen retrieval | Hit@5 | Recall@5 | MRR@5 (95% intervals)')
-for name, metrics in extra['test_retrieval_n76'].items():
-    print(name, *[f'{v[0]:.3f} [{v[1]:.3f}, {v[2]:.3f}]' for v in metrics.values()], sep=' | ')
-print('Development citation accuracy (95% intervals)')
-for name, v in extra['dev_citation_n39'].items():
-    print(name, f'{100*v[0]:.1f}% [{100*v[1]:.1f}, {100*v[2]:.1f}]')
+extra=compute()
+results,_=frozen()
+dev.extend(map(json.loads,(root/'results/hybrid39/answers.jsonl').read_bytes().splitlines()))
+print('System | Frozen test | Development | Test gain vs no retrieval (pp)')
+for name,d in results.items():
+    a,l,h=d['accuracy']
+    delta=d.get('vs_norag',{}).get('delta')
+    print(name,f"{d['correct']}/76 {100*a:.1f}% [{100*l:.1f}, {100*h:.1f}]",
+          score([r for r in dev if r['system']==name]),
+          [round(100*x,1) for x in delta] if delta else 'baseline',sep=' | ')
+    for metric in ('hit','recall','mrr','citation'):
+        if metric in d:
+            print(metric,*(round(x,4) for x in d[metric]))

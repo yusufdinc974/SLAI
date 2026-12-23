@@ -45,6 +45,13 @@ def compute():
     def citation(r):
         m=re.search(r'Kaynak:(.*)',r['answer'],re.S)
         return int(any(keys[p] in gold[r['question_id']] for p in r['passage_ids'] if m and p in m[1]))
+    for r in map(json.loads,(ROOT/'results/frozen76/answers_test.jsonl').read_bytes().splitlines()):
+        i=r['question_id']
+        a=[keys[p] for p in r['passage_ids']]
+        assert len(a)==5 and citation(r)==r['citation']
+        assert len(set(a)&gold[i])/len(gold[i])==r['recall']
+        assert int(bool(set(a)&gold[i]))==r['hit']
+        assert next((1/j for j,k in enumerate(a,1) if k in gold[i]),0)==r['mrr']
     cit={}
     for method in [*out,'hybrid_rerank_fixed5']:
         selected={r['question_id']:r for r in rows if r['system']==method}

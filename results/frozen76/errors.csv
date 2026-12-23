@@ -1,0 +1,217 @@
+system,question_id,category
+norag,q04,E1 repetition loop / no usable answer
+norag,q05,E5 incomplete or too generic
+norag,q06,E5 incomplete or too generic
+norag,q07,E5 incomplete or too generic
+norag,q09,E5 incomplete or too generic
+norag,q10,E1 repetition loop / no usable answer
+norag,q11,E1 repetition loop / no usable answer
+norag,q12,E1 repetition loop / no usable answer
+norag,q14,E3 cites the wrong article
+norag,q16,E1 repetition loop / no usable answer
+norag,q18,E3 cites the wrong article
+norag,q19,E3 cites the wrong article
+norag,q20,E1 repetition loop / no usable answer
+norag,q22,E1 repetition loop / no usable answer
+norag,q23,E2 invented or wrong law / instrument number
+norag,q24,E1 repetition loop / no usable answer
+norag,q25,E4 wrong or missing number / rule
+norag,q26,E3 cites the wrong article
+norag,q29,E1 repetition loop / no usable answer
+norag,q30,E3 cites the wrong article
+norag,q31,E3 cites the wrong article
+norag,q32,E1 repetition loop / no usable answer
+norag,q34,E4 wrong or missing number / rule
+norag,q35,E3 cites the wrong article
+norag,q39,E1 repetition loop / no usable answer
+norag,q40,E2 invented or wrong law / instrument number
+norag,q41,E2 invented or wrong law / instrument number
+norag,q46,E3 cites the wrong article
+norag,q48,E5 incomplete or too generic
+norag,q50,E1 repetition loop / no usable answer
+norag,q51,E3 cites the wrong article
+norag,q52,E1 repetition loop / no usable answer
+norag,q57,E5 incomplete or too generic
+norag,q58,E2 invented or wrong law / instrument number
+norag,q63,E1 repetition loop / no usable answer
+norag,q65,E1 repetition loop / no usable answer
+norag,q66,E1 repetition loop / no usable answer
+norag,q68,E1 repetition loop / no usable answer
+norag,q69,E2 invented or wrong law / instrument number
+norag,q70,E3 cites the wrong article
+norag,q71,E2 invented or wrong law / instrument number
+norag,q73,E1 repetition loop / no usable answer
+norag,q74,E4 wrong or missing number / rule
+norag,q76,E2 invented or wrong law / instrument number
+norag,q81,E2 invented or wrong law / instrument number
+norag,q82,E3 cites the wrong article
+norag,q83,E4 wrong or missing number / rule
+norag,q84,E1 repetition loop / no usable answer
+norag,q85,E5 incomplete or too generic
+norag,q89,E1 repetition loop / no usable answer
+norag,q90,E3 cites the wrong article
+norag,q91,E3 cites the wrong article
+norag,q92,E1 repetition loop / no usable answer
+norag,q94,E1 repetition loop / no usable answer
+norag,q95,E4 wrong or missing number / rule
+norag,q98,E2 invented or wrong law / instrument number
+norag,q99,E1 repetition loop / no usable answer
+norag,q100,E1 repetition loop / no usable answer
+norag,q101,E1 repetition loop / no usable answer
+norag,q102,E2 invented or wrong law / instrument number
+norag,q104,E1 repetition loop / no usable answer
+norag,q106,E1 repetition loop / no usable answer
+norag,q109,E1 repetition loop / no usable answer
+norag,q111,E4 wrong or missing number / rule
+norag,q112,E1 repetition loop / no usable answer
+norag,q113,E1 repetition loop / no usable answer
+norag,q115,E4 wrong or missing number / rule
+norag,q119,E4 wrong or missing number / rule
+bm25,q04,E2 invented or wrong law / instrument number
+bm25,q06,E2 invented or wrong law / instrument number
+bm25,q09,E4 wrong or missing number / rule
+bm25,q14,E4 wrong or missing number / rule
+bm25,q16,E4 wrong or missing number / rule
+bm25,q24,E5 incomplete or too generic
+bm25,q25,E4 wrong or missing number / rule
+bm25,q26,E4 wrong or missing number / rule
+bm25,q29,E5 incomplete or too generic
+bm25,q30,E4 wrong or missing number / rule
+bm25,q32,E4 wrong or missing number / rule
+bm25,q34,E4 wrong or missing number / rule
+bm25,q40,E4 wrong or missing number / rule
+bm25,q50,E5 incomplete or too generic
+bm25,q52,E4 wrong or missing number / rule
+bm25,q55,E5 incomplete or too generic
+bm25,q58,E4 wrong or missing number / rule
+bm25,q60,E4 wrong or missing number / rule
+bm25,q63,E4 wrong or missing number / rule
+bm25,q65,E3 cites the wrong article
+bm25,q71,E4 wrong or missing number / rule
+bm25,q73,E4 wrong or missing number / rule
+bm25,q76,E4 wrong or missing number / rule
+bm25,q82,E4 wrong or missing number / rule
+bm25,q83,E4 wrong or missing number / rule
+bm25,q84,E4 wrong or missing number / rule
+bm25,q85,E3 cites the wrong article
+bm25,q87,E4 wrong or missing number / rule
+bm25,q94,E5 incomplete or too generic
+bm25,q95,E4 wrong or missing number / rule
+bm25,q98,E4 wrong or missing number / rule
+bm25,q102,E4 wrong or missing number / rule
+bm25,q104,E4 wrong or missing number / rule
+bm25,q106,E4 wrong or missing number / rule
+bm25,q113,E5 incomplete or too generic
+bm25,q115,E5 incomplete or too generic
+bm25,q116,E4 wrong or missing number / rule
+bm25,q119,E4 wrong or missing number / rule
+dense,q04,E4 wrong or missing number / rule
+dense,q05,E4 wrong or missing number / rule
+dense,q06,E2 invented or wrong law / instrument number
+dense,q10,E4 wrong or missing number / rule
+dense,q12,E5 incomplete or too generic
+dense,q16,E4 wrong or missing number / rule
+dense,q18,E4 wrong or missing number / rule
+dense,q25,E4 wrong or missing number / rule
+dense,q26,E4 wrong or missing number / rule
+dense,q29,E4 wrong or missing number / rule
+dense,q30,E4 wrong or missing number / rule
+dense,q31,E5 incomplete or too generic
+dense,q34,E4 wrong or missing number / rule
+dense,q40,E4 wrong or missing number / rule
+dense,q41,E5 incomplete or too generic
+dense,q44,E4 wrong or missing number / rule
+dense,q50,E4 wrong or missing number / rule
+dense,q52,E4 wrong or missing number / rule
+dense,q55,E4 wrong or missing number / rule
+dense,q58,E4 wrong or missing number / rule
+dense,q59,E4 wrong or missing number / rule
+dense,q60,E4 wrong or missing number / rule
+dense,q66,E4 wrong or missing number / rule
+dense,q69,E4 wrong or missing number / rule
+dense,q71,E4 wrong or missing number / rule
+dense,q73,E4 wrong or missing number / rule
+dense,q74,E1 repetition loop / no usable answer
+dense,q76,E4 wrong or missing number / rule
+dense,q83,E4 wrong or missing number / rule
+dense,q84,E4 wrong or missing number / rule
+dense,q85,E4 wrong or missing number / rule
+dense,q87,E4 wrong or missing number / rule
+dense,q89,E5 incomplete or too generic
+dense,q91,E4 wrong or missing number / rule
+dense,q92,E4 wrong or missing number / rule
+dense,q94,E5 incomplete or too generic
+dense,q95,E1 repetition loop / no usable answer
+dense,q99,E2 invented or wrong law / instrument number
+dense,q102,E5 incomplete or too generic
+dense,q111,E4 wrong or missing number / rule
+dense,q113,E5 incomplete or too generic
+dense,q119,E4 wrong or missing number / rule
+hybrid,q06,E4 wrong or missing number / rule
+hybrid,q09,E4 wrong or missing number / rule
+hybrid,q10,E5 incomplete or too generic
+hybrid,q12,E5 incomplete or too generic
+hybrid,q16,E4 wrong or missing number / rule
+hybrid,q18,E4 wrong or missing number / rule
+hybrid,q26,E4 wrong or missing number / rule
+hybrid,q29,E4 wrong or missing number / rule
+hybrid,q30,E4 wrong or missing number / rule
+hybrid,q31,E5 incomplete or too generic
+hybrid,q34,E4 wrong or missing number / rule
+hybrid,q41,E5 incomplete or too generic
+hybrid,q50,E5 incomplete or too generic
+hybrid,q52,E4 wrong or missing number / rule
+hybrid,q55,E4 wrong or missing number / rule
+hybrid,q58,E2 invented or wrong law / instrument number
+hybrid,q60,E4 wrong or missing number / rule
+hybrid,q71,E4 wrong or missing number / rule
+hybrid,q73,E4 wrong or missing number / rule
+hybrid,q74,E4 wrong or missing number / rule
+hybrid,q76,E4 wrong or missing number / rule
+hybrid,q82,E4 wrong or missing number / rule
+hybrid,q83,E4 wrong or missing number / rule
+hybrid,q87,E4 wrong or missing number / rule
+hybrid,q90,E4 wrong or missing number / rule
+hybrid,q92,E4 wrong or missing number / rule
+hybrid,q95,E1 repetition loop / no usable answer
+hybrid,q102,E4 wrong or missing number / rule
+hybrid,q104,E4 wrong or missing number / rule
+hybrid,q106,E4 wrong or missing number / rule
+hybrid,q111,E4 wrong or missing number / rule
+hybrid,q113,E5 incomplete or too generic
+hybrid,q119,E5 incomplete or too generic
+hybrid_rerank_fixed5,q04,E2 invented or wrong law / instrument number
+hybrid_rerank_fixed5,q06,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q09,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q10,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q12,E5 incomplete or too generic
+hybrid_rerank_fixed5,q16,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q18,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q25,E1 repetition loop / no usable answer
+hybrid_rerank_fixed5,q26,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q29,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q30,E3 cites the wrong article
+hybrid_rerank_fixed5,q34,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q41,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q50,E5 incomplete or too generic
+hybrid_rerank_fixed5,q52,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q55,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q58,E2 invented or wrong law / instrument number
+hybrid_rerank_fixed5,q60,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q65,E1 repetition loop / no usable answer
+hybrid_rerank_fixed5,q72,E5 incomplete or too generic
+hybrid_rerank_fixed5,q73,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q74,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q76,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q83,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q84,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q87,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q92,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q94,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q95,E1 repetition loop / no usable answer
+hybrid_rerank_fixed5,q102,E5 incomplete or too generic
+hybrid_rerank_fixed5,q104,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q106,E5 incomplete or too generic
+hybrid_rerank_fixed5,q111,E4 wrong or missing number / rule
+hybrid_rerank_fixed5,q113,E5 incomplete or too generic
+hybrid_rerank_fixed5,q119,E5 incomplete or too generic

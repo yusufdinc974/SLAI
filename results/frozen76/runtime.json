@@ -1,0 +1,13 @@
+{
+  "gpu": "Tesla T4",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.16.0"
+  },
+  "started": 1798042566.1558907,
+  "finished": 1798047622.5421643,
+  "unique_prompts": 299,
+  "n": 76
+}
