@@ -3,7 +3,13 @@ import json, subprocess, re, hashlib, random
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 def archive(path):
-    return subprocess.check_output(['git','show','361f466:'+path],cwd=ROOT)
+    try:
+        return (ROOT/path).read_bytes()
+    except OSError:
+        # A checkout can contain offline OneDrive placeholders.
+        if not (ROOT/'.git').exists():
+            raise
+        return subprocess.check_output(['git','show','HEAD:'+path],cwd=ROOT)
 def ci(v):
     rng=random.Random(0)
     b=sorted(sum(rng.choice(v) for _ in v)/len(v) for _ in range(1000))

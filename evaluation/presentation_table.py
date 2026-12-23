@@ -1,12 +1,12 @@
 """Print Team 14's frozen-test and development table from archived predictions."""
 import json
 import random
-import subprocess
+from archived_metrics import archive as read_saved
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
 def archive(name):
-    raw = subprocess.check_output(['git','show','361f466:results/midproject/'+name], cwd=root)
+    raw = read_saved('results/midproject/'+name)
     return list(map(json.loads,raw.splitlines()))
 
 def score(rows):

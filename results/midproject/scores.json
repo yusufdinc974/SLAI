@@ -1,0 +1,262 @@
+{
+ "baseline_test": {
+  "n": 76,
+  "correct": [
+   0.10526315789473684,
+   0.039473684210526314,
+   0.18421052631578946
+  ],
+  "diagnostics": {
+   "names_a_gold_article_number": [
+    0.19736842105263158,
+    0.10526315789473684,
+    0.2894736842105263
+   ],
+   "token_f1_diagnostic": [
+    0.20569087083021542,
+    0.18854012616448634,
+    0.22348387479435275
+   ],
+   "invented_or_wrong_law_number": [
+    0.32894736842105265,
+    0.23684210526315788,
+    0.4473684210526316
+   ],
+   "repetition_loop": [
+    0.40789473684210525,
+    0.3026315789473684,
+    0.5131578947368421
+   ],
+   "cut_off_512": [
+    0.618421052631579,
+    0.5131578947368421,
+    0.7236842105263158
+   ]
+  }
+ },
+ "errors": {
+  "n_answerable": 115,
+  "n_errors": 102,
+  "categories": {
+   "E1 repetition loop / no usable answer": {
+    "count": 49,
+    "examples": [
+     {
+      "question_id": "q02",
+      "split": "dev",
+      "question": "6331 sayılı Kanun Madde 4 kapsamında işverenin iş sağlığı ve güvenliğiyle ilgili genel yükümlülükleri nelerdir?",
+      "answer": "### 6331 Sayılı İş Sağlığı ve Güvenliği Kanunu Madde 4'ün İşverenin Genel Yükümlülükleri\n\n**Madde 4** kapsamında işverenin iş sağlığı ve güvenliğiyle ilgili genel yükümlülükleri şunlardır:\n\n1. **İş Sağlığı ve Güvenliği Kurulu Kuruluşu (İSGK):**  \n   İşveren, 50 ve daha fazla çalışanı olan işyerlerinde, iş sağlığı ve güvenliği kurulunu (İSGK) kurmakla yükümlüdür.  \n   **Kanun Numarası ve Madde:** 6331 Sayılı İş Sağlığı ve Güvenliği Kanunu **Madde 4**.\n\n2. **İSGK Kurulması Zorunluluğu:**  \n   İşveren, işyerindeki çalışan sayısına göre, iş sağlığı ve güvenliği kurulunun kurulması zorunludur.  \n  ",
+      "reference": "6331 sayılı Kanun Madde 4 uyarınca işveren; mesleki risklerin önlenmesi, eğitim ve bilgi verilmesi dâhil her türlü tedbirin alınması, organizasyonun yapılması, gerekli araç ve gereçlerin sağlanması, sağlık ve güvenlik tedbirlerinin değişen şartlara uygun hale getirilmesi ve mevcut durumun iyileştirilmesi için çalışmalar yapar. İşyerinde alınan İSG tedbirlerine uyulup uyulmadığını izler, denetler v"
+     },
+     {
+      "question_id": "q03",
+      "split": "dev",
+      "question": "6331 sayılı Kanun Madde 13 çerçevesinde çalışmaktan kaçınma hakkı nedir ve çalışanlar hangi durumda bu hakkı kullanabilir?",
+      "answer": "### 6331 Sayılı İş Sağlığı ve Güvenliği Kanunu Madde 13 - Çalışmaktan Kaçınma Hakkı\n\n**Madde 13:**  \nÇalışan, işyerinde sağlık ve güvenlik yönünden alınmış önlemlerin yeterli olmadığı, işyerinde sağlık ve güvenlik yönünden alınmış önlemlerin yeterli olmadığı, işyerinde sağlık ve güvenlik yönünden alınmış önlemlerin yeterli olmadığı, işyerinde sağlık ve güvenlik yönünden alınmış önlemlerin yeterli olmadığı, işyerinde sağlık ve güvenlik yönünden alınmış önlemlerin yeterli olmadığı, işyerinde sağlık ve güvenlik yönünden alınmış önlemlerin yeterli olmadığı, işyerinde sağlık ve güvenlik yönünden al",
+      "reference": "6331 sayılı Kanun Madde 13'e göre ciddi ve yakın tehlike ile karşı karşıya kalan çalışanlar İSG kuruluna (kurul yoksa işverene) başvurarak durumun tespitini ve tedbir alınmasını talep edebilir. Kurul acilen toplanır, işveren ise derhal kararını verir ve durumu tutanakla tespit eder. Karar çalışana ve çalışan temsilcisine yazılı bildirilir. Kurul veya işverenin çalışanın talebi yönünde karar vermes"
+     },
+     {
+      "question_id": "q01",
+      "split": "dev",
+      "question": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu Madde 2 uyarınca bu Kanunun uygulama kapsamı nedir ve hangi faaliyetler ile kişiler kapsam dışında bırakılmıştır?",
+      "answer": "### 6331 Sayılı İş Sağlığı ve Güvenliği Kanunu Madde 2'ye Göre Uygulama Kapsamı ve Kapsam Dışı Faaliyetler\n\n#### **Madde 2'ye Göre Uygulama Kapsamı:**\n\n6331 sayılı İş Sağlığı ve Güvenliği Kanunu, **işyerlerinde çalışanlara yönelik sağlık ve güvenlik önlemlerinin alınması, iş sağlığı ve güvenliği ile ilgili görev ve sorumlulukların belirlenmesi** amacıyla hazırlanmıştır. Kanunun uygulama kapsamı, **işyerlerinde çalışanlara yönelik olarak yapılan tüm iş sağlığı ve güvenliği faaliyetlerini kapsar**.\n\n#### **Kapsam Dışı Faaliyetler:**\n\nMadde 2’de, **bu Kanunun uygulama kapsamına girmeyen** bazı fa",
+      "reference": "6331 sayılı Kanun Madde 2 uyarınca bu Kanun; kamu ve özel sektöre ait bütün işlere ve işyerlerine, işveren ve işveren vekillerine, çırak ve stajyerler dâhil tüm çalışanlara faaliyet konularına bakılmaksızın uygulanır. Ancak; (a) Fabrika, bakım merkezi, dikimevi ve benzeri장ler hariç Türk Silahlı Kuvvetleri, genel kolluk kuvvetleri ve MİT faaliyetleri, (b) Afet ve acil durum birimlerinin müdahale fa"
+     }
+    ]
+   },
+   "E2 invented or wrong law / instrument number": {
+    "count": 12,
+    "examples": [
+     {
+      "question_id": "q15",
+      "split": "dev",
+      "question": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik'e göre arama, kurtarma ve tahliye ile yangınla mücadele konularında görevlendirilecek destek elemanı sayısı tehlike sınıflarına ve çalışan sayısına göre nasıl belirlenir?",
+      "answer": "### İşyerlerinde Acil Durumlar Hakkında Yönetmelik'e Göre Destek Eleman Sayısının Belirlenmesi\n\n**İşyerlerinde Acil Durumlar Hakkında Yönetmelik** (2014/1255 sayılı Resmi Gazete'de yayımlanmıştır), acil durum planlamasında, arama, kurtarma, tahliye ve yangınla mücadele konularında görevlendirilecek destek elemanlarının sayısı, **tehlike sınıflarına ve çalışan sayısına** göre belirlenir.\n\n#### 1. **Tehlike Sınıfına Göre Destek Eleman Sayısı**\n\nİşyerlerinde tehlike sınıfı, işyerinin faaliyet türüne ve kullanılan maddelerin tehlikeli niteliğine göre belirlenir. Yönetmelikte, tehlike sınıfları **A",
+      "reference": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik Madde 11 uyarınca işveren; söndürme, kurtarma ve koruma ekiplerinin her biri için çok tehlikeli sınıfta her 30 çalışana kadar, tehlikeli sınıfta her 40 çalışana kadar, az tehlikeli sınıfta ise her 50 çalışana kadar uygun donanıma sahip ve özel eğitimli en az birer destek elemanı görevlendirir. 10'dan az çalışanı olan işyerlerinde bu ekipler için topla"
+     },
+     {
+      "question_id": "q79",
+      "split": "dev",
+      "question": "İşyerimizde 65 çalışanımız var, İSG Kurulu kuracağız ama iş güvenliği uzmanımız ve işyeri hekimimiz tam zamanlı değil, ayda birkaç gün OSGB'den geliyorlar. Kurul toplantılarına katılmaları şart mı ve kurul sekreteri kim olacak?",
+      "answer": "### İş Sağlığı ve Güvenliği Kurulu Kurulumu Hakkında Bilgiler\n\n#### 1. **İSG Kurulu Toplantılarına Katılmaları Şart mı?**\n\n**Evet**, **İSG Kurulu toplantılarına katılmaları şarttır.**  \nİş güvenliği uzmanı ve işyeri hekimi, **tam zamanlı olmasalar da**, **İSG Kurulu toplantılarına katılmaları zorunludur.**  \nBu durum, **İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik** (2014/1255 sayılı Kanun ve 2014/1255 sayılı Yönetmelik) kapsamında düzenlenmiştir.\n\n**Madde 6**'da belirtilmiştir:\n\n> \"İş güvenliği uzmanı ve işyeri hekimi, kurul toplantılarına katılmakla yükümlüdür.\"\n\nBu madde, **İSG Kur",
+      "reference": "İSG Kurulları Hakkında Yönetmelik Madde 6 ve 9 uyarınca; iş güvenliği uzmanı ve işyeri hekimi kurulun doğal üyeleridir ve kurul toplantılarına katılmaları esastır. İş güvenliği uzmanının tam zamanlı çalışma zorunluluğu bulunmadığı (65 çalışanlı işyerinde kısmi süreli olduğu) için kurul sekreterliği görevini işyerindeki insan kaynakları, personel, sosyal işler veya idari ve mali işleri yürütmekle g"
+     },
+     {
+      "question_id": "q69",
+      "split": "test",
+      "question": "Sürekli darbeli kırıcı (kompresör) kullandığım için ellerimde uyuşma ve beyazlama başladı. İşyeri hekimine görünmek ve titreşim ölçümü yapılmasını istemek hakkım mı?",
+      "answer": "**Evet, işyeri hekimi tarafından titreşim ölçümü yapılması hakkınız vardır.**\n\nSürekli darbeli kırıcı (kompresör) gibi titreşim kaynağından kaynaklanan maruziyet, çalışanların sağlık risklerine neden olabilir. El uyuşmaları, beyazlama gibi belirtiler, titreşimin çalışan üzerinde olumsuz etkileri olabileceğini gösterir. Bu durumda, **İş Sağlığı ve Güvenliği Kurulu (İSGK)** tarafından belirlenen **titreşim maruziyeti sınırlarına** ve **İşyeri Hekimi tarafından yapılan değerlendirmelere** tabi olursunuz.\n\n### Dayanılan Kanun ve Madde:\n\n- **İş Sağlığı ve Güvenliği Kuralları Tüzüğü (İSGKT)**  \n  - ",
+      "reference": "Evet, en doğal yasal hakkınızdır. Çalışanların Titreşimle İlgili Risklerden Korunmalarına Dair Yönetmelik Madde 6 ve 10 uyarınca; el-kol titreşimi maruziyetinde işveren titreşim ölçümlerini yaptırmak ve risk değerlendirmesinde ele almak zorundadır. Ayrıca titreşime bağlı el-kol sendromu (beyaz parmak hastalığı, uyuşma) belirtileri görülen çalışanların derhal işyeri hekimi tarafından sağlık gözetim"
+     }
+    ]
+   },
+   "E3 cites the wrong article": {
+    "count": 18,
+    "examples": [
+     {
+      "question_id": "q93",
+      "split": "dev",
+      "question": "Yeraltı maden ocağında çalışanların yanlarında taşıdıkları ferdi oksijen maskelerinin (ferdi kurtarıcıların) değişim ve kontrol periyotları ile eğitimi nasıl yapılır?",
+      "answer": "# Yeraltı Maden Ocaklarında Ferdi Oksijen Maskelerinin Değişim, Kontrol ve Eğitimi\n\nYeraltı maden ocağında çalışanların yanlarında taşıdıkları **ferdi oksijen maskeleri (ferdi kurtarıcılar)**, işyerlerindeki oksijen konsantrasyonunun düşmesi durumunda çalışanların yaşamını kurtarma amacıyla kullanılır. Bu cihazların **değişim, kontrol periyotları** ve **eğitimleri**, **İş Sağlığı ve Güvenliği Kuralları Tüzüğü** ve **İşyeri Halk Sağlığı Yönetmeliği** kapsamında düzenlenmiştir.\n\n## 1. Ferdi Oksijen Maskelerinin Değişim ve Kontrol Periyodu\n\n**İş Sağlığı ve Güvenliği Kuralları Tüzüğü**'nde, yeralt",
+      "reference": "Maden İşyerlerinde İSG Yönetmeliği Ek Madde 1 uyarınca; yeraltı kömür madenlerinde çalışanlara verilen oksijen ferdi kurtarıcı maskeler her vardiyada çalışan tarafından taşınır, üretici talimatlarına ve standartlara göre periyodik sızdırmazlık/ağırlık kontrolleri yapılır, kullanım ömrü dolan veya hasar gören maskeler derhal değiştirilir ve çalışanlara bu maskelerin kuşanılması ve değişim istasyonl"
+     },
+     {
+      "question_id": "q77",
+      "split": "dev",
+      "question": "Liseden 3 stajyer öğrenci haftada 3 gün işletmemize mesleki eğitim için geliyor. Bu stajyerlere de İSG eğitimi vermek ve kişisel koruyucu donanım zimmetlemek zorunda mıyız?",
+      "answer": "### İş Sağlığı ve Güvenliği Eğitimi ve Kişisel Koruyucu Donanım Zimmeti\n\n**Evet**, liseden gelen 3 stajyer öğrenciye **İş Sağlığı ve Güvenliği (İSG) eğitimi vermek** ve **kişisel koruyucu donanım (Koruyucu Donanım)** zimmetlemek **zorunludur**. Bu durum, 4857 sayılı İş Kanununun ve 2002/7 sayılı İş Sağlığı ve Güvenliği Direktifi’ne dayanan **İş Sağlığı ve Güvenliği Kurulları ve İşyeri Sağlık ve Güvenlik Birimleri Yönetmeliği (İSGY)** kapsamında düzenlenmiştir.\n\n---\n\n### 1. **İSG Eğitimi Zorunluluğu**\n\n**4857 sayılı İş Kanunu** ve **İSGY Yönetmeliği**'ne göre, **stajyerlerin de işyerinde çalışt",
+      "reference": "Evet, zorunlusunuz. 6331 sayılı Kanun Madde 2 uyarınca çırak ve stajyerler Kanun kapsamındadır. Ayrıca İSG Eğitimleri Yönetmeliği Madde 5 ve 7 uyarınca stajyer öğrencilere fiilen çalışmaya başlamadan önce en az 2 saatlik işe başlama eğitimi verilmesi ve yaptıkları işe uygun kişisel koruyucu donanımların ücretsiz temin edilerek kullandırılması işverenin yükümlülüğündedir."
+     },
+     {
+      "question_id": "q62",
+      "split": "dev",
+      "question": "İnşaatta 5. katta dış cephede çalışıyorum ama emniyet kemeri bağlayacak yaşam hattı yok ve iskele sallanıyor. Şefe söyledim 'bir şey olmaz çık çalış' dedi, çalışmayı reddedersem beni tazminatsız işten atabilir mi?",
+      "answer": "### İş Sağlığı ve Güvenliği Kanunu'na Göre Çalışma Ortamının Güvenliği\n\n**İlgili Kanun:**  \n**İş Sağlığı ve Güvenliği Kanunu (İSGK)**  \n**Madde:** **Madde 10** ve **Madde 11**\n\n---\n\n### 1. **İSGK Madde 10:**\n\n> **\"İşveren, çalışanların sağlığı ve güvenliğinin korunması için gerekli olan tüm önlemleri almakla yükümlüdür. Bu önlemler, işyerinin yapısına, iş türüne ve işyerindeki koşullara göre alınır.\"**\n\nBu maddeden yararlanarak, işverenin çalışanların güvenli bir şekilde çalışması için gerekli olan tüm önlemleri alması gerekmektedir. Özellikle yüksekten inme riski taşıyan işlerde, **emniyet ke",
+      "reference": "Hayır, tazminatsız işten çıkaramaz. 6331 sayılı Kanun Madde 13 uyarınca yaşam hattı bulunmayan ve sallanan iskelede yüksekte çalışma 'ciddi ve yakın tehlike' oluşturduğundan çalışanın 'çalışmaktan kaçınma hakkı' vardır. Çalışanların ciddi ve yakın tehlike nedeniyle çalışmaktan kaçındığı dönemdeki ücretleri ile kanunlardan ve iş sözleşmesinden doğan diğer hakları saklıdır; bu hakkın kullanılması ne"
+     }
+    ]
+   },
+   "E4 wrong or missing number / rule": {
+    "count": 12,
+    "examples": [
+     {
+      "question_id": "q21",
+      "split": "dev",
+      "question": "6331 sayılı Kanun Madde 20 uyarınca işyerinde görevlendirilecek çalışan temsilcisi sayısı çalışan sayısına göre hangi aralıklarla belirlenir?",
+      "answer": "### 6331 Sayılı İş Sağlığı ve Güvenliği Kanunu Madde 20'ye Göre Çalışan Temsilcisi Sayısı\n\n**Madde 20** uyarınca, işyerinde görevlendirilecek **çalışan temsilcisi sayısı**, **çalışan sayısına** göre aşağıdaki aralıklarla belirlenir:\n\n- **Çalışan sayısı 50’den az** ise, **1 çalışan temsilcisi** görevlendirilmelidir.\n- **Çalışan sayısı 50’den fazla** ise, **çalışan sayısının yarısı kadar** çalışan temsilcisi görevlendirilmelidir.\n\n### Dayanak:\n- **6331 Sayılı İş Sağlığı ve Güvenliği Kanunu**  \n- **Madde 20**  \n- **İşyeri**  \n- **Çalışan temsilcisi sayısı**  \n- **Çalışan sayısı**  \n\nBu düzenlemel",
+      "reference": "6331 sayılı Kanun Madde 20 uyarınca işyerinde görevlendirilecek çalışan temsilcisi sayısı; 2 ile 50 arasında çalışanı bulunan işyerlerinde 1, 51 ile 100 arasında 2, 101 ile 500 arasında 3, 501 ile 1000 arasında 4, 1001 ile 2000 arasında 5, 2001 ve 통 üzerinde çalışanı bulunan işyerlerinde 6'dır."
+     },
+     {
+      "question_id": "q67",
+      "split": "dev",
+      "question": "Fabrikada kullandığımız tiner ve boya kimyasallarının bidonlarının üstünde hiçbir etiket yok, içinde ne olduğunu bilmiyoruz. İşverenin bu kimyasallar için bize bilgi formu göstermesi zorunlu değil mi?",
+      "answer": "# İş Sağlığı ve Güvenliği Mevzuatına Göre Kimyasal Maddelerin Etiketlenmesi ve Bilgi Formu\n\n**Cevap:**  \nEvet, işverenin bu kimyasallar için **bilgi formu** göstermesi **zorunludur**. Ayrıca, kimyasal maddelerin **etiketlenmesi** de mevzuatta belirtilen **zorunluluklar** kapsamındadır.\n\n---\n\n## 1. Kimyasal Maddelerin Etiketlenmesi\n\n**Kanun:** 4857 Sayılı İş Kanunu  \n**Madde:** 103  \n**Açıklama:**  \nİşveren, işyerinde kullanılan kimyasal maddelerin etiketlenmesini ve bu etiketlerde bulunması gereken bilgileri belirlemekle yükümlüdür. Etiketlerde, maddenin kimyasal adı, tehlike sembolleri, uyarı",
+      "reference": "Evet, zorunludur. Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik Madde 6 ve 9 uyarınca işveren; işyerindeki tüm tehlikeli kimyasal kaplarının ve tesisatlarının ilgili mevzuata uygun şekilde etiketlenmesini sağlamak, tehlikeli kimyasalların Türkçe Güvenlik Bilgi Formlarını (GBF/MSDS) bulundurmak ve çalışanların bu formlara erişimini ve eğitimini sağlamakla yükümlü"
+     },
+     {
+      "question_id": "q53",
+      "split": "dev",
+      "question": "Bir işyerinde C sınıfı iş güvenliği uzmanı hangi tehlike sınıfındaki işyerlerine, B sınıfı iş güvenliği uzmanı hangi tehlike sınıfındaki işyerlerine bakabilir ve üst tehlike sınıfına bakabilmenin istisnai şartları nelerdir?",
+      "answer": "### C Sınıfı ve B Sınıfı İş Güvenliği Uzmanının Kapsamları\n\n#### C Sınıfı İş Güvenliği Uzmanı\nC sınıfı iş güvenliği uzmanı, **tehlike sınıfı 1 ve 2** olan işyerlerine bakabilir. Bu işyerlerinde, genel olarak **kapsamlı bir iş güvenliği değerlendirmesi** ve **tehlike analizi** yapılabilir.\n\n- **Tehlike sınıfı 1:** Düşük tehlike seviyesindeki işyerlerdir. Örneğin, genel üretim, hizmet sektöründe düşük tehlike içeren işler.\n- **Tehlike sınıfı 2:** Orta tehlike seviyesindeki işyerlerdir. Örneğin, bazı makinelerin kullanımı, sınırlı tehlike içeren işler.\n\n#### B Sınıfı İş Güvenliği Uzmanı\nB sınıfı ",
+      "reference": "6331 sayılı Kanun Madde 8 uyarınca kural olarak C sınıfı iş güvenliği uzmanları az tehlikeli sınıfta, B sınıfı uzmanlar az tehlikeli ve tehlikeli sınıfta, A sınıfı uzmanlar ise tüm tehlike sınıflarında görev yapabilir. Ayrıca sektörel/geçici düzenlemeler veya ilgili alanda mesleki tecrübe/prim günü şartlarının sağlanması ve tam süreli uzman yanında görevlendirilme gibi istisnai hallerde bir üst te"
+     }
+    ]
+   },
+   "E5 incomplete or too generic": {
+    "count": 11,
+    "examples": [
+     {
+      "question_id": "q96",
+      "split": "dev",
+      "question": "Buhar kazanı ve hava tankı gibi basınçlı kapların hidrostatik testleri nasıl yapılır, işletme basıncının kaç katı basınç uygulanır?",
+      "answer": "# Basınçlı Kapların Hidrostatik Testi\n\nBasınçlı kaplar, özellikle **buhar kazanları** ve **hava tankları** gibi tesisatlar, **hidrostatik test** ile sızıntısız ve güvenli çalışacak şekilde kontrol edilmelidir. Bu test, kapların fiziksel bütünlüğünü ve sızdırmazlığını doğrulamak amacıyla yapılır.\n\n## Hidrostatik Testin Yapılışı\n\n1. **Testin Hazırlık Aşaması:**\n   - Test yapılacak kap, **tamamen boş** olmalıdır.\n   - Kap, test sırasında **sıcaklık ve basınç değişimlerine maruz kalmamalı**.\n   - Test için gerekli **manometre**, **sayaç**, **sıcaklık ölçer** ve **kayıt cihazları** hazır olmalıdır.",
+      "reference": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği Ek-III uyarınca basınçlı kaplarda temel prensip olarak hidrostatik test yapılması esastır. Standartlarda aksi belirtilmediği sürece hidrostatik testler, basınçlı kabın işletme basıncının 1,5 katı ile ve bir yılı aşmayan sürelerle yapılır."
+     },
+     {
+      "question_id": "q38",
+      "split": "dev",
+      "question": "Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik'te geçen 'Mesleki maruziyet sınır değeri' ve 'Biyolojik sınır değeri' kavramları ne anlama gelir?",
+      "answer": "### Mesleki Maruziyet Sınır Değeri (MESMER) ve Biyolojik Sınır Değeri (Biyolojik Sınır Değeri) Kavramları\n\n#### Mesleki Maruziyet Sınır Değeri (MESMER)\n\n**Tanım:**  \nMesleki maruziyet sınır değeri, bir kimyasal maddenin havada bulunması halinde çalışanların maruz kalabileceği en yüksek konsantrasyon değeridir. Bu değer, çalışanların sağlığını korumak ve mesleki hastalıkların önlenmesi amacıyla belirlenir.\n\n**Dayanak:**  \n**Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik** (2005/125 sayılı Yönetmelik), **Madde 4**'te mesleki maruziyet sınır değerleri tanımlanmı",
+      "reference": "Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik Madde 4 uyarınca; (1) Mesleki maruziyet sınır değeri: Başka şekilde belirtilmedikçe, 8 saatlik sürede, çalışanların solunum bölgesindeki havada bulunan kimyasal madde konsantrasyonunun zaman ağırlıklı ortalamasının üst sınırını (TWA) veya 15 dakikalık kısa süreli maruziyet üst sınırını (STEL) ifade eder. (2) Biyoloji"
+     },
+     {
+      "question_id": "q117",
+      "split": "dev",
+      "question": "Ağır vasıta kamyon ve iş makinesi (ekskavatör/traktör) kullanan şoförlerimiz bütün gün koltukta sarsılarak çalışıyor. Bütün vücut titreşimi günlük maruziyet sınır değeri olan 1,15 m/s² aşılırsa ne yapmalıyız?",
+      "answer": "# Vücut Titreşimi ve İş Sağlığı ve Güvenliği Mevzuatı\n\nAğır vasıta (kamyon ve iş makinesi) kullanan şoförlerin vücut titreşimi maruziyeti, **İş Sağlığı ve Güvenliği Kurallarına (İSG) göre** çok önemlidir. Vücut titreşimi, çalışanın sağlığına zararlı olabilir ve uzun vadede bireyin fiziksel ve psikolojik sağlığını etkileyebilir.\n\n## Vücut Titreşimi Maruziyeti Sınır Değeri\n\nİSG mevzuatında, **vücut titreşimi** ile ilgili aşağıdaki sınır değerler belirlenmiştir:\n\n- **Günlük maruziyet sınır değeri (8 saatlik çalışma süresi için):** **1,15 m/s²**\n- **Günlük maruziyet eşiği (8 saatlik çalışma süresi",
+      "reference": "Çalışanların Titreşimle İlgili Risklerden Korunmalarına Dair Yönetmelik Madde 5 ve 8 uyarınca; bütün vücut titreşimi için sekiz saatlik günlük maruziyet sınır değeri olan 1,15 m/s² kesinlikle aşılmamalıdır. Sınır değerin aşıldığının tespit edilmesi halinde işveren; maruziyeti sınır değerin altına indirmek üzere derhal harekete geçer (süspansiyonlu koltuk, araç bakımı, zemin iyileştirme, çalışma sü"
+     }
+    ]
+   }
+  }
+ },
+ "dev": {
+  "n": 39,
+  "systems": {
+   "norag": {
+    "correct": [
+     0.1282051282051282,
+     0.02564102564102564,
+     0.23076923076923078
+    ]
+   },
+   "bm25": {
+    "correct": [
+     0.48717948717948717,
+     0.3333333333333333,
+     0.6410256410256411
+    ],
+    "citation_accuracy": [
+     0.7948717948717948,
+     0.6666666666666666,
+     0.9230769230769231
+    ]
+   },
+   "dense": {
+    "correct": [
+     0.3333333333333333,
+     0.1794871794871795,
+     0.48717948717948717
+    ],
+    "citation_accuracy": [
+     0.7692307692307693,
+     0.6410256410256411,
+     0.8974358974358975
+    ]
+   },
+   "hybrid": {
+    "correct": [
+     0.46153846153846156,
+     0.3076923076923077,
+     0.6153846153846154
+    ],
+    "citation_accuracy": [
+     0.8717948717948718,
+     0.7692307692307693,
+     0.9743589743589743
+    ]
+   }
+  },
+  "paired": {
+   "bm25-norag": {
+    "diff_pp": [
+     35.8974358974359,
+     17.94871794871795,
+     53.84615384615385
+    ],
+    "mcnemar_p": 0.001312255859375
+   },
+   "dense-norag": {
+    "diff_pp": [
+     20.51282051282051,
+     0.0,
+     38.46153846153847
+    ],
+    "mcnemar_p": 0.057373046875
+   },
+   "hybrid-norag": {
+    "diff_pp": [
+     33.33333333333333,
+     15.384615384615385,
+     51.28205128205128
+    ],
+    "mcnemar_p": 0.002349853515625
+   },
+   "hybrid-dense": {
+    "diff_pp": [
+     12.82051282051282,
+     -7.6923076923076925,
+     33.33333333333333
+    ],
+    "mcnemar_p": 0.332305908203125
+   }
+  },
+  "unanswerable": {
+   "q88": {
+    "bm25": false,
+    "dense": false,
+    "hybrid": false
+   }
+  }
+ }
+}
