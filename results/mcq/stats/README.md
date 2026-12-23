@@ -1,5 +1,15 @@
 # Çoktan seçmeli İSG sorularında istatistiksel değerlendirme
 
+## Kaynaksız Qwen3-8B için üç ayrı başlangıç skoru
+
+| Veri | Puanlama | Doğru / puanlanan | Doğruluk |
+|---|---|---:|---:|
+| [Ara proje, açık uçlu geliştirme](https://github.com/yusufdinc974/SLAI/blob/c2335ef/results/midproject/answers_dev.jsonl) | Model hakem | 5/39 | %12,82 (sunumda %13) |
+| [Ara proje, açık uçlu test](https://github.com/yusufdinc974/SLAI/blob/c2335ef/results/midproject/answers_test.jsonl) | Model hakem | 8/76 | %10,53 |
+| [V2, dört seçenekli sorular](../v2/answers.jsonl) | En yüksek puanlı harfin anahtarla eşleşmesi | 76/150 | %50,67 |
+
+Ara projede puanlanmayan 1 geliştirme ve 4 test sorusu payda dışındadır. Çoktan seçmeli deneyde model seçenekleri görür ve birini seçer. Soru seti, görev ve puanlama birlikte değiştiği için bu üç oran modelin zaman içindeki gelişimini ölçmez. V3 karşılaştırmasında yalnızca aynı 150 sorunun V2 kaynaksız tahminleri kullanıldı.
+
 ## Raporda kullanılabilecek sonuç
 
 150 soruda en yüksek gözlenen doğruluk, Hybrid arama ve yeniden sıralamayla seçilen üç pasaj üzerinde şık sırasını dört kez döndürüp puanları ortalayınca elde edildi (84/150, %56,00). Kaynaksız Qwen3-8B 76 soruyu doğru yanıtladı (%50,67). İki yöntemin yanıtları karşılaştırıldığında 27 yanlış düzeldi ve 19 doğru kaybedildi. Net fark +5,33 yüzde puandı (%95 eşleştirilmiş bootstrap güven aralığı −3,33 ile +14,00 puan, iki yönlü kesin McNemar p=0,302). Gözlenen fark 5 puan eşiğini geçti. Güven aralığı sıfırı içerdiği için proje protokolündeki üstünlük ölçütü karşılanmadı.
