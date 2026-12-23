@@ -24,4 +24,11 @@ dev.extend(map(json.loads,(root/'results/hybrid39/answers.jsonl').read_bytes().s
 print('System | Frozen test | Development')
 for system in ['norag','bm25','dense','hybrid','hybrid_rerank_fixed5']:
     print(system,*(score([r for r in rows if r['system']==system]) for rows in (test,dev)),sep=' | ')
-
+from archived_metrics import compute
+extra = compute()
+print('Frozen retrieval | Hit@5 | Recall@5 | MRR@5 (95% intervals)')
+for name, metrics in extra['test_retrieval_n76'].items():
+    print(name, *[f'{v[0]:.3f} [{v[1]:.3f}, {v[2]:.3f}]' for v in metrics.values()], sep=' | ')
+print('Development citation accuracy (95% intervals)')
+for name, v in extra['dev_citation_n39'].items():
+    print(name, f'{100*v[0]:.1f}% [{100*v[1]:.1f}, {100*v[2]:.1f}]')
