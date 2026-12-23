@@ -1,0 +1,509 @@
+﻿question_id;method;raw;prediction;expected;correct;review;passages;first_choice;first_correct
+ISG-MCQ-001;bm25;A;A;A;True;False;['a641788e0c2df746968b', '4c68351241da0bd8bfdb', 'fd88c3f017669e1e58d9'];A;True
+ISG-MCQ-001;dense;A;A;A;True;False;['5da4b7cf3c7ea8efca2c', 'e06bfdb5205e90326939', '34872466ed0a8b630517'];A;True
+ISG-MCQ-001;hybrid;C;C;A;False;False;['34872466ed0a8b630517', '98ebb70ed3cc82b86bcc', 'a641788e0c2df746968b'];C;False
+ISG-MCQ-002;bm25;A;A;A;True;False;['668f69d4313f3deaee36', '724849433123817fc300', '529b29db42a4f66bad69'];A;True
+ISG-MCQ-002;dense;A;A;A;True;False;['724849433123817fc300', 'fe07419b05631ac40598', '154418e3419e334beb46'];A;True
+ISG-MCQ-002;hybrid;A;A;A;True;False;['724849433123817fc300', '668f69d4313f3deaee36', '9878956e0aff3a30fbd2'];A;True
+ISG-MCQ-003;bm25;D;D;B;False;False;['51b502dee18dccba40ff', '87758730df7f080ece6d', 'a3cbc972a2027119a07e'];D;False
+ISG-MCQ-003;dense;C;C;B;False;False;['af26f5949ec91b30b85f', '73d73ba70dcbf23c80ad', '30da95e0971b707357b5'];C;False
+ISG-MCQ-003;hybrid;A;A;B;False;False;['87758730df7f080ece6d', 'a3cbc972a2027119a07e', '0da4969adcdb4a568a96'];A;False
+ISG-MCQ-004;bm25;"C
+
+**Açıklama:**";;B;False;False;['4b7691c41fa1108379d6', '8e1c08b7572999a6d8ea', '3421885bf085e7cfe182'];C;False
+ISG-MCQ-004;dense;A;A;B;False;False;['8e1c08b7572999a6d8ea', '4b7691c41fa1108379d6', '93465713f8c9777543dd'];A;False
+ISG-MCQ-004;hybrid;A;A;B;False;False;['4b7691c41fa1108379d6', '8e1c08b7572999a6d8ea', '93465713f8c9777543dd'];A;False
+ISG-MCQ-005;bm25;B;B;B;True;False;['13773695977cfe22403d', 'c780cac17b8bc6b77adc', 'cc6624ea1d7c0a9473e9'];B;True
+ISG-MCQ-005;dense;B;B;B;True;False;['92140a8afbd5cddc5cbf', 'c273e31bcec1ac626d2b', '14f99c00075933ebc3cc'];B;True
+ISG-MCQ-005;hybrid;B;B;B;True;False;['c273e31bcec1ac626d2b', 'a2d8408383ac5a11c971', 'cc6624ea1d7c0a9473e9'];B;True
+ISG-MCQ-006;bm25;C;C;C;True;False;['bccd0ad4ec2a68706fd4', 'd4ecc836642ca09c7953', '491b207407ce65365680'];C;True
+ISG-MCQ-006;dense;C;C;C;True;False;['d4ecc836642ca09c7953', '78d76287eda99d02745c', 'bccd0ad4ec2a68706fd4'];C;True
+ISG-MCQ-006;hybrid;C;C;C;True;False;['d4ecc836642ca09c7953', 'bccd0ad4ec2a68706fd4', '78d76287eda99d02745c'];C;True
+ISG-MCQ-007;bm25;C;C;A;False;False;['668f69d4313f3deaee36', 'cd037818ffc8bc2ceaaa', '4bc310f8e2bdcfae26e8'];C;False
+ISG-MCQ-007;dense;C;C;A;False;False;['668f69d4313f3deaee36', '4bc310f8e2bdcfae26e8', '59f2a3b9e54cbe6ecf08'];C;False
+ISG-MCQ-007;hybrid;C;C;A;False;False;['668f69d4313f3deaee36', '4bc310f8e2bdcfae26e8', 'cd037818ffc8bc2ceaaa'];C;False
+ISG-MCQ-008;bm25;A;A;B;False;False;['4c68351241da0bd8bfdb', '3734598eaa52f47770ad', '8f9da849d165a18292b6'];A;False
+ISG-MCQ-008;dense;B;B;B;True;False;['00d5347d01b3b8959dba', '71ac0f99103e2416697d', 'ad98b9b007dafd27b9c2'];B;True
+ISG-MCQ-008;hybrid;B;B;B;True;False;['00d5347d01b3b8959dba', '71ac0f99103e2416697d', '8f9da849d165a18292b6'];B;True
+ISG-MCQ-009;bm25;A;A;C;False;True;['d4c60855edb2e3abfb46', 'a2d8408383ac5a11c971', 'be7f23340f29b5e92261'];A;False
+ISG-MCQ-009;dense;A;A;C;False;True;['92140a8afbd5cddc5cbf', 'c273e31bcec1ac626d2b', 'a2d8408383ac5a11c971'];A;False
+ISG-MCQ-009;hybrid;A;A;C;False;True;['a2d8408383ac5a11c971', 'c273e31bcec1ac626d2b', '92140a8afbd5cddc5cbf'];A;False
+ISG-MCQ-010;bm25;D;D;D;True;False;['4b7691c41fa1108379d6', '51b502dee18dccba40ff', '0e1aad615d52d571312e'];D;True
+ISG-MCQ-010;dense;D;D;D;True;False;['4b7691c41fa1108379d6', '13fb4dfeb27d595147ff', '93465713f8c9777543dd'];D;True
+ISG-MCQ-010;hybrid;D;D;D;True;False;['4b7691c41fa1108379d6', '3ff347f94c1d4e85efcf', '51b502dee18dccba40ff'];D;True
+ISG-MCQ-011;bm25;A;A;D;False;False;['ad225e4ee81c724a699d', '71ac0f99103e2416697d', 'bf1bae8ccd9970189494'];A;False
+ISG-MCQ-011;dense;D;D;D;True;False;['ad225e4ee81c724a699d', '7863c420b40c35561c5b', 'aa97fffdc847163f1c48'];D;True
+ISG-MCQ-011;hybrid;B;B;D;False;False;['ad225e4ee81c724a699d', '7863c420b40c35561c5b', 'e52215acc98b2b3d69b4'];B;False
+ISG-MCQ-012;bm25;A;A;C;False;False;['0e1aad615d52d571312e', '2faf5796c4e1ece9a2c4', '49c6d5330024a4c72097'];A;False
+ISG-MCQ-012;dense;A;A;C;False;False;['0e1aad615d52d571312e', '78141824dd76f019c168', 'cca471274a7c2f16576a'];A;False
+ISG-MCQ-012;hybrid;A;A;C;False;False;['0e1aad615d52d571312e', '78141824dd76f019c168', 'cca471274a7c2f16576a'];A;False
+ISG-MCQ-013;bm25;A;A;A;True;False;['4b7691c41fa1108379d6', 'cd037818ffc8bc2ceaaa', '8c4937fa84aae3301e11'];A;True
+ISG-MCQ-013;dense;A;A;A;True;False;['ab2190286d7d560790f8', '4b7691c41fa1108379d6', '93465713f8c9777543dd'];A;True
+ISG-MCQ-013;hybrid;A;A;A;True;False;['4b7691c41fa1108379d6', 'ab2190286d7d560790f8', 'cd037818ffc8bc2ceaaa'];A;True
+ISG-MCQ-014;bm25;C;C;A;False;False;['f7dec8743aa5e62779e2', 'c4111bf257c8796d3c10', 'fcc3e3bc0e98f64620c8'];C;False
+ISG-MCQ-014;dense;A;A;A;True;False;['fcc3e3bc0e98f64620c8', '36e9266d45b2a1f0d07e', 'c10ad73b2514e6fb6436'];A;True
+ISG-MCQ-014;hybrid;A;A;A;True;False;['fcc3e3bc0e98f64620c8', '9f70114ed317491f18fe', 'c10ad73b2514e6fb6436'];A;True
+ISG-MCQ-015;bm25;C;C;C;True;False;['86d6ee9544813cbdf5ce', 'a0bdc1792935f7a9cb66', '8c68bc19e877e68c4ed6'];C;True
+ISG-MCQ-015;dense;A;A;C;False;False;['86d6ee9544813cbdf5ce', 'ae93c1f05cb8b0dfb661', 'af4db24f6f8f20d34cb4'];A;False
+ISG-MCQ-015;hybrid;C;C;C;True;False;['86d6ee9544813cbdf5ce', 'ae93c1f05cb8b0dfb661', 'be7f23340f29b5e92261'];C;True
+ISG-MCQ-016;bm25;D;D;C;False;False;['eaa591197eaf12fcfdcb', '676e63503d0fac332dbb', 'a4bdf024901def1acebb'];D;False
+ISG-MCQ-016;dense;C;C;C;True;False;['eaa591197eaf12fcfdcb', '676e63503d0fac332dbb', '62372756d9d8edacfc5d'];C;True
+ISG-MCQ-016;hybrid;C;C;C;True;False;['eaa591197eaf12fcfdcb', '676e63503d0fac332dbb', '62372756d9d8edacfc5d'];C;True
+ISG-MCQ-017;bm25;D;D;B;False;False;['a4bdf024901def1acebb', 'bccd0ad4ec2a68706fd4', '12b99e01b2fb0e031660'];D;False
+ISG-MCQ-017;dense;D;D;B;False;False;['12b99e01b2fb0e031660', 'e52215acc98b2b3d69b4', '8c4937fa84aae3301e11'];D;False
+ISG-MCQ-017;hybrid;D;D;B;False;False;['12b99e01b2fb0e031660', 'e52215acc98b2b3d69b4', '4bc310f8e2bdcfae26e8'];D;False
+ISG-MCQ-018;bm25;"B
+
+Açıklama: Sor";;D;False;False;['3dde46c49196b88cbc1c', 'c4111bf257c8796d3c10', '31f203f149e57ffd3578'];B;False
+ISG-MCQ-018;dense;A;A;D;False;False;['3dde46c49196b88cbc1c', '7e462ebecd3286a643bf', '4b7691c41fa1108379d6'];A;False
+ISG-MCQ-018;hybrid;A;A;D;False;False;['3dde46c49196b88cbc1c', '4b7691c41fa1108379d6', 'c0f8b7ecb151fa8be8d3'];A;False
+ISG-MCQ-019;bm25;C;C;C;True;False;['1f9bc36a371e7e5e1df2', 'ad225e4ee81c724a699d', '4ffdb260b4c6aeb9709d'];C;True
+ISG-MCQ-019;dense;C;C;C;True;False;['1f9bc36a371e7e5e1df2', 'ad225e4ee81c724a699d', 'da3aa0e5c4c11a380e0f'];C;True
+ISG-MCQ-019;hybrid;C;C;C;True;False;['1f9bc36a371e7e5e1df2', 'ad225e4ee81c724a699d', '7863c420b40c35561c5b'];C;True
+ISG-MCQ-020;bm25;C;C;A;False;False;['c4111bf257c8796d3c10', '676e63503d0fac332dbb', 'f4cc260c2e13f46ed5a4'];C;False
+ISG-MCQ-020;dense;A;A;A;True;False;['676e63503d0fac332dbb', '20a832ecd0cfc376a594', '8e4b55506b3503877b1b'];A;True
+ISG-MCQ-020;hybrid;A;A;A;True;False;['676e63503d0fac332dbb', 'eaa591197eaf12fcfdcb', 'b59cbcade2f5a99a2a7c'];A;True
+ISG-MCQ-021;bm25;A;A;A;True;False;['4369117c7260b950c45b', 'c780cac17b8bc6b77adc', '87a50e0ef83c4ab612d9'];A;True
+ISG-MCQ-021;dense;A;A;A;True;False;['c780cac17b8bc6b77adc', '724849433123817fc300', '154418e3419e334beb46'];A;True
+ISG-MCQ-021;hybrid;A;A;A;True;False;['c780cac17b8bc6b77adc', 'b59cbcade2f5a99a2a7c', '8862132e0da4abd59bc8'];A;True
+ISG-MCQ-022;bm25;"B
+
+Açıklama: Sor";;D;False;False;['676e63503d0fac332dbb', '561c790387943c117f44', 'eaa591197eaf12fcfdcb'];B;False
+ISG-MCQ-022;dense;A;A;D;False;False;['30da95e0971b707357b5', '333fb805ca154b8d4e4f', '4369117c7260b950c45b'];A;False
+ISG-MCQ-022;hybrid;D;D;D;True;False;['676e63503d0fac332dbb', '4369117c7260b950c45b', '333fb805ca154b8d4e4f'];D;True
+ISG-MCQ-023;bm25;"D
+
+Açıklama:";;B;False;False;['d1c3043c6f8855ad992d', 'ad225e4ee81c724a699d', '71ac0f99103e2416697d'];D;False
+ISG-MCQ-023;dense;"D
+
+**Açıklama:**";;B;False;False;['ad225e4ee81c724a699d', '7863c420b40c35561c5b', 'aa97fffdc847163f1c48'];D;False
+ISG-MCQ-023;hybrid;"D
+
+**Açıklama:**";;B;False;False;['ad225e4ee81c724a699d', '7863c420b40c35561c5b', 'aa97fffdc847163f1c48'];D;False
+ISG-MCQ-024;bm25;"D
+
+**Açıklama:**";;D;False;False;['da3aa0e5c4c11a380e0f', 'fcc3e3bc0e98f64620c8', '9f70114ed317491f18fe'];D;True
+ISG-MCQ-024;dense;D;D;D;True;False;['fcc3e3bc0e98f64620c8', '36e9266d45b2a1f0d07e', 'c10ad73b2514e6fb6436'];D;True
+ISG-MCQ-024;hybrid;B;B;D;False;False;['fcc3e3bc0e98f64620c8', 'c10ad73b2514e6fb6436', '9f70114ed317491f18fe'];B;False
+ISG-MCQ-025;bm25;"D
+
+**Açıklama:**";;C;False;False;['c2a0bbe4a5b822d8411f', '668f69d4313f3deaee36', '5d01d5eda334ccfea853'];D;False
+ISG-MCQ-025;dense;"D
+
+Açıklama: Sor";;C;False;False;['668f69d4313f3deaee36', 'c2a0bbe4a5b822d8411f', '59f2a3b9e54cbe6ecf08'];D;False
+ISG-MCQ-025;hybrid;B;B;C;False;False;['c2a0bbe4a5b822d8411f', '668f69d4313f3deaee36', '59f2a3b9e54cbe6ecf08'];B;False
+ISG-MCQ-026;bm25;D;D;C;False;True;['f734a25a845373f20168', 'cca471274a7c2f16576a', '83e3b72f618f7f7755f8'];D;False
+ISG-MCQ-026;dense;"B
+
+Açıklama: Sor";;C;False;True;['f734a25a845373f20168', 'e8332eac0d801b5d0b6d', '4979fbb79d1bc2238441'];B;False
+ISG-MCQ-026;hybrid;"B
+
+Açıklama: Sor";;C;False;True;['f734a25a845373f20168', 'e8332eac0d801b5d0b6d', '4979fbb79d1bc2238441'];B;False
+ISG-MCQ-027;bm25;D;D;B;False;False;['41164560a1735d5b7cb5', 'd4ecc836642ca09c7953', '8e1c08b7572999a6d8ea'];D;False
+ISG-MCQ-027;dense;D;D;B;False;False;['2551cc0f10d0455fdb8a', '262785000914371dea4c', '4bc310f8e2bdcfae26e8'];D;False
+ISG-MCQ-027;hybrid;B;B;B;True;False;['41164560a1735d5b7cb5', '4bc310f8e2bdcfae26e8', '59f2a3b9e54cbe6ecf08'];B;True
+ISG-MCQ-028;bm25;D;D;B;False;False;['668f69d4313f3deaee36', 'b237e252fcf98219441f', '14f99c00075933ebc3cc'];D;False
+ISG-MCQ-028;dense;B;B;B;True;False;['668f69d4313f3deaee36', '4bc310f8e2bdcfae26e8', '41164560a1735d5b7cb5'];B;True
+ISG-MCQ-028;hybrid;A;A;B;False;False;['668f69d4313f3deaee36', '4bc310f8e2bdcfae26e8', 'c2a0bbe4a5b822d8411f'];A;False
+ISG-MCQ-029;bm25;A;A;A;True;False;['e7d3cde009d14feef3b7', '6f3f5289f1d9b97c861b', '12b99e01b2fb0e031660'];A;True
+ISG-MCQ-029;dense;C;C;A;False;False;['e7d3cde009d14feef3b7', '154418e3419e334beb46', '724849433123817fc300'];C;False
+ISG-MCQ-029;hybrid;A;A;A;True;False;['e7d3cde009d14feef3b7', '6f3f5289f1d9b97c861b', '12b99e01b2fb0e031660'];A;True
+ISG-MCQ-030;bm25;C;C;B;False;False;['86d6ee9544813cbdf5ce', '16e734b8e1144097b82e', '9c52ad7d0ccb118ba321'];C;False
+ISG-MCQ-030;dense;D;D;B;False;False;['86d6ee9544813cbdf5ce', 'cfb9fd174624956b8174', 'cd037818ffc8bc2ceaaa'];D;False
+ISG-MCQ-030;hybrid;D;D;B;False;False;['86d6ee9544813cbdf5ce', 'cd037818ffc8bc2ceaaa', '16e734b8e1144097b82e'];D;False
+ISG-MCQ-031;bm25;"D
+
+**Açıklama:**";;D;False;False;['2551cc0f10d0455fdb8a', 'dd662b639a01430cf3da', '5e0cece0ee5e4b3806a1'];D;True
+ISG-MCQ-031;dense;D;D;D;True;False;['dd662b639a01430cf3da', '781285983fce3e25d82a', 'b59cbcade2f5a99a2a7c'];D;True
+ISG-MCQ-031;hybrid;D;D;D;True;False;['dd662b639a01430cf3da', '781285983fce3e25d82a', '5e0cece0ee5e4b3806a1'];D;True
+ISG-MCQ-032;bm25;A;A;A;True;False;['f4cc260c2e13f46ed5a4', '4ffdb260b4c6aeb9709d', '78d76287eda99d02745c'];A;True
+ISG-MCQ-032;dense;A;A;A;True;False;['34872466ed0a8b630517', 'e06bfdb5205e90326939', '10c24c2d0d19e2327b12'];A;True
+ISG-MCQ-032;hybrid;A;A;A;True;False;['16e734b8e1144097b82e', '4ffdb260b4c6aeb9709d', '34872466ed0a8b630517'];A;True
+ISG-MCQ-033;bm25;C;C;C;True;False;['460d246d0d7b66c2efbf', '87a50e0ef83c4ab612d9', '70d4e5851c79f0e4eeab'];C;True
+ISG-MCQ-033;dense;C;C;C;True;False;['460d246d0d7b66c2efbf', 'aa97fffdc847163f1c48', '23675943bc5852eb81e0'];C;True
+ISG-MCQ-033;hybrid;C;C;C;True;False;['460d246d0d7b66c2efbf', '70d4e5851c79f0e4eeab', '87a50e0ef83c4ab612d9'];C;True
+ISG-MCQ-034;bm25;A;A;B;False;False;['f734a25a845373f20168', 'de48d0b457daf62f23c5', 'a4643d9a0aa99aa9f833'];A;False
+ISG-MCQ-034;dense;A;A;B;False;False;['a4643d9a0aa99aa9f833', 'f734a25a845373f20168', 'de48d0b457daf62f23c5'];A;False
+ISG-MCQ-034;hybrid;A;A;B;False;False;['f734a25a845373f20168', 'a4643d9a0aa99aa9f833', 'de48d0b457daf62f23c5'];A;False
+ISG-MCQ-035;bm25;A;A;B;False;False;['62372756d9d8edacfc5d', 'eaa591197eaf12fcfdcb', '676e63503d0fac332dbb'];A;False
+ISG-MCQ-035;dense;A;A;B;False;False;['eaa591197eaf12fcfdcb', '62372756d9d8edacfc5d', '676e63503d0fac332dbb'];A;False
+ISG-MCQ-035;hybrid;A;A;B;False;False;['62372756d9d8edacfc5d', 'eaa591197eaf12fcfdcb', '676e63503d0fac332dbb'];A;False
+ISG-MCQ-036;bm25;A;A;B;False;False;['cf3a519a1debc189b3d5', '71ac0f99103e2416697d', 'bf1bae8ccd9970189494'];A;False
+ISG-MCQ-036;dense;A;A;B;False;False;['e3994206c1b46c089e6b', '08b34a4b93e36c06932a', 'cf3a519a1debc189b3d5'];A;False
+ISG-MCQ-036;hybrid;A;A;B;False;False;['cf3a519a1debc189b3d5', 'e3994206c1b46c089e6b', '333fb805ca154b8d4e4f'];A;False
+ISG-MCQ-037;bm25;D;D;D;True;False;['f55177c0b3f47dfa2fad', '587f81031c4db8174330', '8fa7a333966c0ca27243'];D;True
+ISG-MCQ-037;dense;D;D;D;True;False;['587f81031c4db8174330', 'be7f23340f29b5e92261', '1f9bc36a371e7e5e1df2'];D;True
+ISG-MCQ-037;hybrid;D;D;D;True;False;['587f81031c4db8174330', 'f55177c0b3f47dfa2fad', 'be7f23340f29b5e92261'];D;True
+ISG-MCQ-038;bm25;A;A;A;True;False;['4b7691c41fa1108379d6', '37cbfa6388c7e89dcafe', '9c52ad7d0ccb118ba321'];A;True
+ISG-MCQ-038;dense;A;A;A;True;False;['9c52ad7d0ccb118ba321', '19e8d44ebf77a366bed3', '93465713f8c9777543dd'];A;True
+ISG-MCQ-038;hybrid;A;A;A;True;False;['9c52ad7d0ccb118ba321', '4b7691c41fa1108379d6', '93465713f8c9777543dd'];A;True
+ISG-MCQ-039;bm25;A;A;C;False;False;['c43ffa9a353643f634ca', '3734598eaa52f47770ad', '4ef28ead7e772bcff5df'];A;False
+ISG-MCQ-039;dense;A;A;C;False;False;['c43ffa9a353643f634ca', '781285983fce3e25d82a', 'eeb6f1f1b953ead0cc7f'];A;False
+ISG-MCQ-039;hybrid;D;D;C;False;False;['c43ffa9a353643f634ca', '30da95e0971b707357b5', '4ef28ead7e772bcff5df'];D;False
+ISG-MCQ-040;bm25;B;B;B;True;False;['bb8ea6e883adde363dca', 'e7d3cde009d14feef3b7', '4ffdb260b4c6aeb9709d'];B;True
+ISG-MCQ-040;dense;D;D;B;False;False;['e7d3cde009d14feef3b7', '6f3f5289f1d9b97c861b', 'fe07419b05631ac40598'];D;False
+ISG-MCQ-040;hybrid;B;B;B;True;False;['e7d3cde009d14feef3b7', '6f3f5289f1d9b97c861b', 'bb8ea6e883adde363dca'];B;True
+ISG-MCQ-041;bm25;C;C;D;False;False;['014f0abec1298bee6bec', 'b449ad56613bebaef3bc', 'c64777ac914275fdaf8a'];C;False
+ISG-MCQ-041;dense;C;C;D;False;False;['014f0abec1298bee6bec', '0e1aad615d52d571312e', 'b21e82afd976eab45b61'];C;False
+ISG-MCQ-041;hybrid;A;A;D;False;False;['014f0abec1298bee6bec', '0e1aad615d52d571312e', 'b449ad56613bebaef3bc'];A;False
+ISG-MCQ-042;bm25;A;A;B;False;False;['f4ec935cd5916bbf1c53', 'a3cbc972a2027119a07e', 'e44336281951ef871f64'];A;False
+ISG-MCQ-042;dense;A;A;B;False;False;['e44336281951ef871f64', '1988af9deabab96ce994', 'a3cbc972a2027119a07e'];A;False
+ISG-MCQ-042;hybrid;A;A;B;False;False;['e44336281951ef871f64', 'a3cbc972a2027119a07e', '1988af9deabab96ce994'];A;False
+ISG-MCQ-043;bm25;D;D;D;True;False;['86af376ad9c8a08be539', 'e7d3cde009d14feef3b7', '7863c420b40c35561c5b'];D;True
+ISG-MCQ-043;dense;D;D;D;True;False;['aa97fffdc847163f1c48', '7863c420b40c35561c5b', '70d4e5851c79f0e4eeab'];D;True
+ISG-MCQ-043;hybrid;D;D;D;True;False;['7863c420b40c35561c5b', '86af376ad9c8a08be539', '8fa7a333966c0ca27243'];D;True
+ISG-MCQ-044;bm25;C;C;C;True;False;['51b502dee18dccba40ff', 'f4cc260c2e13f46ed5a4', 'ea20311e40ece70c2bc3'];C;True
+ISG-MCQ-044;dense;A;A;C;False;False;['cda75cad5fba439bb168', 'ef29dd6d13846d66f778', '0a0f49cb005ed25e68a3'];A;False
+ISG-MCQ-044;hybrid;A;A;C;False;False;['cda75cad5fba439bb168', 'f4cc260c2e13f46ed5a4', 'e52215acc98b2b3d69b4'];A;False
+ISG-MCQ-045;bm25;C;C;D;False;False;['130ef132cfc02c2e94f6', '78de1f3274c209d33d5b', '857ee921dfed9c12fada'];C;False
+ISG-MCQ-045;dense;C;C;D;False;False;['7e459f01a7c621fd70c3', '30da95e0971b707357b5', '4369117c7260b950c45b'];C;False
+ISG-MCQ-045;hybrid;A;A;D;False;False;['7e459f01a7c621fd70c3', '78de1f3274c209d33d5b', '130ef132cfc02c2e94f6'];A;False
+ISG-MCQ-046;bm25;C;C;B;False;False;['f4cc260c2e13f46ed5a4', '92140a8afbd5cddc5cbf', 'e7d3cde009d14feef3b7'];C;False
+ISG-MCQ-046;dense;C;C;B;False;False;['92140a8afbd5cddc5cbf', 'a2d8408383ac5a11c971', 'c273e31bcec1ac626d2b'];C;False
+ISG-MCQ-046;hybrid;C;C;B;False;False;['92140a8afbd5cddc5cbf', 'a2d8408383ac5a11c971', 'c273e31bcec1ac626d2b'];C;False
+ISG-MCQ-047;bm25;"C
+
+**Açıklama:**";;A;False;False;['13773695977cfe22403d', 'cc6624ea1d7c0a9473e9', 'cdea4bcb6647002411a0'];C;False
+ISG-MCQ-047;dense;A;A;A;True;False;['c64777ac914275fdaf8a', 'e04a071b51ef50e201b4', '03f9b2f2cd99047fb54c'];A;True
+ISG-MCQ-047;hybrid;A;A;A;True;False;['c64777ac914275fdaf8a', 'e04a071b51ef50e201b4', 'f6e655f7c4ed51d40a92'];A;True
+ISG-MCQ-048;bm25;A;A;B;False;False;['14f99c00075933ebc3cc', 'e8332eac0d801b5d0b6d', '49c6d5330024a4c72097'];A;False
+ISG-MCQ-048;dense;A;A;B;False;False;['3609586b0193083d02d0', '49c6d5330024a4c72097', 'e8332eac0d801b5d0b6d'];A;False
+ISG-MCQ-048;hybrid;A;A;B;False;False;['e8332eac0d801b5d0b6d', '49c6d5330024a4c72097', '3609586b0193083d02d0'];A;False
+ISG-MCQ-049;bm25;C;C;A;False;False;['eaa591197eaf12fcfdcb', 'c43ffa9a353643f634ca', '676e63503d0fac332dbb'];C;False
+ISG-MCQ-049;dense;B;B;A;False;False;['eaa591197eaf12fcfdcb', 'b59cbcade2f5a99a2a7c', 'b21e82afd976eab45b61'];B;False
+ISG-MCQ-049;hybrid;B;B;A;False;False;['eaa591197eaf12fcfdcb', '62372756d9d8edacfc5d', '02a985c3984e6b3acc68'];B;False
+ISG-MCQ-050;bm25;D;D;D;True;False;['5d01d5eda334ccfea853', '6f3f5289f1d9b97c861b', 'd19e8555eeebea5f0242'];D;True
+ISG-MCQ-050;dense;D;D;D;True;False;['7377ae67f0c98f486f04', '6e26f38eeb98ab80758d', 'b59cbcade2f5a99a2a7c'];D;True
+ISG-MCQ-050;hybrid;B;B;D;False;False;['6f3f5289f1d9b97c861b', '6e26f38eeb98ab80758d', 'd19e8555eeebea5f0242'];B;False
+ISG-MCQ-051;bm25;B;B;B;True;False;['a4bdf024901def1acebb', '2f5b48d2273b8157d89f', '1de54bc9ff0845c2dd1d'];B;True
+ISG-MCQ-051;dense;B;B;B;True;False;['36e9266d45b2a1f0d07e', '492cf06035e944bb1e47', '2f5b48d2273b8157d89f'];B;True
+ISG-MCQ-051;hybrid;B;B;B;True;False;['2f5b48d2273b8157d89f', '36e9266d45b2a1f0d07e', '20a832ecd0cfc376a594'];B;True
+ISG-MCQ-052;bm25;C;C;C;True;False;['c2a0bbe4a5b822d8411f', '676e63503d0fac332dbb', '7ba626c077b283fef5a7'];C;True
+ISG-MCQ-052;dense;A;A;C;False;False;['676e63503d0fac332dbb', 'eaa591197eaf12fcfdcb', '8e4b55506b3503877b1b'];A;False
+ISG-MCQ-052;hybrid;A;A;C;False;False;['676e63503d0fac332dbb', 'eaa591197eaf12fcfdcb', '62372756d9d8edacfc5d'];A;False
+ISG-MCQ-053;bm25;B;B;D;False;False;['f55177c0b3f47dfa2fad', 'f4cc260c2e13f46ed5a4', '6f3f5289f1d9b97c861b'];B;False
+ISG-MCQ-053;dense;D;D;D;True;False;['f55177c0b3f47dfa2fad', 'be7f23340f29b5e92261', '587f81031c4db8174330'];D;True
+ISG-MCQ-053;hybrid;D;D;D;True;False;['f55177c0b3f47dfa2fad', 'be7f23340f29b5e92261', '587f81031c4db8174330'];D;True
+ISG-MCQ-054;bm25;C;C;C;True;False;['6f3f5289f1d9b97c861b', '7ba626c077b283fef5a7', 'e7d3cde009d14feef3b7'];C;True
+ISG-MCQ-054;dense;C;C;C;True;False;['aef02d0c95dfeb81b6e2', '154418e3419e334beb46', 'b59cbcade2f5a99a2a7c'];C;True
+ISG-MCQ-054;hybrid;C;C;C;True;False;['7ba626c077b283fef5a7', 'aef02d0c95dfeb81b6e2', '6f3f5289f1d9b97c861b'];C;True
+ISG-MCQ-055;bm25;A;A;C;False;False;['d4ecc836642ca09c7953', '703defacbb9275a4f59a', '8e1c08b7572999a6d8ea'];A;False
+ISG-MCQ-055;dense;A;A;C;False;False;['34872466ed0a8b630517', 'd4ecc836642ca09c7953', 'da3aa0e5c4c11a380e0f'];A;False
+ISG-MCQ-055;hybrid;D;D;C;False;False;['d4ecc836642ca09c7953', '703defacbb9275a4f59a', 'da3aa0e5c4c11a380e0f'];D;False
+ISG-MCQ-056;bm25;D;D;A;False;False;['13773695977cfe22403d', '88849f23bbde6d9f2394', '6e6628cfba2fcd6a3852'];D;False
+ISG-MCQ-056;dense;A;A;A;True;False;['6e6628cfba2fcd6a3852', '419ea0def842c890eb05', '6082af17277a55e1cf57'];A;True
+ISG-MCQ-056;hybrid;A;A;A;True;False;['6e6628cfba2fcd6a3852', '419ea0def842c890eb05', 'e40a9aaa8acdc4881c92'];A;True
+ISG-MCQ-057;bm25;D;D;B;False;False;['d19e8555eeebea5f0242', '3421885bf085e7cfe182', 'ea20311e40ece70c2bc3'];D;False
+ISG-MCQ-057;dense;D;D;B;False;False;['6e26f38eeb98ab80758d', 'b59cbcade2f5a99a2a7c', 'd19e8555eeebea5f0242'];D;False
+ISG-MCQ-057;hybrid;B;B;B;True;False;['d19e8555eeebea5f0242', '6e26f38eeb98ab80758d', '3421885bf085e7cfe182'];B;True
+ISG-MCQ-058;bm25;C;C;B;False;False;['4369117c7260b950c45b', 'c43ffa9a353643f634ca', 'e7d3cde009d14feef3b7'];C;False
+ISG-MCQ-058;dense;C;C;B;False;False;['e7d3cde009d14feef3b7', 'fe07419b05631ac40598', 'b59cbcade2f5a99a2a7c'];C;False
+ISG-MCQ-058;hybrid;D;D;B;False;False;['e7d3cde009d14feef3b7', '6f3f5289f1d9b97c861b', '4369117c7260b950c45b'];D;False
+ISG-MCQ-059;bm25;A;A;A;True;False;['51b502dee18dccba40ff', '2551cc0f10d0455fdb8a', 'd19e8555eeebea5f0242'];A;True
+ISG-MCQ-059;dense;A;A;A;True;False;['491b207407ce65365680', 'bccd0ad4ec2a68706fd4', '6e26f38eeb98ab80758d'];A;True
+ISG-MCQ-059;hybrid;A;A;A;True;False;['491b207407ce65365680', 'd19e8555eeebea5f0242', '51b502dee18dccba40ff'];A;True
+ISG-MCQ-060;bm25;D;D;D;True;False;['1f9bc36a371e7e5e1df2', '51b502dee18dccba40ff', 'd1c3043c6f8855ad992d'];D;True
+ISG-MCQ-060;dense;"D
+
+**Açıklama:**";;D;False;False;['1f9bc36a371e7e5e1df2', '6583095ff41f0d7777fe', 'df8ecdc8ceb61394b125'];D;True
+ISG-MCQ-060;hybrid;"D
+
+**Açıklama:**";;D;False;False;['1f9bc36a371e7e5e1df2', '587f81031c4db8174330', '6583095ff41f0d7777fe'];D;True
+ISG-MCQ-061;bm25;A;A;A;True;False;['eaa591197eaf12fcfdcb', 'a4bdf024901def1acebb', '62372756d9d8edacfc5d'];A;True
+ISG-MCQ-061;dense;A;A;A;True;False;['eaa591197eaf12fcfdcb', '62372756d9d8edacfc5d', '02a985c3984e6b3acc68'];A;True
+ISG-MCQ-061;hybrid;A;A;A;True;False;['eaa591197eaf12fcfdcb', '62372756d9d8edacfc5d', '02a985c3984e6b3acc68'];A;True
+ISG-MCQ-062;bm25;A;A;A;True;False;['bb8ea6e883adde363dca', 'a641788e0c2df746968b', 'fd88c3f017669e1e58d9'];A;True
+ISG-MCQ-062;dense;A;A;A;True;False;['a641788e0c2df746968b', 'fd88c3f017669e1e58d9', 'bf1bae8ccd9970189494'];A;True
+ISG-MCQ-062;hybrid;A;A;A;True;False;['a641788e0c2df746968b', 'fd88c3f017669e1e58d9', 'bf1bae8ccd9970189494'];A;True
+ISG-MCQ-063;bm25;D;D;C;False;False;['9640e3c221e5ddaa5132', 'd4ecc836642ca09c7953', 'b449ad56613bebaef3bc'];D;False
+ISG-MCQ-063;dense;A;A;C;False;False;['d4ecc836642ca09c7953', '34872466ed0a8b630517', 'cb93c45f35c59c1ec4db'];A;False
+ISG-MCQ-063;hybrid;A;A;C;False;False;['d4ecc836642ca09c7953', '34872466ed0a8b630517', 'da3aa0e5c4c11a380e0f'];A;False
+ISG-MCQ-064;bm25;A;A;A;True;False;['f7dec8743aa5e62779e2', '2551cc0f10d0455fdb8a', '65b200edc0bb12835567'];A;True
+ISG-MCQ-064;dense;A;A;A;True;False;['65b200edc0bb12835567', '1f9bc36a371e7e5e1df2', '587f81031c4db8174330'];A;True
+ISG-MCQ-064;hybrid;A;A;A;True;False;['65b200edc0bb12835567', '1f9bc36a371e7e5e1df2', '587f81031c4db8174330'];A;True
+ISG-MCQ-065;bm25;A;A;C;False;False;['668f69d4313f3deaee36', 'bb8ea6e883adde363dca', 'ff9020909d83b924dafc'];A;False
+ISG-MCQ-065;dense;C;C;C;True;False;['668f69d4313f3deaee36', 'ff9020909d83b924dafc', 'df8ecdc8ceb61394b125'];C;True
+ISG-MCQ-065;hybrid;C;C;C;True;False;['668f69d4313f3deaee36', 'ff9020909d83b924dafc', 'df8ecdc8ceb61394b125'];C;True
+ISG-MCQ-066;bm25;C;C;B;False;False;['cc6624ea1d7c0a9473e9', 'cf3a519a1debc189b3d5', '13773695977cfe22403d'];C;False
+ISG-MCQ-066;dense;A;A;B;False;False;['cf3a519a1debc189b3d5', '9d96da392454caffc64a', 'b22f059efe649ed20eb8'];A;False
+ISG-MCQ-066;hybrid;A;A;B;False;False;['cf3a519a1debc189b3d5', '9d96da392454caffc64a', 'cc6624ea1d7c0a9473e9'];A;False
+ISG-MCQ-067;bm25;A;A;B;False;False;['7e459f01a7c621fd70c3', 'e06bfdb5205e90326939', 'aef02d0c95dfeb81b6e2'];A;False
+ISG-MCQ-067;dense;A;A;B;False;False;['aef02d0c95dfeb81b6e2', '5da4b7cf3c7ea8efca2c', 'e06bfdb5205e90326939'];A;False
+ISG-MCQ-067;hybrid;A;A;B;False;False;['aef02d0c95dfeb81b6e2', 'e06bfdb5205e90326939', '34872466ed0a8b630517'];A;False
+ISG-MCQ-068;bm25;D;D;D;True;False;['88849f23bbde6d9f2394', '066bb200789b08f314ad', '78de1f3274c209d33d5b'];D;True
+ISG-MCQ-068;dense;D;D;D;True;False;['333fb805ca154b8d4e4f', '30da95e0971b707357b5', 'b59cbcade2f5a99a2a7c'];D;True
+ISG-MCQ-068;hybrid;D;D;D;True;False;['78de1f3274c209d33d5b', '066bb200789b08f314ad', '333fb805ca154b8d4e4f'];D;True
+ISG-MCQ-069;bm25;A;A;A;True;False;['5d01d5eda334ccfea853', 'c64777ac914275fdaf8a', 'b6658f14e04a0751cabe'];A;True
+ISG-MCQ-069;dense;A;A;A;True;False;['5d01d5eda334ccfea853', 'e04a071b51ef50e201b4', '1411a3938ddde638b23c'];A;True
+ISG-MCQ-069;hybrid;A;A;A;True;False;['5d01d5eda334ccfea853', 'e04a071b51ef50e201b4', 'f4ec935cd5916bbf1c53'];A;True
+ISG-MCQ-070;bm25;C;C;C;True;False;['51b502dee18dccba40ff', '71ac0f99103e2416697d', 'bf1bae8ccd9970189494'];C;True
+ISG-MCQ-070;dense;C;C;C;True;False;['93465713f8c9777543dd', '8a19b563ae294b909f1b', 'd7d48d042495d206202a'];C;True
+ISG-MCQ-070;hybrid;C;C;C;True;False;['93465713f8c9777543dd', '71ac0f99103e2416697d', '529b29db42a4f66bad69'];C;True
+ISG-MCQ-071;bm25;C;C;C;True;False;['4bc310f8e2bdcfae26e8', '92140a8afbd5cddc5cbf', '3734598eaa52f47770ad'];C;True
+ISG-MCQ-071;dense;C;C;C;True;False;['92140a8afbd5cddc5cbf', '4bc310f8e2bdcfae26e8', 'ade526ab379d8bb8d998'];C;True
+ISG-MCQ-071;hybrid;C;C;C;True;False;['4bc310f8e2bdcfae26e8', '92140a8afbd5cddc5cbf', 'ade526ab379d8bb8d998'];C;True
+ISG-MCQ-072;bm25;"C
+
+**Açıklama:**";;A;False;False;['871177f0eccbaeb872d5', '70d4e5851c79f0e4eeab', '8c4937fa84aae3301e11'];C;False
+ISG-MCQ-072;dense;C;C;A;False;False;['871177f0eccbaeb872d5', 'b59cbcade2f5a99a2a7c', 'aa97fffdc847163f1c48'];C;False
+ISG-MCQ-072;hybrid;"C
+
+**Açıklama:**";;A;False;False;['871177f0eccbaeb872d5', 'e52215acc98b2b3d69b4', '066bb200789b08f314ad'];C;False
+ISG-MCQ-073;bm25;D;D;D;True;False;['14f99c00075933ebc3cc', '6e6628cfba2fcd6a3852', '0844ec67948a6b2340fc'];D;True
+ISG-MCQ-073;dense;D;D;D;True;False;['14f99c00075933ebc3cc', '92140a8afbd5cddc5cbf', 'ea3ae4a994edf543eb10'];D;True
+ISG-MCQ-073;hybrid;D;D;D;True;False;['14f99c00075933ebc3cc', '6e6628cfba2fcd6a3852', 'ade526ab379d8bb8d998'];D;True
+ISG-MCQ-074;bm25;C;C;C;True;False;['f7dec8743aa5e62779e2', '3734598eaa52f47770ad', '4ef28ead7e772bcff5df'];C;True
+ISG-MCQ-074;dense;C;C;C;True;False;['a712a7871951fe867a18', '4ef28ead7e772bcff5df', '781285983fce3e25d82a'];C;True
+ISG-MCQ-074;hybrid;B;B;C;False;False;['a712a7871951fe867a18', '4ef28ead7e772bcff5df', 'ae93c1f05cb8b0dfb661'];B;False
+ISG-MCQ-075;bm25;D;D;D;True;False;['88849f23bbde6d9f2394', 'bccd0ad4ec2a68706fd4', '491b207407ce65365680'];D;True
+ISG-MCQ-075;dense;D;D;D;True;False;['ea3ae4a994edf543eb10', '92140a8afbd5cddc5cbf', '08b34a4b93e36c06932a'];D;True
+ISG-MCQ-075;hybrid;B;B;D;False;False;['ea3ae4a994edf543eb10', '92140a8afbd5cddc5cbf', 'c273e31bcec1ac626d2b'];B;False
+ISG-MCQ-076;bm25;D;D;C;False;False;['c4111bf257c8796d3c10', '4c68351241da0bd8bfdb', '587f81031c4db8174330'];D;False
+ISG-MCQ-076;dense;D;D;C;False;False;['587f81031c4db8174330', '8a19b563ae294b909f1b', 'e06bfdb5205e90326939'];D;False
+ISG-MCQ-076;hybrid;"D
+
+**Açıklama:**";;C;False;False;['587f81031c4db8174330', '1988af9deabab96ce994', 'c4111bf257c8796d3c10'];D;False
+ISG-MCQ-077;bm25;B;B;B;True;False;['1f9bc36a371e7e5e1df2', '014f0abec1298bee6bec', '0f0e2c2fb37e7c31b0ef'];B;True
+ISG-MCQ-077;dense;A;A;B;False;False;['31139d4827c92f341afa', 'd4ecc836642ca09c7953', '34872466ed0a8b630517'];A;False
+ISG-MCQ-077;hybrid;B;B;B;True;False;['31139d4827c92f341afa', 'd4ecc836642ca09c7953', '0f0e2c2fb37e7c31b0ef'];B;True
+ISG-MCQ-078;bm25;"B
+
+**Açıklama:**";;B;False;False;['9640e3c221e5ddaa5132', '78de1f3274c209d33d5b', '2b3be089a96d3c477abb'];B;True
+ISG-MCQ-078;dense;B;B;B;True;False;['433b304c000f1ad3a96c', 'bccd0ad4ec2a68706fd4', 'a4643d9a0aa99aa9f833'];B;True
+ISG-MCQ-078;hybrid;B;B;B;True;False;['b6658f14e04a0751cabe', '1367c44cbcce9d333433', 'bccd0ad4ec2a68706fd4'];B;True
+ISG-MCQ-079;bm25;C;C;C;True;False;['676e63503d0fac332dbb', 'eaa591197eaf12fcfdcb', '62372756d9d8edacfc5d'];C;True
+ISG-MCQ-079;dense;C;C;C;True;False;['eaa591197eaf12fcfdcb', '676e63503d0fac332dbb', '62372756d9d8edacfc5d'];C;True
+ISG-MCQ-079;hybrid;C;C;C;True;False;['676e63503d0fac332dbb', 'eaa591197eaf12fcfdcb', '62372756d9d8edacfc5d'];C;True
+ISG-MCQ-080;bm25;B;B;B;True;False;['7ba808c9401c8916a688', 'ab2190286d7d560790f8', 'cd037818ffc8bc2ceaaa'];B;True
+ISG-MCQ-080;dense;B;B;B;True;False;['7ba808c9401c8916a688', 'd4ecc836642ca09c7953', '9694350c9e449afeb8e0'];B;True
+ISG-MCQ-080;hybrid;A;A;B;False;False;['7ba808c9401c8916a688', '9694350c9e449afeb8e0', 'd4ecc836642ca09c7953'];A;False
+ISG-MCQ-081;bm25;A;A;D;False;False;['f4cc260c2e13f46ed5a4', '34872466ed0a8b630517', '92140a8afbd5cddc5cbf'];A;False
+ISG-MCQ-081;dense;D;D;D;True;False;['e06bfdb5205e90326939', '34872466ed0a8b630517', 'aef02d0c95dfeb81b6e2'];D;True
+ISG-MCQ-081;hybrid;A;A;D;False;False;['34872466ed0a8b630517', 'e06bfdb5205e90326939', 'aef02d0c95dfeb81b6e2'];A;False
+ISG-MCQ-082;bm25;D;D;D;True;False;['bf1bae8ccd9970189494', '71ac0f99103e2416697d', '130ef132cfc02c2e94f6'];D;True
+ISG-MCQ-082;dense;C;C;D;False;False;['30da95e0971b707357b5', '154418e3419e334beb46', '8c68bc19e877e68c4ed6'];C;False
+ISG-MCQ-082;hybrid;C;C;D;False;False;['8c68bc19e877e68c4ed6', 'bf1bae8ccd9970189494', '30da95e0971b707357b5'];C;False
+ISG-MCQ-083;bm25;A;A;A;True;False;['b1690dab8381f7e98063', '4bc310f8e2bdcfae26e8', 'bccd0ad4ec2a68706fd4'];A;True
+ISG-MCQ-083;dense;A;A;A;True;False;['c0493c5ef4833b2c8c9f', '54049c72f32765e1caa7', 'aef02d0c95dfeb81b6e2'];A;True
+ISG-MCQ-083;hybrid;A;A;A;True;False;['54049c72f32765e1caa7', 'bccd0ad4ec2a68706fd4', 'b59cbcade2f5a99a2a7c'];A;True
+ISG-MCQ-084;bm25;C;C;D;False;False;['c4111bf257c8796d3c10', 'd4c60855edb2e3abfb46', '6e6628cfba2fcd6a3852'];C;False
+ISG-MCQ-084;dense;C;C;D;False;False;['35699f9f06bc5ce2b2c7', '87a50e0ef83c4ab612d9', 'b59cbcade2f5a99a2a7c'];C;False
+ISG-MCQ-084;hybrid;C;C;D;False;False;['c4111bf257c8796d3c10', '87a50e0ef83c4ab612d9', '6e6628cfba2fcd6a3852'];C;False
+ISG-MCQ-085;bm25;"C
+
+**Açıklama:**";;A;False;False;['529b29db42a4f66bad69', '71ac0f99103e2416697d', 'bf1bae8ccd9970189494'];C;False
+ISG-MCQ-085;dense;A;A;A;True;False;['41164560a1735d5b7cb5', '92140a8afbd5cddc5cbf', 'c273e31bcec1ac626d2b'];A;True
+ISG-MCQ-085;hybrid;A;A;A;True;False;['c273e31bcec1ac626d2b', '4bc310f8e2bdcfae26e8', 'ade526ab379d8bb8d998'];A;True
+ISG-MCQ-086;bm25;C;C;C;True;False;['41164560a1735d5b7cb5', '4369117c7260b950c45b', '7e459f01a7c621fd70c3'];C;True
+ISG-MCQ-086;dense;A;A;C;False;False;['2551cc0f10d0455fdb8a', '262785000914371dea4c', '59f2a3b9e54cbe6ecf08'];A;False
+ISG-MCQ-086;hybrid;C;C;C;True;False;['41164560a1735d5b7cb5', '59f2a3b9e54cbe6ecf08', '4369117c7260b950c45b'];C;True
+ISG-MCQ-087;bm25;D;D;D;True;False;['460d246d0d7b66c2efbf', 'e06bfdb5205e90326939', 'aa97fffdc847163f1c48'];D;True
+ISG-MCQ-087;dense;C;C;D;False;False;['aa97fffdc847163f1c48', '7e459f01a7c621fd70c3', 'e06bfdb5205e90326939'];C;False
+ISG-MCQ-087;hybrid;D;D;D;True;False;['aa97fffdc847163f1c48', 'e06bfdb5205e90326939', '7e459f01a7c621fd70c3'];D;True
+ISG-MCQ-088;bm25;A;A;D;False;False;['8fa7a333966c0ca27243', 'fcc3e3bc0e98f64620c8', '3734598eaa52f47770ad'];A;False
+ISG-MCQ-088;dense;D;D;D;True;False;['fcc3e3bc0e98f64620c8', '36e9266d45b2a1f0d07e', 'a2012c4a669fe8b52273'];D;True
+ISG-MCQ-088;hybrid;A;A;D;False;False;['fcc3e3bc0e98f64620c8', '8fa7a333966c0ca27243', 'c273e31bcec1ac626d2b'];A;False
+ISG-MCQ-089;bm25;"C
+
+**Açıklama:**";;D;False;False;['724849433123817fc300', '8c68bc19e877e68c4ed6', 'de48d0b457daf62f23c5'];C;False
+ISG-MCQ-089;dense;A;A;D;False;False;['724849433123817fc300', 'b59cbcade2f5a99a2a7c', '154418e3419e334beb46'];A;False
+ISG-MCQ-089;hybrid;A;A;D;False;False;['724849433123817fc300', 'b59cbcade2f5a99a2a7c', '8c68bc19e877e68c4ed6'];A;False
+ISG-MCQ-090;bm25;D;D;D;True;False;['efb498e308b5d217b690', 'c64777ac914275fdaf8a', '0e1aad615d52d571312e'];D;True
+ISG-MCQ-090;dense;B;B;D;False;False;['e04a071b51ef50e201b4', 'c64777ac914275fdaf8a', '587f81031c4db8174330'];B;False
+ISG-MCQ-090;hybrid;A;A;D;False;False;['c64777ac914275fdaf8a', 'be7f23340f29b5e92261', '587f81031c4db8174330'];A;False
+ISG-MCQ-091;bm25;A;A;B;False;True;['fcc3e3bc0e98f64620c8', '31f203f149e57ffd3578', '9f70114ed317491f18fe'];A;False
+ISG-MCQ-091;dense;D;D;B;False;True;['fcc3e3bc0e98f64620c8', 'a2012c4a669fe8b52273', '36e9266d45b2a1f0d07e'];D;False
+ISG-MCQ-091;hybrid;A;A;B;False;True;['fcc3e3bc0e98f64620c8', '31f203f149e57ffd3578', '9f70114ed317491f18fe'];A;False
+ISG-MCQ-092;bm25;B;B;D;False;False;['13773695977cfe22403d', '3dde46c49196b88cbc1c', '4c68351241da0bd8bfdb'];B;False
+ISG-MCQ-092;dense;D;D;D;True;False;['7e462ebecd3286a643bf', 'ab2190286d7d560790f8', '3dde46c49196b88cbc1c'];D;True
+ISG-MCQ-092;hybrid;D;D;D;True;False;['3dde46c49196b88cbc1c', 'c0f8b7ecb151fa8be8d3', '4b7691c41fa1108379d6'];D;True
+ISG-MCQ-093;bm25;A;A;D;False;False;['3dde46c49196b88cbc1c', '16cab4ce93a320b3784a', '2551cc0f10d0455fdb8a'];A;False
+ISG-MCQ-093;dense;A;A;D;False;False;['3dde46c49196b88cbc1c', '59f2a3b9e54cbe6ecf08', '2551cc0f10d0455fdb8a'];A;False
+ISG-MCQ-093;hybrid;B;B;D;False;False;['3dde46c49196b88cbc1c', '2551cc0f10d0455fdb8a', '59f2a3b9e54cbe6ecf08'];B;False
+ISG-MCQ-094;bm25;A;A;A;True;False;['f4cc260c2e13f46ed5a4', 'de48d0b457daf62f23c5', 'ea20311e40ece70c2bc3'];A;True
+ISG-MCQ-094;dense;A;A;A;True;False;['de48d0b457daf62f23c5', '491b207407ce65365680', 'bb8ea6e883adde363dca'];A;True
+ISG-MCQ-094;hybrid;A;A;A;True;False;['de48d0b457daf62f23c5', '491b207407ce65365680', '68a8c545e5690ffa9873'];A;True
+ISG-MCQ-095;bm25;C;C;D;False;False;['c2a0bbe4a5b822d8411f', '7e459f01a7c621fd70c3', 'b59cbcade2f5a99a2a7c'];C;False
+ISG-MCQ-095;dense;C;C;D;False;False;['59f2a3b9e54cbe6ecf08', 'eaca6ffabbb3dbf8cd8d', 'c2a0bbe4a5b822d8411f'];C;False
+ISG-MCQ-095;hybrid;C;C;D;False;False;['c2a0bbe4a5b822d8411f', '59f2a3b9e54cbe6ecf08', 'cd037818ffc8bc2ceaaa'];C;False
+ISG-MCQ-096;bm25;A;A;C;False;False;['561c790387943c117f44', 'cca471274a7c2f16576a', '78de1f3274c209d33d5b'];A;False
+ISG-MCQ-096;dense;A;A;C;False;False;['cca471274a7c2f16576a', 'aa97fffdc847163f1c48', 'ad225e4ee81c724a699d'];A;False
+ISG-MCQ-096;hybrid;A;A;C;False;False;['cca471274a7c2f16576a', '561c790387943c117f44', '78de1f3274c209d33d5b'];A;False
+ISG-MCQ-097;bm25;C;C;C;True;False;['c2a0bbe4a5b822d8411f', '130ef132cfc02c2e94f6', '59f2a3b9e54cbe6ecf08'];C;True
+ISG-MCQ-097;dense;C;C;C;True;False;['59f2a3b9e54cbe6ecf08', '2551cc0f10d0455fdb8a', 'd16087cadb900a81756b'];C;True
+ISG-MCQ-097;hybrid;C;C;C;True;False;['59f2a3b9e54cbe6ecf08', 'c2a0bbe4a5b822d8411f', '49c6d5330024a4c72097'];C;True
+ISG-MCQ-098;bm25;A;A;A;True;False;['4b7691c41fa1108379d6', 'a0bdc1792935f7a9cb66', 'bccd0ad4ec2a68706fd4'];A;True
+ISG-MCQ-098;dense;A;A;A;True;False;['bccd0ad4ec2a68706fd4', '0844ec67948a6b2340fc', '13fb4dfeb27d595147ff'];A;True
+ISG-MCQ-098;hybrid;A;A;A;True;False;['bccd0ad4ec2a68706fd4', '4b7691c41fa1108379d6', '0844ec67948a6b2340fc'];A;True
+ISG-MCQ-099;bm25;D;D;C;False;False;['16e734b8e1144097b82e', '0844ec67948a6b2340fc', '87a50e0ef83c4ab612d9'];D;False
+ISG-MCQ-099;dense;A;A;C;False;False;['16e734b8e1144097b82e', 'bb8ea6e883adde363dca', 'b19d7cd94dbf78ef7fb4'];A;False
+ISG-MCQ-099;hybrid;C;C;C;True;False;['16e734b8e1144097b82e', '0844ec67948a6b2340fc', 'd4ecc836642ca09c7953'];C;True
+ISG-MCQ-100;bm25;D;D;D;True;False;['c43ffa9a353643f634ca', '857ee921dfed9c12fada', '3421885bf085e7cfe182'];D;True
+ISG-MCQ-100;dense;D;D;D;True;False;['12b99e01b2fb0e031660', '93465713f8c9777543dd', '857ee921dfed9c12fada'];D;True
+ISG-MCQ-100;hybrid;D;D;D;True;False;['857ee921dfed9c12fada', 'c43ffa9a353643f634ca', '93465713f8c9777543dd'];D;True
+ISG-MCQ-101;bm25;A;A;D;False;False;['ff9020909d83b924dafc', '78de1f3274c209d33d5b', '8c4937fa84aae3301e11'];A;False
+ISG-MCQ-101;dense;A;A;D;False;False;['00d5347d01b3b8959dba', '30da95e0971b707357b5', 'ae93c1f05cb8b0dfb661'];A;False
+ISG-MCQ-101;hybrid;A;A;D;False;False;['00d5347d01b3b8959dba', '30da95e0971b707357b5', 'ae93c1f05cb8b0dfb661'];A;False
+ISG-MCQ-102;bm25;"D
+
+**Açıklama:**";;C;False;False;['066bb200789b08f314ad', 'aa97fffdc847163f1c48', 'ab7c718196d39323a000'];D;False
+ISG-MCQ-102;dense;C;C;C;True;False;['aa97fffdc847163f1c48', '7863c420b40c35561c5b', 'ad225e4ee81c724a699d'];C;True
+ISG-MCQ-102;hybrid;C;C;C;True;False;['aa97fffdc847163f1c48', 'ab7c718196d39323a000', '066bb200789b08f314ad'];C;True
+ISG-MCQ-103;bm25;"D
+
+**Açıklama:**";;A;False;False;['ad225e4ee81c724a699d', '86af376ad9c8a08be539', 'e3994206c1b46c089e6b'];D;False
+ISG-MCQ-103;dense;A;A;A;True;False;['5b53732b920e1ec3774d', '4979fbb79d1bc2238441', '4486c49170cb7e9f3154'];A;True
+ISG-MCQ-103;hybrid;D;D;A;False;False;['5b53732b920e1ec3774d', 'd27a2f8cb0eb92feccd3', 'ad225e4ee81c724a699d'];D;False
+ISG-MCQ-104;bm25;C;C;B;False;False;['13773695977cfe22403d', 'cc6624ea1d7c0a9473e9', 'cdea4bcb6647002411a0'];C;False
+ISG-MCQ-104;dense;C;C;B;False;False;['34872466ed0a8b630517', 'd4ecc836642ca09c7953', '781285983fce3e25d82a'];C;False
+ISG-MCQ-104;hybrid;D;D;B;False;False;['d4ecc836642ca09c7953', '066bb200789b08f314ad', 'da3aa0e5c4c11a380e0f'];D;False
+ISG-MCQ-105;bm25;D;D;A;False;False;['bccd0ad4ec2a68706fd4', 'ae93c1f05cb8b0dfb661', '3421885bf085e7cfe182'];D;False
+ISG-MCQ-105;dense;A;A;A;True;False;['ae93c1f05cb8b0dfb661', 'a4643d9a0aa99aa9f833', 'cb93c45f35c59c1ec4db'];A;True
+ISG-MCQ-105;hybrid;C;C;A;False;False;['ae93c1f05cb8b0dfb661', 'c13fde25331bb85b97c7', 'bccd0ad4ec2a68706fd4'];C;False
+ISG-MCQ-106;bm25;D;D;D;True;False;['86af376ad9c8a08be539', '587f81031c4db8174330', '703defacbb9275a4f59a'];D;True
+ISG-MCQ-106;dense;D;D;D;True;False;['14b46dbb9708b881765f', 'ae93c1f05cb8b0dfb661', '5775f9a2f89de198d067'];D;True
+ISG-MCQ-106;hybrid;D;D;D;True;False;['86af376ad9c8a08be539', 'ae93c1f05cb8b0dfb661', 'cc6624ea1d7c0a9473e9'];D;True
+ISG-MCQ-107;bm25;D;D;A;False;False;['4b7691c41fa1108379d6', 'bf1bae8ccd9970189494', '066bb200789b08f314ad'];D;False
+ISG-MCQ-107;dense;D;D;A;False;False;['4b7691c41fa1108379d6', '93465713f8c9777543dd', '9c52ad7d0ccb118ba321'];D;False
+ISG-MCQ-107;hybrid;D;D;A;False;False;['4b7691c41fa1108379d6', 'ab2190286d7d560790f8', '3ff347f94c1d4e85efcf'];D;False
+ISG-MCQ-108;bm25;C;C;A;False;False;['d4c60855edb2e3abfb46', 'e7d3cde009d14feef3b7', '6f3f5289f1d9b97c861b'];C;False
+ISG-MCQ-108;dense;C;C;A;False;False;['d4c60855edb2e3abfb46', '8fa7a333966c0ca27243', 'e52215acc98b2b3d69b4'];C;False
+ISG-MCQ-108;hybrid;C;C;A;False;False;['d4c60855edb2e3abfb46', '8fa7a333966c0ca27243', 'e7d3cde009d14feef3b7'];C;False
+ISG-MCQ-109;bm25;B;B;B;True;False;['16e734b8e1144097b82e', 'e7d3cde009d14feef3b7', '6f3f5289f1d9b97c861b'];B;True
+ISG-MCQ-109;dense;B;B;B;True;False;['458741db0f936befb809', '16e734b8e1144097b82e', '34872466ed0a8b630517'];B;True
+ISG-MCQ-109;hybrid;B;B;B;True;False;['16e734b8e1144097b82e', 'cf3a519a1debc189b3d5', 'd4ecc836642ca09c7953'];B;True
+ISG-MCQ-110;bm25;A;A;B;False;False;['529b29db42a4f66bad69', 'bf1bae8ccd9970189494', '71ac0f99103e2416697d'];A;False
+ISG-MCQ-110;dense;C;C;B;False;False;['e7d3cde009d14feef3b7', '154418e3419e334beb46', '0ae4e625d1ce258367d6'];C;False
+ISG-MCQ-110;hybrid;A;A;B;False;False;['e7d3cde009d14feef3b7', '529b29db42a4f66bad69', 'bf1bae8ccd9970189494'];A;False
+ISG-MCQ-111;bm25;C;C;C;True;False;['529b29db42a4f66bad69', '93465713f8c9777543dd', '4ef28ead7e772bcff5df'];C;True
+ISG-MCQ-111;dense;C;C;C;True;False;['93465713f8c9777543dd', '9c52ad7d0ccb118ba321', '12b99e01b2fb0e031660'];C;True
+ISG-MCQ-111;hybrid;C;C;C;True;False;['93465713f8c9777543dd', '12b99e01b2fb0e031660', '529b29db42a4f66bad69'];C;True
+ISG-MCQ-112;bm25;"D
+
+**Açıklama:**";;D;False;False;['2980f069e3860a6bbc79', '3421885bf085e7cfe182', '5b53732b920e1ec3774d'];D;True
+ISG-MCQ-112;dense;"D
+
+**Açıklama:**";;D;False;False;['2980f069e3860a6bbc79', 'aa97fffdc847163f1c48', '70d4e5851c79f0e4eeab'];D;True
+ISG-MCQ-112;hybrid;"D
+
+**Açıklama:**";;D;False;False;['2980f069e3860a6bbc79', '5b53732b920e1ec3774d', 'd27a2f8cb0eb92feccd3'];D;True
+ISG-MCQ-113;bm25;A;A;A;True;False;['a0bdc1792935f7a9cb66', 'aa97fffdc847163f1c48', '724849433123817fc300'];A;True
+ISG-MCQ-113;dense;A;A;A;True;False;['b59cbcade2f5a99a2a7c', 'e52215acc98b2b3d69b4', '8c4937fa84aae3301e11'];A;True
+ISG-MCQ-113;hybrid;A;A;A;True;False;['aa97fffdc847163f1c48', '8c4937fa84aae3301e11', 'e52215acc98b2b3d69b4'];A;True
+ISG-MCQ-114;bm25;C;C;C;True;False;['9c52ad7d0ccb118ba321', 'b59cbcade2f5a99a2a7c', '92140a8afbd5cddc5cbf'];C;True
+ISG-MCQ-114;dense;C;C;C;True;False;['92140a8afbd5cddc5cbf', 'ef29dd6d13846d66f778', '75cd0d79fc496451d2b2'];C;True
+ISG-MCQ-114;hybrid;C;C;C;True;False;['92140a8afbd5cddc5cbf', 'ade526ab379d8bb8d998', 'c273e31bcec1ac626d2b'];C;True
+ISG-MCQ-115;bm25;A;A;D;False;False;['b237e252fcf98219441f', 'bb8ea6e883adde363dca', '0e1aad615d52d571312e'];A;False
+ISG-MCQ-115;dense;A;A;D;False;False;['b237e252fcf98219441f', 'e06bfdb5205e90326939', '89aa0a7b3fa8e00ef8c7'];A;False
+ISG-MCQ-115;hybrid;A;A;D;False;False;['b237e252fcf98219441f', '98ebb70ed3cc82b86bcc', 'b59cbcade2f5a99a2a7c'];A;False
+ISG-MCQ-116;bm25;D;D;D;True;False;['f734a25a845373f20168', '2551cc0f10d0455fdb8a', 'c780cac17b8bc6b77adc'];D;True
+ISG-MCQ-116;dense;D;D;D;True;False;['f734a25a845373f20168', '61f70eb9cb4b107b0e37', '4979fbb79d1bc2238441'];D;True
+ISG-MCQ-116;hybrid;D;D;D;True;False;['f734a25a845373f20168', '2551cc0f10d0455fdb8a', '4bc310f8e2bdcfae26e8'];D;True
+ISG-MCQ-117;bm25;C;C;C;True;False;['ad225e4ee81c724a699d', '77a8ea01ff0ef4463af2', '7863c420b40c35561c5b'];C;True
+ISG-MCQ-117;dense;C;C;C;True;False;['7863c420b40c35561c5b', 'aa97fffdc847163f1c48', 'ad225e4ee81c724a699d'];C;True
+ISG-MCQ-117;hybrid;A;A;C;False;False;['ad225e4ee81c724a699d', '7863c420b40c35561c5b', '0e1aad615d52d571312e'];A;False
+ISG-MCQ-118;bm25;B;B;B;True;False;['460d246d0d7b66c2efbf', 'cd037818ffc8bc2ceaaa', 'cda75cad5fba439bb168'];B;True
+ISG-MCQ-118;dense;B;B;B;True;False;['41164560a1735d5b7cb5', 'cd037818ffc8bc2ceaaa', '2551cc0f10d0455fdb8a'];B;True
+ISG-MCQ-118;hybrid;B;B;B;True;False;['cd037818ffc8bc2ceaaa', '4bc310f8e2bdcfae26e8', 'cda75cad5fba439bb168'];B;True
+ISG-MCQ-119;bm25;A;A;A;True;False;['c43ffa9a353643f634ca', '4369117c7260b950c45b', 'b449ad56613bebaef3bc'];A;True
+ISG-MCQ-119;dense;A;A;A;True;False;['e52215acc98b2b3d69b4', '8c4937fa84aae3301e11', '64cccde99dae86602c70'];A;True
+ISG-MCQ-119;hybrid;A;A;A;True;False;['c43ffa9a353643f634ca', '64cccde99dae86602c70', 'e52215acc98b2b3d69b4'];A;True
+ISG-MCQ-120;bm25;C;C;A;False;False;['71ac0f99103e2416697d', '3734598eaa52f47770ad', 'bf1bae8ccd9970189494'];C;False
+ISG-MCQ-120;dense;A;A;A;True;False;['e06bfdb5205e90326939', '34872466ed0a8b630517', 'b0d79059e5f80b576de7'];A;True
+ISG-MCQ-120;hybrid;A;A;A;True;False;['e06bfdb5205e90326939', '34872466ed0a8b630517', 'ae93c1f05cb8b0dfb661'];A;True
+ISG-MCQ-121;bm25;A;A;A;True;False;['9640e3c221e5ddaa5132', '16cab4ce93a320b3784a', 'c780cac17b8bc6b77adc'];A;True
+ISG-MCQ-121;dense;A;A;A;True;False;['e52215acc98b2b3d69b4', '4e5b741fc5aada06a9c4', '8c4937fa84aae3301e11'];A;True
+ISG-MCQ-121;hybrid;A;A;A;True;False;['9640e3c221e5ddaa5132', 'e52215acc98b2b3d69b4', 'c780cac17b8bc6b77adc'];A;True
+ISG-MCQ-122;bm25;A;A;D;False;False;['5d01d5eda334ccfea853', '86af376ad9c8a08be539', 'bccd0ad4ec2a68706fd4'];A;False
+ISG-MCQ-122;dense;A;A;D;False;False;['bccd0ad4ec2a68706fd4', '0844ec67948a6b2340fc', 'a3cbc972a2027119a07e'];A;False
+ISG-MCQ-122;hybrid;A;A;D;False;False;['bccd0ad4ec2a68706fd4', '491b207407ce65365680', 'b59cbcade2f5a99a2a7c'];A;False
+ISG-MCQ-123;bm25;A;A;B;False;False;['cc6624ea1d7c0a9473e9', 'bf1bae8ccd9970189494', '71ac0f99103e2416697d'];A;False
+ISG-MCQ-123;dense;B;B;B;True;False;['cc6624ea1d7c0a9473e9', 'c06732b5ec6f62ef1495', 'ade526ab379d8bb8d998'];B;True
+ISG-MCQ-123;hybrid;A;A;B;False;False;['cc6624ea1d7c0a9473e9', 'bf1bae8ccd9970189494', 'cdea4bcb6647002411a0'];A;False
+ISG-MCQ-124;bm25;A;A;A;True;False;['51b502dee18dccba40ff', '8e1c08b7572999a6d8ea', 'a712a7871951fe867a18'];A;True
+ISG-MCQ-124;dense;A;A;A;True;False;['a712a7871951fe867a18', 'd2c3f3c9ea275a85dbce', 'd3af635ee8ec257facf1'];A;True
+ISG-MCQ-124;hybrid;C;C;A;False;False;['a712a7871951fe867a18', 'd2c3f3c9ea275a85dbce', '8e1c08b7572999a6d8ea'];C;False
+ISG-MCQ-125;bm25;C;C;D;False;True;['0844ec67948a6b2340fc', '65b200edc0bb12835567', '7e459f01a7c621fd70c3'];C;False
+ISG-MCQ-125;dense;A;A;D;False;True;['65b200edc0bb12835567', 'eeb6f1f1b953ead0cc7f', '1f9bc36a371e7e5e1df2'];A;False
+ISG-MCQ-125;hybrid;C;C;D;False;True;['65b200edc0bb12835567', '0844ec67948a6b2340fc', '587f81031c4db8174330'];C;False
+ISG-MCQ-126;bm25;C;C;B;False;False;['c2a0bbe4a5b822d8411f', '12b99e01b2fb0e031660', '4bc310f8e2bdcfae26e8'];C;False
+ISG-MCQ-126;dense;B;B;B;True;False;['12b99e01b2fb0e031660', '93465713f8c9777543dd', 'ab2190286d7d560790f8'];B;True
+ISG-MCQ-126;hybrid;B;B;B;True;False;['12b99e01b2fb0e031660', '93465713f8c9777543dd', '59f2a3b9e54cbe6ecf08'];B;True
+ISG-MCQ-127;bm25;C;C;D;False;False;['7ba626c077b283fef5a7', 'df8ecdc8ceb61394b125', 'ff9020909d83b924dafc'];C;False
+ISG-MCQ-127;dense;D;D;D;True;False;['587f81031c4db8174330', 'ff9020909d83b924dafc', 'e06bfdb5205e90326939'];D;True
+ISG-MCQ-127;hybrid;D;D;D;True;False;['ff9020909d83b924dafc', '587f81031c4db8174330', 'df8ecdc8ceb61394b125'];D;True
+ISG-MCQ-128;bm25;C;C;C;True;False;['4b7691c41fa1108379d6', '37cbfa6388c7e89dcafe', 'a4bdf024901def1acebb'];C;True
+ISG-MCQ-128;dense;C;C;C;True;False;['37cbfa6388c7e89dcafe', '4b7691c41fa1108379d6', '93465713f8c9777543dd'];C;True
+ISG-MCQ-128;hybrid;C;C;C;True;False;['4b7691c41fa1108379d6', '37cbfa6388c7e89dcafe', 'aa97fffdc847163f1c48'];C;True
+ISG-MCQ-129;bm25;B;B;B;True;False;['b1690dab8381f7e98063', '9640e3c221e5ddaa5132', 'b449ad56613bebaef3bc'];B;True
+ISG-MCQ-129;dense;D;D;B;False;False;['b1690dab8381f7e98063', '6e6628cfba2fcd6a3852', 'b570c2a1a4f2ace23fc3'];D;False
+ISG-MCQ-129;hybrid;A;A;B;False;False;['b1690dab8381f7e98063', '6e6628cfba2fcd6a3852', 'a59dcdcbb95f86221b45'];A;False
+ISG-MCQ-130;bm25;A;A;C;False;True;['4c68351241da0bd8bfdb', '86af376ad9c8a08be539', '7e459f01a7c621fd70c3'];A;False
+ISG-MCQ-130;dense;A;A;C;False;True;['7e459f01a7c621fd70c3', 'bf1bae8ccd9970189494', '71ac0f99103e2416697d'];A;False
+ISG-MCQ-130;hybrid;A;A;C;False;True;['7e459f01a7c621fd70c3', '86af376ad9c8a08be539', '4c68351241da0bd8bfdb'];A;False
+ISG-MCQ-131;bm25;D;D;C;False;False;['51b502dee18dccba40ff', 'de48d0b457daf62f23c5', '3734598eaa52f47770ad'];D;False
+ISG-MCQ-131;dense;D;D;C;False;False;['491b207407ce65365680', '3734598eaa52f47770ad', 'a4643d9a0aa99aa9f833'];D;False
+ISG-MCQ-131;hybrid;D;D;C;False;False;['491b207407ce65365680', '3734598eaa52f47770ad', '51b502dee18dccba40ff'];D;False
+ISG-MCQ-132;bm25;D;D;D;True;False;['460d246d0d7b66c2efbf', 'd4ecc836642ca09c7953', 'a3cbc972a2027119a07e'];D;True
+ISG-MCQ-132;dense;B;B;D;False;False;['d4ecc836642ca09c7953', '460d246d0d7b66c2efbf', 'da3aa0e5c4c11a380e0f'];B;False
+ISG-MCQ-132;hybrid;A;A;D;False;False;['460d246d0d7b66c2efbf', 'd4ecc836642ca09c7953', 'da3aa0e5c4c11a380e0f'];A;False
+ISG-MCQ-133;bm25;B;B;B;True;False;['b1690dab8381f7e98063', '12b99e01b2fb0e031660', 'e8332eac0d801b5d0b6d'];B;True
+ISG-MCQ-133;dense;A;A;B;False;False;['0ae4e625d1ce258367d6', '492cf06035e944bb1e47', '12b99e01b2fb0e031660'];A;False
+ISG-MCQ-133;hybrid;B;B;B;True;False;['b1690dab8381f7e98063', '12b99e01b2fb0e031660', '492cf06035e944bb1e47'];B;True
+ISG-MCQ-134;bm25;C;C;B;False;False;['066bb200789b08f314ad', 'b449ad56613bebaef3bc', 'a4643d9a0aa99aa9f833'];C;False
+ISG-MCQ-134;dense;C;C;B;False;False;['ae93c1f05cb8b0dfb661', 'a4643d9a0aa99aa9f833', 'ff9020909d83b924dafc'];C;False
+ISG-MCQ-134;hybrid;B;B;B;True;False;['a4643d9a0aa99aa9f833', 'b449ad56613bebaef3bc', 'ae93c1f05cb8b0dfb661'];B;True
+ISG-MCQ-135;bm25;C;C;D;False;False;['51b502dee18dccba40ff', 'f734a25a845373f20168', '1988af9deabab96ce994'];C;False
+ISG-MCQ-135;dense;D;D;D;True;False;['78141824dd76f019c168', '30da95e0971b707357b5', '87601965245c08ccf486'];D;True
+ISG-MCQ-135;hybrid;D;D;D;True;False;['f734a25a845373f20168', '51b502dee18dccba40ff', '2faf5796c4e1ece9a2c4'];D;True
+ISG-MCQ-136;bm25;C;C;C;True;False;['bf1bae8ccd9970189494', 'd4c60855edb2e3abfb46', '7ba808c9401c8916a688'];C;True
+ISG-MCQ-136;dense;C;C;C;True;False;['d4ecc836642ca09c7953', '7ba808c9401c8916a688', 'e52215acc98b2b3d69b4'];C;True
+ISG-MCQ-136;hybrid;D;D;C;False;False;['7ba808c9401c8916a688', 'd4c60855edb2e3abfb46', 'd4ecc836642ca09c7953'];D;False
+ISG-MCQ-137;bm25;D;D;A;False;False;['cc6624ea1d7c0a9473e9', 'b237e252fcf98219441f', '5d01d5eda334ccfea853'];D;False
+ISG-MCQ-137;dense;A;A;A;True;False;['b237e252fcf98219441f', 'aa97fffdc847163f1c48', '612a04267c0047981cb4'];A;True
+ISG-MCQ-137;hybrid;A;A;A;True;False;['b237e252fcf98219441f', 'aa97fffdc847163f1c48', '612a04267c0047981cb4'];A;True
+ISG-MCQ-138;bm25;B;B;C;False;False;['1f9bc36a371e7e5e1df2', '561c790387943c117f44', '87758730df7f080ece6d'];B;False
+ISG-MCQ-138;dense;D;D;C;False;False;['87758730df7f080ece6d', '23675943bc5852eb81e0', '00d5347d01b3b8959dba'];D;False
+ISG-MCQ-138;hybrid;D;D;C;False;False;['87758730df7f080ece6d', 'ae93c1f05cb8b0dfb661', '00d5347d01b3b8959dba'];D;False
+ISG-MCQ-139;bm25;A;A;D;False;False;['d4c60855edb2e3abfb46', '1988af9deabab96ce994', 'e44336281951ef871f64'];A;False
+ISG-MCQ-139;dense;A;A;D;False;False;['1988af9deabab96ce994', 'e44336281951ef871f64', '2f5b48d2273b8157d89f'];A;False
+ISG-MCQ-139;hybrid;A;A;D;False;False;['1988af9deabab96ce994', 'e44336281951ef871f64', '2f5b48d2273b8157d89f'];A;False
+ISG-MCQ-140;bm25;C;C;C;True;False;['13773695977cfe22403d', 'cc6624ea1d7c0a9473e9', 'cdea4bcb6647002411a0'];C;True
+ISG-MCQ-140;dense;C;C;C;True;False;['cc6624ea1d7c0a9473e9', 'cdea4bcb6647002411a0', '13773695977cfe22403d'];C;True
+ISG-MCQ-140;hybrid;C;C;C;True;False;['cc6624ea1d7c0a9473e9', '13773695977cfe22403d', 'cdea4bcb6647002411a0'];C;True
+ISG-MCQ-141;bm25;C;C;B;False;False;['6e6628cfba2fcd6a3852', '4bc310f8e2bdcfae26e8', 'ff9020909d83b924dafc'];C;False
+ISG-MCQ-141;dense;B;B;B;True;False;['ff9020909d83b924dafc', '6e6628cfba2fcd6a3852', 'df8ecdc8ceb61394b125'];B;True
+ISG-MCQ-141;hybrid;C;C;B;False;False;['6e6628cfba2fcd6a3852', 'ff9020909d83b924dafc', '4bc310f8e2bdcfae26e8'];C;False
+ISG-MCQ-142;bm25;C;C;C;True;False;['fcc3e3bc0e98f64620c8', '066bb200789b08f314ad', '31f203f149e57ffd3578'];C;True
+ISG-MCQ-142;dense;C;C;C;True;False;['fcc3e3bc0e98f64620c8', 'a2012c4a669fe8b52273', '36e9266d45b2a1f0d07e'];C;True
+ISG-MCQ-142;hybrid;C;C;C;True;False;['fcc3e3bc0e98f64620c8', 'c10ad73b2514e6fb6436', '9f70114ed317491f18fe'];C;True
+ISG-MCQ-143;bm25;D;D;C;False;False;['2980f069e3860a6bbc79', 'c43ffa9a353643f634ca', '587f81031c4db8174330'];D;False
+ISG-MCQ-143;dense;C;C;C;True;False;['1f9bc36a371e7e5e1df2', '587f81031c4db8174330', 'aa97fffdc847163f1c48'];C;True
+ISG-MCQ-143;hybrid;B;B;C;False;False;['1f9bc36a371e7e5e1df2', '587f81031c4db8174330', 'c43ffa9a353643f634ca'];B;False
+ISG-MCQ-144;bm25;A;A;B;False;False;['3dde46c49196b88cbc1c', '86af376ad9c8a08be539', '3734598eaa52f47770ad'];A;False
+ISG-MCQ-144;dense;A;A;B;False;False;['3dde46c49196b88cbc1c', '7e462ebecd3286a643bf', '4b7691c41fa1108379d6'];A;False
+ISG-MCQ-144;hybrid;A;A;B;False;False;['3dde46c49196b88cbc1c', '4b7691c41fa1108379d6', 'c0f8b7ecb151fa8be8d3'];A;False
+ISG-MCQ-145;bm25;"D
+
+**Açıklama:**";;B;False;False;['cc6624ea1d7c0a9473e9', '13773695977cfe22403d', '41164560a1735d5b7cb5'];D;False
+ISG-MCQ-145;dense;D;D;B;False;False;['4bc310f8e2bdcfae26e8', '2551cc0f10d0455fdb8a', '59f2a3b9e54cbe6ecf08'];D;False
+ISG-MCQ-145;hybrid;D;D;B;False;False;['4bc310f8e2bdcfae26e8', '41164560a1735d5b7cb5', '59f2a3b9e54cbe6ecf08'];D;False
+ISG-MCQ-146;bm25;C;C;C;True;False;['c273e31bcec1ac626d2b', 'ab2190286d7d560790f8', '8c4937fa84aae3301e11'];C;True
+ISG-MCQ-146;dense;C;C;C;True;False;['d7d48d042495d206202a', '12b99e01b2fb0e031660', '93465713f8c9777543dd'];C;True
+ISG-MCQ-146;hybrid;C;C;C;True;False;['c273e31bcec1ac626d2b', 'ab2190286d7d560790f8', '12b99e01b2fb0e031660'];C;True
+ISG-MCQ-147;bm25;A;A;A;True;False;['c4111bf257c8796d3c10', 'f4cc260c2e13f46ed5a4', 'd4ecc836642ca09c7953'];A;True
+ISG-MCQ-147;dense;A;A;A;True;False;['d4ecc836642ca09c7953', '34872466ed0a8b630517', '16e734b8e1144097b82e'];A;True
+ISG-MCQ-147;hybrid;A;A;A;True;False;['d4ecc836642ca09c7953', 'da3aa0e5c4c11a380e0f', 'cf3a519a1debc189b3d5'];A;True
+ISG-MCQ-148;bm25;"B
+
+Açıklama:";;B;False;False;['529b29db42a4f66bad69', '71ac0f99103e2416697d', 'bf1bae8ccd9970189494'];B;True
+ISG-MCQ-148;dense;B;B;B;True;False;['12b99e01b2fb0e031660', 'b59cbcade2f5a99a2a7c', 'b4d26f1e6239fe28a135'];B;True
+ISG-MCQ-148;hybrid;B;B;B;True;False;['12b99e01b2fb0e031660', '9878956e0aff3a30fbd2', 'da3aa0e5c4c11a380e0f'];B;True
+ISG-MCQ-149;bm25;A;A;B;False;False;['d19e8555eeebea5f0242', '82fe8f957de01e6517b6', '64cccde99dae86602c70'];A;False
+ISG-MCQ-149;dense;B;B;B;True;False;['492cf06035e944bb1e47', '36e9266d45b2a1f0d07e', 'b59cbcade2f5a99a2a7c'];B;True
+ISG-MCQ-149;hybrid;"B
+
+İş Güvenliği U";;B;False;False;['d19e8555eeebea5f0242', '492cf06035e944bb1e47', '8a14a1619899353bd668'];B;True
+ISG-MCQ-150;bm25;A;A;A;True;False;['014f0abec1298bee6bec', '3734598eaa52f47770ad', '49c6d5330024a4c72097'];A;True
+ISG-MCQ-150;dense;A;A;A;True;False;['014f0abec1298bee6bec', '8696c9d2f4fbbf1adc5c', 'b21e82afd976eab45b61'];A;True
+ISG-MCQ-150;hybrid;A;A;A;True;False;['014f0abec1298bee6bec', '8696c9d2f4fbbf1adc5c', '3734598eaa52f47770ad'];A;True
