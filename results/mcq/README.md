@@ -1,5 +1,7 @@
 # 150 soruluk çoktan seçmeli İSG deneyi
 
+[İstatistiksel değerlendirme ve güven aralıkları](stats/README.md) · [Eşleştirilmiş karşılaştırmalar](stats/paired.csv)
+
 ## V1 · Colab sonuçları
 
 Qwen3-8B 4-bit, size_1000_overlap_100, 2.267 pasaj, soru ve şıklarla arama, ilk 3 pasaj. Her yöntem aynı 150 soruyu yanıtladı.
