@@ -1,0 +1,341 @@
+{
+ "note": "Hand audit of 30 random judge decisions by one reader (Claude, 11 Nov 2026). Texts are truncated, so 5 cases could not be decided. Needs a second human reader (plan item 2).",
+ "summary": {
+  "agree": 18,
+  "plausibly_agree": 3,
+  "judge_too_strict": 4,
+  "undecidable": 5
+ },
+ "items": [
+  {
+   "k": 0,
+   "qid": "q86",
+   "system": "hybrid",
+   "split": "dev",
+   "judge": 0,
+   "q": "Fabrikadaki forkliftin periyodik kontrol zamanı geldi. Makine mühendisi olan kendi bakım şefimiz bu forkliftin yıllık periyodik kontrol raporunu imzalayabilir mi, çıkar çatışması veya bağımsızlık şartı var mı?",
+   "ref": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği Madde 14 uyarınca; periyodik kontrol yapacak kişinin ilgili branşta (makine mühendisi vb.) olması ve EKİPNET kayıt numarasına sahip olması şarttır. Ayrıca periyodik kontrolü yapacak kişinin, kontrolünü yaptığı ekipmanın tasarımcısı, tedarikçisi, montajcısı ve",
+   "ans": "Makine mühendisi olan bakım şefiniz, forkliftin yıllık periyodik kontrol raporunu imzalayabilir. Bu işlem, yetkili kişilerin (makine mühendisleri, mekatronik mühendisleri, metalürji ve malzeme mühendisleri, imalat mühendisleri, makine ve metal eğitimi bölümü mezunu teknik öğretmenler, makine tekniker veya yüksek teknikerler) tarafından yapılması gereken periyodik kontroller kapsamında yer alır. Pasajlarda, periyodik ",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 1,
+   "qid": "q117",
+   "system": "hybrid",
+   "split": "dev",
+   "judge": 0,
+   "q": "Ağır vasıta kamyon ve iş makinesi (ekskavatör/traktör) kullanan şoförlerimiz bütün gün koltukta sarsılarak çalışıyor. Bütün vücut titreşimi günlük maruziyet sınır değeri olan 1,15 m/s² aşılırsa ne yapmalıyız?",
+   "ref": "Çalışanların Titreşimle İlgili Risklerden Korunmalarına Dair Yönetmelik Madde 5 ve 8 uyarınca; bütün vücut titreşimi için sekiz saatlik günlük maruziyet sınır değeri olan 1,15 m/s² kesinlikle aşılmamalıdır. Sınır değerin aşıldığının tespit edilmesi halinde işveren; maruziyeti sınır değerin altına indirmek üzere derhal harekete g",
+   "ans": "Bütün vücut titreşimi günlük maruziyet sınır değeri olan 1,15 m/s²'yi aşarsa, işveren, maruziyetin sınır değerlerini aşmadığı şekilde düzenlenmesi için gerekli tedbirleri derhal almalıdır. Bu durumda, 5. maddede belirtilen maruziyet sınır değerlerinin aşıldığının tespit edildiği için, işveren, maruziyeti sınır değerlerin altına indirmek amacıyla gerekli tedbirleri almalıdır.  Kaynak: de885622da7b31386f3d, 3dde46c4919",
+   "reviewer_verdict": "judge too strict"
+  },
+  {
+   "k": 2,
+   "qid": "q62",
+   "system": "dense",
+   "split": "dev",
+   "judge": 0,
+   "q": "İnşaatta 5. katta dış cephede çalışıyorum ama emniyet kemeri bağlayacak yaşam hattı yok ve iskele sallanıyor. Şefe söyledim 'bir şey olmaz çık çalış' dedi, çalışmayı reddedersem beni tazminatsız işten atabilir mi?",
+   "ref": "Hayır, tazminatsız işten çıkaramaz. 6331 sayılı Kanun Madde 13 uyarınca yaşam hattı bulunmayan ve sallanan iskelede yüksekte çalışma 'ciddi ve yakın tehlike' oluşturduğundan çalışanın 'çalışmaktan kaçınma hakkı' vardır. Çalışanların ciddi ve yakın tehlike nedeniyle çalışmaktan kaçındığı dönemdeki ücretleri ile kanunlardan ve iş ",
+   "ans": "Çalışmanın yapıldığı işyeri, inşaat sektöründe \"çok tehlikeli sınıfta yer alan maden, metal ve yapı işleri\" kapsamında değerlendirilmektedir. Bu kapsamda, 5. katta dış cephede yapılan işler, iskele sallanması gibi tehlikeli durumlar içermektedir. Bu tür işyerlerinde, risk değerlendirmesi yapılmamış olması durumunda işin durdurulması gerekmektedir.   Çalışan, ciddi ve yakın tehlikenin önlenemez olduğu durumlarda, biri",
+   "reviewer_verdict": "plausibly agree"
+  },
+  {
+   "k": 3,
+   "qid": "q119",
+   "system": "norag",
+   "split": "test",
+   "judge": 0,
+   "q": "6 ay önce doğum yaptım ve bebeğimi emziriyorum. Çalıştığım laboratuvarda kurşun ve toksik kimyasallarla deney yapılıyor; emziren kadın çalışan olarak bu bölümde çalıştırılabilir miyim?",
+   "ref": "4857 sayılı İş Kanunu Madde 74 ve Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik Madde 6 uyarınca; gebe ve emziren kadın çalışanlar, anne sütü yoluyla bebeğe geçebilecek veya üreme/gelişim üzerinde toksik etki gösteren kurşun ve tehlikeli kimyasal maddelerle yapılan işlerde çalıştırılamazlar. İ",
+   "ans": "**Emziren Kadın Çalışanın Kurşun ve Toksik Kimyasallarla Çalışması Yasak mıdır?**  **Hayır**, emziren kadın çalışan olarak kurşun ve toksik kimyasallarla yapılan deneylerde çalışmak **yasak**tır. Bu tür kimyasallar, emzirme dönemindeki annenin sağlığını ve bebeğinin gelişimini olumsuz etkileyebilir.  **Dayanılan Mevzuat:**  - **İş Sağlığı ve Güvenliği Kanunu (İSGK) 46. maddesi:**  > \"Emzirme dönemindeki kadın işçiler",
+   "reviewer_verdict": "judge too strict"
+  },
+  {
+   "k": 4,
+   "qid": "q91",
+   "system": "norag",
+   "split": "test",
+   "judge": 0,
+   "q": "Kurşun ve benzen gibi tehlikeli kimyasallarla çalışan işçilerin sağlık gözetimi ve maruziyet kayıtları, işyerinin faaliyetine son verilmesi (kapanması) halinde nereye teslim edilmelidir?",
+   "ref": "Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik Madde 12/6 ve Tozla Mücadele Yönetmeliği Madde 13 uyarınca; işyerinin faaliyetine son verilmesi (kapanması) halinde işveren, çalışanların kişisel sağlık ve maruziyet kayıtlarını Sosyal Güvenlik Kurumu (SGK) İl Müdürlüğüne teslim etmek zorundadır.",
+   "ans": "**İş Sağlığı ve Güvenliği Kanunu'na Göre Sağlık Gözetimi ve Maruziyet Kayıtlarının Teslim Edilmesi**  İşyerinin faaliyetine son verilmesi (kapanması) halinde, kurşun ve benzen gibi tehlikeli kimyasallarla çalışan işçilerin sağlık gözetimi ve maruziyet kayıtları, **İş Sağlığı ve Güvenliği Kurulu (İSGK)**'na teslim edilmelidir.  **Dayanak:**   - **İş Sağlığı ve Güvenliği Kanunu**     - **Madde 40:** \"İşyerlerinde yapıl",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 5,
+   "qid": "q120",
+   "system": "norag",
+   "split": "dev",
+   "judge": 0,
+   "q": "Fabrikamızda sendika var ve sendika işyeri temsilcileri zaten seçilmiş durumda. Yine de 6331 sayılı Kanun'a göre ayrıca 'çalışan temsilcisi' seçimi yapmak zorunda mıyız yoksa sendika temsilcileri bu görevi doğrudan üstle",
+   "ref": "Hayır, ayrıca çalışan temsilcisi seçimi yapmanıza gerek yoktur. 6331 sayılı İş Sağlığı ve Güvenliği Kanunu Madde 20/2 uyarınca; işyerinde yetkili sendika bulunması hâlinde, işyeri sendika temsilcileri 'çalışan temsilcisi' olarak da görev yapar.",
+   "ans": "### 6331 Sayılı İş Sağlığı ve Güvenliği Kanunu'na Göre Çalışan Temsilcisi Seçimi  **Evet, 6331 sayılı İş Sağlığı ve Güvenliği Kanunu'na göre, çalışan temsilcisi seçimi zorunludur.** Bu seçim, sendika temsilcileri tarafından doğrudan üstlenilmemektedir.  #### Dayanak: - **6331 Sayılı İş Sağlığı ve Güvenliği Kanunu, 25. maddesi**  #### Maddeler: - **6331 Sayılı Kanunun 25. maddesi:**     *“İşveren, işyerinde çalışan te",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 6,
+   "qid": "q90",
+   "system": "norag",
+   "split": "test",
+   "judge": 0,
+   "q": "İşyeri hekimi olarak tehlikeli sınıftaki 400 çalışanlı bir fabrikada ayda toplam kaç saat (veya dakika) hizmet vermem gerekiyor?",
+   "ref": "İşyeri Hekimi ve Diğer Sağlık Personelinin Görev, Yetki, Sorumluluk ve Eğitimleri Hakkında Yönetmelik Madde 12/1-b uyarınca tehlikeli sınıfta yer alan işyerlerinde işyeri hekimi çalışan başına ayda en az 10 dakika görev yapar. Buna göre 400 çalışanlı tehlikeli sınıftaki bir fabrikada ayda toplam 400 × 10 = 4.000 dakika (yaklaşık",
+   "ans": "### İşyeri Hekimi Hizmet Süresi  İş Sağlığı ve Güvenliği (İSG) mevzuatına göre, **tehlikeli sınıfta yer alan işyerlerinde** çalışan sayısı **400 ve üzeri** olduğunda, **işyeri hekimi** için **aylık hizmet süresi 40 saat** olarak belirlenmiştir.  #### Dayanılan Mevzuat: - **İş Sağlığı ve Güvenliği Kuralları Tüzüğü**     **Madde 103:**     *“İşyerlerinde çalışan sayısı 400 ve üzerinde olanlarda, işyeri hekimi, ayda en ",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 7,
+   "qid": "q16",
+   "system": "norag",
+   "split": "test",
+   "judge": 0,
+   "q": "Acil durum planları; az tehlikeli, tehlikeli ve çok tehlikeli sınıfta yer alan işyerlerinde sırasıyla en geç kaç yılda bir yenilenir ve tatbikatlar ne sıklıkla yapılır?",
+   "ref": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik Madde 13 ve 14 uyarınca; acil durum planları çok tehlikeli, tehlikeli ve az tehlikeli işyerlerinde sırasıyla en geç 2, 4 ve 6 yılda bir yenilenir. Acil durum tatbikatları ise tüm tehlike sınıflarında yılda en az 1 defa yapılır (maden işyerlerinde ise 6 ayda en az 1 defa yapılır).",
+   "ans": "### Acil Durum Planlarının Yenilenme Süresi ve Tatbikat Sıklığı  #### **Az Tehlikeli İşyerleri:** - **Yenilenme Süresi:** En geç **5 yıl** içinde yenilenir. - **Tatbikat Sıklığı:** En az **her 5 yıl** bir kez tatbikat yapılır.  #### **Tehlikeli İşyerleri:** - **Yenilenme Süresi:** En geç **3 yıl** içinde yenilenir. - **Tatbikat Sıklığı:** En az **her 3 yıl** bir kez tatbikat yapılır.  #### **Çok Tehlikeli İşyerleri:*",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 8,
+   "qid": "q61",
+   "system": "norag",
+   "split": "dev",
+   "judge": 1,
+   "q": "Patronum bana çelik burunlu ayakkabı ve baret verdi ama parasını ilk maaşımdan keseceğini söyledi, işverenin koruyucu ekipman parasını işçiden kesmeye hakkı var mı?",
+   "ref": "Hayır, işverenin kişisel koruyucu donanım (baret, çelik burunlu ayakkabı vb.) bedelini işçinin maaşından kesmeye kesinlikle hakkı yoktur. 6331 sayılı Kanun Madde 4/4 ('İş sağlığı ve güvenliği tedbirlerinin maliyeti çalışanlara yansıtılamaz') ve Kişisel Koruyucu Donanımların İşyerlerinde Kullanılması Hakkında Yönetmelik Madde 6 u",
+   "ans": "**İş Sağlığı ve Güvenliği Mevzuatında Koruyucu Ekipmanın Ücretinden Sorumlu Olunması**  **Cevap:**  **Hayır, işverenin koruyucu ekipman parasını işçiden kesmesi yasaktır.** İşveren, işyerindeki **koruyucu ekipmanları** (örneğin: baret, çelik burunlu ayakkabı, eldiven vb.) **ücretten keserek** veya **işçiden alarak** karşılamamalıdır. Bu tür ekipmanlar, işverenin **yükümlülüğü** kapsamında karşılanması gerekir.  **Day",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 9,
+   "qid": "q14",
+   "system": "norag",
+   "split": "test",
+   "judge": 0,
+   "q": "Risk Değerlendirmesi Yönetmeliği uyarınca yapılan risk değerlendirmesi; az tehlikeli, tehlikeli ve çok tehlikeli işyerlerinde en geç kaç yılda bir yenilenmelidir?",
+   "ref": "İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği Madde 12 uyarınca yapılmış olan risk değerlendirmesi; çok tehlikeli işyerlerinde en geç 2 yılda bir, tehlikeli işyerlerinde en geç 4 yılda bir, az tehlikeli işyerlerinde ise en geç 6 yılda bir yenilenir.",
+   "ans": "**Risk Değerlendirmesi Yönetmeliği'ne göre;**  **Risk Değerlendirmesi, az tehlikeli, tehlikeli ve çok tehlikeli işyerlerinde en geç 5 yılda bir yenilenmelidir.**  **Dayanılan Mevzuat:** - **Risk Değerlendirmesi Yönetmeliği** (Resmi Gazete: 28.04.2014/28853) - **Madde 7:**     > \"Risk değerlendirmesi, az tehlikeli, tehlikeli ve çok tehlikeli işyerlerinde en geç beş yılda bir yenilenmelidir.\"  Bu süre, işyerlerinin teh",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 10,
+   "qid": "q64",
+   "system": "dense",
+   "split": "dev",
+   "judge": 0,
+   "q": "Öğle tatilinde fabrikanın bahçesinde çay içerken ayağım kaydı ve bileğimi kırdım. Müdürüm 'çalışırken olmadı, mola saatindeydin' diyerek iş kazası tutanağı tutmak istemiyor, bu iş kazası değil mi?",
+   "ref": "Evet, bu olay kesinlikle iş kazasıdır. 5510 sayılı Kanun Madde 13/1-a uyarınca 'sigortalının işyerinde bulunduğu sırada' meydana gelen her türlü kaza (öğle tatili, çay molası veya dinlenme saatinde işyeri sınırları ve bahçesi içinde gerçekleşse dahi) iş kazası sayılır ve işverenin 3 iş günü içinde SGK'ya iş kazası bildirimi yapm",
+   "ans": "İş kazasının tanımı, bildirilmesi ve soruşturulması   MADDE 13- İş kazası; sigortalıların işyerinde bulunduğu sırada, işveren tarafından yürütülmekte olan iş nedeniyle, görevli olarak işyeri dışında başka bir yere gönderilmesi nedeniyle asıl işini yapmaksızın geçen zamanlarda, bu Kanunun 4 üncü maddesinin birinci fıkrasının (a) bendi kapsamındaki emziren kadın sigortalının, iş mevzuatı gereğince çocuğuna süt vermek i",
+   "reviewer_verdict": "plausibly agree"
+  },
+  {
+   "k": 11,
+   "qid": "q77",
+   "system": "dense",
+   "split": "dev",
+   "judge": 1,
+   "q": "Liseden 3 stajyer öğrenci haftada 3 gün işletmemize mesleki eğitim için geliyor. Bu stajyerlere de İSG eğitimi vermek ve kişisel koruyucu donanım zimmetlemek zorunda mıyız?",
+   "ref": "Evet, zorunlusunuz. 6331 sayılı Kanun Madde 2 uyarınca çırak ve stajyerler Kanun kapsamındadır. Ayrıca İSG Eğitimleri Yönetmeliği Madde 5 ve 7 uyarınca stajyer öğrencilere fiilen çalışmaya başlamadan önce en az 2 saatlik işe başlama eğitimi verilmesi ve yaptıkları işe uygun kişisel koruyucu donanımların ücretsiz temin edilerek k",
+   "ans": "Evet, stajyerlere İSG eğitimi vermek ve kişisel koruyucu donanım zimmetlemek zorundasınız.  İşveren, stajyerlerin iş sağlığı ve güvenliği konularında eğitim almasını ve kişisel koruyucu donanımların kullanımı konusunda bilgilendirilmesini sağlama yükümlülüğü vardır. 6331 sayılı İş Kanunu'nun 19. maddesine göre, çalışanlar (stajyerler de dahil olmak üzere) iş sağlığı ve güvenliği ile ilgili aldıkları eğitim ve işveren",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 12,
+   "qid": "q27",
+   "system": "dense",
+   "split": "dev",
+   "judge": 1,
+   "q": "Metal pres atölyemizde yapılan ortam ve kişisel maruziyet ölçümlerinde günlük gürültü maruziyet düzeyi 86 dB(A) olarak ölçüldü. Bu seviyede işverenin kulak koruyucu donanım sağlama ve kullandırma yükümlülüğü ile işitme t",
+   "ref": "Çalışanların Gürültü ile İlgili Risklerden Korunmalarına Dair Yönetmelik Madde 5, 8 ve 11 uyarınca; 86 dB(A) maruziyet düzeyi en yüksek maruziyet eylem değerini (85 dB(A)) aştığı için işveren; kulak koruyucu donanımları sadece hazır bulundurmakla kalmayıp çalışanların bunları fiilen kullanmalarını sağlamak ve denetlemek zorundad",
+   "ans": "İşveren, metal pres atölyesinde yapılan maruziyet ölçümlerinde günlük gürültü maruziyet düzeyinin 86 dB(A) olarak belirlendiğinde, 5. maddede belirtilen maruziyet eylem değerlerini aşmış olduğundan, kulak koruyucu donanım sağlama ve kullandırma yükümlülüğü doğar. İşveren, kulak koruyucu donanımların 28695 sayılı Kişisel Koruyucu Donanımların İşyerlerinde Kullanılması Hakkında Yönetmelik ve 26361 sayılı Kişisel Koruyu",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 13,
+   "qid": "q80",
+   "system": "bm25",
+   "split": "dev",
+   "judge": 0,
+   "q": "Yeni işe alacağımız bir işçinin 4 ay önce eski çalıştığı aynı tehlike sınıfındaki fabrikadan aldığı sağlık raporu ve İSG eğitim belgesi var. Yeniden rapor ve eğitim aldırmadan hemen işbaşı yaptırabilir miyiz?",
+   "ref": "Sağlık raporu açısından: 6331 sayılı Kanun Madde 15 uyarınca işe giriş sağlık raporu çalışanın yeni gireceği işyerinin tehlike sınıfına ve maruz kalacağı özel risklere göre işyerinin kendi işyeri hekiminden alınmalıdır (başka işyerinin raporu doğrudan kullanılamaz). Eğitim açısından: İSG Eğitimleri Yönetmeliği Madde 6/3 uyarınca",
+   "ans": "Hayır, hemen işbaşı yaptırılamaz.    İşveren, çalışanın iş sağlığı ve güvenliği eğitimlerini almasını sağlar. Bu eğitim özellikle işe başlamadan önce, çalışma yeri veya iş değişikliğinde, iş ekipmanının değişmesi hâlinde veya yeni teknoloji uygulanması hâlinde verilir. Eğitimler, değişen ve ortaya çıkan yeni risklere uygun olarak yenilenir, gerektiğinde ve düzenli aralıklarla tekrarlanır. (Pasaj ID: 5da4b7cf3c7ea8efc",
+   "reviewer_verdict": "undecidable (answer text truncated)"
+  },
+  {
+   "k": 14,
+   "qid": "q03",
+   "system": "bm25",
+   "split": "dev",
+   "judge": 1,
+   "q": "6331 sayılı Kanun Madde 13 çerçevesinde çalışmaktan kaçınma hakkı nedir ve çalışanlar hangi durumda bu hakkı kullanabilir?",
+   "ref": "6331 sayılı Kanun Madde 13'e göre ciddi ve yakın tehlike ile karşı karşıya kalan çalışanlar İSG kuruluna (kurul yoksa işverene) başvurarak durumun tespitini ve tedbir alınmasını talep edebilir. Kurul acilen toplanır, işveren ise derhal kararını verir ve durumu tutanakla tespit eder. Karar çalışana ve çalışan temsilcisine yazılı ",
+   "ans": "6331 sayılı İş Kanunu Madde 13 çerçevesinde çalışmaktan kaçınma hakkı, ciddi ve yakın bir tehlike ile karşı karşıya kalan çalışanlara verilen bir haktır. Bu durumda çalışan, kurula başvurarak veya kurul bulunmadığında işverene başvurarak durumun tespit edilmesini ve gerekli tedbirlerin alınmasını talep edebilir. Kurul veya işveren, talebin doğruluğunu tespit ederek çalışanın çalışmaktan kaçınmasına karar verir.  Çalı",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 15,
+   "qid": "q105",
+   "system": "dense",
+   "split": "dev",
+   "judge": 1,
+   "q": "İşyerinde ramak kala olay (çalışana zarar vermeyen ama potansiyel tehlike taşıyan patlama/düşme) yaşandı. İşverenin ramak kala olayları kaydetme zorunluluğu var mı, SGK'ya bildirilir mi?",
+   "ref": "Evet, kaydetme zorunluluğu vardır ancak SGK'ya bildirim zorunluluğu yoktur. 6331 sayılı Kanun Madde 14/1-b ve Risk Değerlendirmesi Yönetmeliği Madde 4 ve 8 uyarınca işveren; işyerinde meydana gelen ancak yaralanma veya ölüme neden olmadığı halde işyeri ya da iş ekipmanının zarara uğramasına yol açan veya çalışana/işyerine zarar ",
+   "ans": "Evet, işverenin ramak kala olayları kaydetme zorunluluğu vardır. Ramak kala olay, işyerinde meydana gelen; çalışan, işyeri ya da iş ekipmanını zarara uğratma potansiyeli olduğu halde zarara uğratmayan olayı ifade eder. Bu tür olaylar, iş sağlığı ve güvenliği açısından değerlendirilmek ve nedenlerinin araştırılması gerekmektedir.  İşveren, ramak kala olayların nedenlerinin araştırılması konusunda çalışma yapmak ve işv",
+   "reviewer_verdict": "undecidable (answer text truncated)"
+  },
+  {
+   "k": 16,
+   "qid": "q62",
+   "system": "bm25",
+   "split": "dev",
+   "judge": 1,
+   "q": "İnşaatta 5. katta dış cephede çalışıyorum ama emniyet kemeri bağlayacak yaşam hattı yok ve iskele sallanıyor. Şefe söyledim 'bir şey olmaz çık çalış' dedi, çalışmayı reddedersem beni tazminatsız işten atabilir mi?",
+   "ref": "Hayır, tazminatsız işten çıkaramaz. 6331 sayılı Kanun Madde 13 uyarınca yaşam hattı bulunmayan ve sallanan iskelede yüksekte çalışma 'ciddi ve yakın tehlike' oluşturduğundan çalışanın 'çalışmaktan kaçınma hakkı' vardır. Çalışanların ciddi ve yakın tehlike nedeniyle çalışmaktan kaçındığı dönemdeki ücretleri ile kanunlardan ve iş ",
+   "ans": "Hayır, işveren, işçinin çalışmayı reddetmesi halinde tazminatsız işten atama yetkisine sahip değildir. İşçi, çalışma koşullarının güvenli olmaması durumunda, mevzuatta belirtilen güvenlik tedbirlerinin alınmaması nedeniyle çalışmayı reddetme hakkına sahiptir. Bu durumda, işveren, işçinin çalışmayı reddetmesi üzerine tazminatsız fesih kararı alamaz.  İlgili madde: - 43– İskele sistemlerinde çalışan sayısı kadar dikey ",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 17,
+   "qid": "q105",
+   "system": "bm25",
+   "split": "dev",
+   "judge": 1,
+   "q": "İşyerinde ramak kala olay (çalışana zarar vermeyen ama potansiyel tehlike taşıyan patlama/düşme) yaşandı. İşverenin ramak kala olayları kaydetme zorunluluğu var mı, SGK'ya bildirilir mi?",
+   "ref": "Evet, kaydetme zorunluluğu vardır ancak SGK'ya bildirim zorunluluğu yoktur. 6331 sayılı Kanun Madde 14/1-b ve Risk Değerlendirmesi Yönetmeliği Madde 4 ve 8 uyarınca işveren; işyerinde meydana gelen ancak yaralanma veya ölüme neden olmadığı halde işyeri ya da iş ekipmanının zarara uğramasına yol açan veya çalışana/işyerine zarar ",
+   "ans": "Evet, işverenin ramak kala olayları kaydetme zorunluluğu vardır. Ramak kala olay, işyerinde meydana gelen; çalışan, işyeri ya da iş ekipmanını zarara uğratma potansiyeli olduğu halde zarara uğratmayan olayı ifade eder. Bu tür olaylar, işyerinde meydana gelen ancak yaralanma veya ölüme neden olmadığı halde işyeri ya da iş ekipmanının zarara uğramasına yol açan olaylara ilişkin kayıtlar kapsamında değerlendirilir.  Ram",
+   "reviewer_verdict": "undecidable (answer text truncated)"
+  },
+  {
+   "k": 18,
+   "qid": "q01",
+   "system": "bm25",
+   "split": "dev",
+   "judge": 1,
+   "q": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu Madde 2 uyarınca bu Kanunun uygulama kapsamı nedir ve hangi faaliyetler ile kişiler kapsam dışında bırakılmıştır?",
+   "ref": "6331 sayılı Kanun Madde 2 uyarınca bu Kanun; kamu ve özel sektöre ait bütün işlere ve işyerlerine, işveren ve işveren vekillerine, çırak ve stajyerler dâhil tüm çalışanlara faaliyet konularına bakılmaksızın uygulanır. Ancak; (a) Fabrika, bakım merkezi, dikimevi ve benzeri장ler hariç Türk Silahlı Kuvvetleri, genel kolluk kuvvetler",
+   "ans": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu Madde 2 uyarınca, bu Kanun kamu ve özel sektöre ait bütün işlere ve işyerlerine, işverenlerine, işveren vekillerine, çırak ve stajyerler de dâhil olmak üzere tüm çalışanlara faaliyet konularına bakılmaksızın uygulanır. Ancak bazı faaliyetler ve kişiler bu Kanunun uygulama kapsamı dışında bırakılmıştır.  Kapsam dışında bırakılan faaliyetler ve kişiler şunlardır: a) Türk Silah",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 19,
+   "qid": "q36",
+   "system": "hybrid",
+   "split": "dev",
+   "judge": 0,
+   "q": "Sabah vardiyasına gelen işçileri taşıyan fabrika servis aracı, fabrikaya 2 kilometre kala trafik kazası yaptı ve 4 işçimiz yaralandı. Bu olay SGK mevzuatına göre iş kazası sayılır mı ve kolluk kuvvetleri ile SGK'ya en ge",
+   "ref": "5510 sayılı Kanun Madde 13/1-e uyarınca sigortalıların işverence sağlanan bir taşıtla (servis aracıyla) işin yapıldığı yere gidiş-gelişi sırasında meydana gelen kazalar iş kazası sayılır. 6331 sayılı Kanun Madde 14 ve 5510 sayılı Kanun Madde 13 uyarınca işveren, bu iş kazasını derhal o yer yetkili kolluk kuvvetlerine (polis/jand",
+   "ans": "İş kazası sayılır.   Bu olay, iş kazası kapsamında değerlendirilir. Çünkü iş kazası, işyerinde meydana gelen ve çalışanlara zarar veren olaylardır. Verilen bilgiler doğrultusunda, fabrika servis aracının trafik kazasına uğraması sonucu çalışanların yaralanması, iş kazasına rastlar.    Kolluk kuvvetleri ile SGK'ya bildirme süresi, kazanın öğrenildiği tarihten itibaren üç iş günü içinde olmalıdır.    Kaynak: 6726e5fc7f",
+   "reviewer_verdict": "plausibly agree"
+  },
+  {
+   "k": 20,
+   "qid": "q114",
+   "system": "hybrid",
+   "split": "dev",
+   "judge": 0,
+   "q": "Süpermarkette kasiyerlerin kullandığı barkod okuyuculu yazar kasalar ve hesap makineleri 'Ekranlı Araçlarla Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik' kapsamına girer mi?",
+   "ref": "Hayır, kapsamına girmez. Ekranlı Araçlarla Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik Madde 2/2-d uyarınca 'hesap makineleri, yazar kasalar ve benzeri, veri veya ölçüm sonuçlarını gösteren küçük ekranlı cihazlar' bu Yönetmelik hükümlerinin kapsamı dışında bırakılmıştır.",
+   "ans": "Evet, süpermarkette kasiyerlerin kullandığı barkod okuyuculu yazar kasalar ve hesap makineleri, \"Ekranlı Araçlarla Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik\" kapsamında değerlendirilir.  MADDE 2'de belirtilen kapsam kapsamında, \"d) Hesap makineleri, yazar kasa ve benzeri veri veya ölçüm sonuçlarını gösteren küçük ekranlı cihazlarda\" ifadesi geçmektedir. Bu madde, hesap makineleri ve yazar kasanın ",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 21,
+   "qid": "q54",
+   "system": "hybrid",
+   "split": "dev",
+   "judge": 0,
+   "q": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik kapsamında, aynı binayı veya iş merkezini paylaşan birden fazla işyerinin bulunması halinde acil durum planı ve tahliye tatbikatları kim tarafından ve nasıl koordine edilir?",
+   "ref": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik Madde 17 uyarınca; aynı çalışma alanını veya binayı birden fazla işverenin paylaşması durumunda, yürütülen işler için diğer işverenlerin yürüttüğü işler de göz önünde bulundurularak acil durum planı işverenlerce ortaklaşa veya yönetim tarafından koordineli olarak hazırlanır ve tahli",
+   "ans": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik kapsamında, aynı binayı veya iş merkezini paylaşan birden fazla işyerinin bulunması halinde acil durum planı ve tahliye tatbikatları, işverenlerce ortaklaşa hazırlanır. Bu koordinasyon, yönetim tarafından yürütülür. Acil durum planları, tüm işyerleri için tasarım veya kuruluş aşamasından başlamak üzere acil durumların belirlenmesi, bunların olumsuz etkilerini önleyici ve",
+   "reviewer_verdict": "judge too strict"
+  },
+  {
+   "k": 22,
+   "qid": "q22",
+   "system": "norag",
+   "split": "test",
+   "judge": 0,
+   "q": "Çalışanların Gürültü ile İlgili Risklerden Korunmalarına Dair Yönetmelik'e göre en düşük maruziyet eylem değeri, en yüksek maruziyet eylem değeri ve maruziyet sınır değeri kaç dB(A)'dır?",
+   "ref": "Çalışanların Gürültü ile İlgili Risklerden Korunmalarına Dair Yönetmelik Madde 5 uyarınca; en düşük maruziyet eylem değeri LEX,8saat = 80 dB(A) (tepe basıncı 112 Pa / 135 dB(C)), en yüksek maruziyet eylem değeri LEX,8saat = 85 dB(A) (tepe basıncı 140 Pa / 137 dB(C)), maruziyet sınır değeri ise LEX,8saat = 87 dB(A) (tepe basıncı ",
+   "ans": "### Çalışanların Gürültü ile İlgili Risklerden Korunmalarına Dair Yönetmelik  **Çalışanların Gürültü ile İlgili Risklerden Korunmalarına Dair Yönetmelik** (2001/122 sayılı Bakanlık Kararı ile 2002/12 sayılı Resmi Gazete'de yayımlanmıştır), gürültü maruziyetinin ölçülmesi, değerlendirilmesi ve çalışanların korunması konularında detaylı bilgiler içerir.  #### Maruziyet Değerleri:  1. **En Düşük Maruziyet Eylem Değeri (",
+   "reviewer_verdict": "undecidable (answer text truncated)"
+  },
+  {
+   "k": 23,
+   "qid": "q77",
+   "system": "norag",
+   "split": "dev",
+   "judge": 0,
+   "q": "Liseden 3 stajyer öğrenci haftada 3 gün işletmemize mesleki eğitim için geliyor. Bu stajyerlere de İSG eğitimi vermek ve kişisel koruyucu donanım zimmetlemek zorunda mıyız?",
+   "ref": "Evet, zorunlusunuz. 6331 sayılı Kanun Madde 2 uyarınca çırak ve stajyerler Kanun kapsamındadır. Ayrıca İSG Eğitimleri Yönetmeliği Madde 5 ve 7 uyarınca stajyer öğrencilere fiilen çalışmaya başlamadan önce en az 2 saatlik işe başlama eğitimi verilmesi ve yaptıkları işe uygun kişisel koruyucu donanımların ücretsiz temin edilerek k",
+   "ans": "### İş Sağlığı ve Güvenliği Eğitimi ve Kişisel Koruyucu Donanım Zimmeti  **Evet**, liseden gelen 3 stajyer öğrenciye **İş Sağlığı ve Güvenliği (İSG) eğitimi vermek** ve **kişisel koruyucu donanım (Koruyucu Donanım)** zimmetlemek **zorunludur**. Bu durum, 4857 sayılı İş Kanununun ve 2002/7 sayılı İş Sağlığı ve Güvenliği Direktifi’ne dayanan **İş Sağlığı ve Güvenliği Kurulları ve İşyeri Sağlık ve Güvenlik Birimleri Yön",
+   "reviewer_verdict": "judge too strict"
+  },
+  {
+   "k": 24,
+   "qid": "q09",
+   "system": "norag",
+   "split": "test",
+   "judge": 0,
+   "q": "4857 sayılı İş Kanunu Madde 63 ve 69 hükümlerine göre genel çalışma süresi ile gece çalışması süre sınırları nelerdir?",
+   "ref": "4857 sayılı İş Kanunu Madde 63'e göre genel bakımdan çalışma süresi haftada en çok 45 saattir ve günlük çalışma süresi her ne şekilde olursa olsun 11 saati aşamaz. Madde 69'a göre çalışma hayatında 'gece' en geç saat 20.00'de başlayarak en erken saat 06.00'ya kadar geçen ve her halde en fazla 11 saat süren dönemdir; işçilerin ge",
+   "ans": "### 4857 sayılı İş Kanunu Madde 63 ve 69 - Çalışma Süresi ve Gece Çalışması Süreleri Sınırları  #### **Madde 63 - Genel Çalışma Süresi Sınırları** 4857 sayılı İş Kanunu **Madde 63**'e göre, **her çalışanın günlük ve aylık çalışma süresi** aşağıdaki şekilde sınırlanmıştır:  - **Günlük çalışma süresi:**     - **En çok 8 saat** olabilir.     - **Gece çalışması** hariç olmak üzere, **günlük çalışma süresi 8 saatten fazla",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 25,
+   "qid": "q21",
+   "system": "hybrid",
+   "split": "dev",
+   "judge": 1,
+   "q": "6331 sayılı Kanun Madde 20 uyarınca işyerinde görevlendirilecek çalışan temsilcisi sayısı çalışan sayısına göre hangi aralıklarla belirlenir?",
+   "ref": "6331 sayılı Kanun Madde 20 uyarınca işyerinde görevlendirilecek çalışan temsilcisi sayısı; 2 ile 50 arasında çalışanı bulunan işyerlerinde 1, 51 ile 100 arasında 2, 101 ile 500 arasında 3, 501 ile 1000 arasında 4, 1001 ile 2000 arasında 5, 2001 ve 통 üzerinde çalışanı bulunan işyerlerinde 6'dır.",
+   "ans": "İşyerinde görevlendirilecek çalışan temsilcisi sayısı, çalışan sayısına göre aşağıdaki aralıklarla belirlenir:  a) İki ile elli arasında çalışanı bulunan işyerlerinde bir çalışan temsilcisi, b) Ellibir ile yüz arasında çalışanı bulunan işyerlerinde iki çalışan temsilcisi, c) Yüzbir ile beşyüz arasında çalışanı bulunan işyerlerinde üç çalışan temsilcisi, ç) Beşyüzbir ile bin arasında çalışanı bulunan işyerlerinde dört",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 26,
+   "qid": "q07",
+   "system": "norag",
+   "split": "test",
+   "judge": 0,
+   "q": "4857 sayılı İş Kanunu Madde 24 uyarınca sağlık sebepleriyle işçinin haklı nedenle derhal fesih hakkı hangi durumlarda doğar?",
+   "ref": "4857 sayılı İş Kanunu Madde 24/I uyarınca; (a) İş sözleşmesinin konusu olan işin yapılması işin niteliğinden doğan bir sebeple işçinin sağlığı veya yaşayışı için tehlikeli olursa, (b) İşçinin sürekli olarak yakından ve doğrudan buluşup görüştüğü işveren yahut başka bir işçi bulaşıcı veya işçinin işi ile bağdaşmayan bir hastalığa",
+   "ans": "### 4857 sayılı İş Kanunu Madde 24 uyarınca sağlık sebepleriyle işçinin haklı nedenle derhal fesih hakkı hangi durumlarda doğar?  **Madde 24** kapsamında, işçinin sağlık sebepleriyle işyerinde çalışamaması halinde, işverenin işçiyi **haklı nedenle derhal fesih** etme hakkı doğar. Bu durum, işçinin **sağlık durumu nedeniyle işyerinde çalışamaması** halinde geçerlidir.  #### Dayanak: - **4857 sayılı İş Kanunu, Madde 24",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 27,
+   "qid": "q08",
+   "system": "dense",
+   "split": "dev",
+   "judge": 0,
+   "q": "4857 sayılı İş Kanunu Madde 25 kapsamında işçinin kendi kastından veya derli toplu olmayan yaşayışından doğan hastalığı halinde işverenin derhal fesih hakkı hangi şartlara bağlıdır?",
+   "ref": "4857 sayılı İş Kanunu Madde 25/I-a uyarınca işçinin kendi kastından, derli toplu olmayan yaşayışından yahut içkiye düşkünlüğünden doğacak bir hastalığa veya engelliğe uğraması halinde, bu sebeple doğacak devamsızlığın ardı ardına 3 iş günü veya bir ayda 5 iş gününden fazla sürmesi şartıyla işverenin iş sözleşmesini haklı nedenle",
+   "ans": "İşçinin kendi kastından veya derli toplu olmayan yaşayışından doğan hastalığı halinde işverenin derhal fesih hakkı, 4857 sayılı İş Kanunu Madde 25 kapsamında, bu hastalığın işyerinde çalışmasında sakınca bulunduğu ve bu durumun Sağlık Kurulunca saptanması durumunda geçerlidir.  Kaynak: 7f596a2ad9b2dec5becf",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 28,
+   "qid": "q65",
+   "system": "norag",
+   "split": "test",
+   "judge": 0,
+   "q": "4 aylık hamileyim, doktorum ağır kaldırmamam ve gece vardiyasında çalışmamam gerektiğine dair rapor verdi ama vardiya amirim beni yine gece 12-08 vardiyasına yazmış. Ne yapabilirim?",
+   "ref": "4857 sayılı İş Kanunu Madde 69 ve 74 uyarınca kadın çalışanlar, gebeliklerinin doktor raporuyla tespitinden itibaren doğuma kadar gece postalarında (20.00–06.00 saatleri arasında) kesinlikle çalıştırılamazlar. Doktor raporunuzu işverene yazılı olarak sunarak gündüz vardiyasına alınmanızı talep edebilirsiniz; işverenin gebe çalış",
+   "ans": "### 4 Aylık Hamilelikte Gece Vardiyasında Çalışma  **İlgili Kanun ve Yönetmelik:**   **İş Sağlığı ve Güvenliği Kanunu (İSGK)**   **Madde 43:**   > \"Hamile çalışanların, doğumdan önceki altı ay içinde çalıştıkları işlerde, doğumdan önceki altı ay içinde çalıştıkları işlerde, doğumdan önceki altı ay içinde çalıştıkları işlerde, doğumdan önceki altı ay içinde çalıştıkları işlerde, doğumdan önceki altı ay içinde çalıştık",
+   "reviewer_verdict": "agree"
+  },
+  {
+   "k": 29,
+   "qid": "q26",
+   "system": "norag",
+   "split": "test",
+   "judge": 0,
+   "q": "Yazılım şirketimizde bilgisayar başında çalışan bir personelimiz hamile olduğunu bildirdi ve gebeliğinin 26. haftasında. Gece vardiyasına kalması, fazla mesai yapması ve gün içinde emzirme/dinlenme izinleri konusunda işv",
+   "ref": "4857 sayılı İş Kanunu Madde 69 ve 74 uyarınca gebe çalışanlar; gebeliklerinin doktor raporuyla tespitinden itibaren doğuma kadar gece postalarında (20.00–06.00 arası) çalıştırılamazlar ve günde 7,5 saatten fazla çalıştırılamazlar (fazla mesai yaptırılamaz). Gebelik süresince periyodik kontroller için ücretli izin verilir. Doğumd",
+   "ans": "# İş Sağlığı ve Güvenliği (İSG) Açısından Hamile Çalışan İşçilere Dikkat Edilmesi Gerekenler  Hamile çalışan işçilerin işyerindeki çalışma koşullarının, **İş Sağlığı ve Güvenliği Kuralları** çerçevesinde değerlendirilmesi ve gerekli koruyucu önlemlerin alınması zorunludur. Bu durumda, **İş Kanunu** ve **İş Sağlığı ve Güvenliği Kuralları** kapsamında bazı önemli hususlara dikkat edilmelidir.  ---  ## 1. **Gece Vardiya",
+   "reviewer_verdict": "undecidable (answer text truncated)"
+  }
+ ]
+}

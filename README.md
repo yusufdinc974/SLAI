@@ -33,15 +33,15 @@ Temel araştırma sorusu şudur:
 
 ## Veri seti ve deney tasarımı
 
-- Korpus: 6331 sayılı Kanun ve 24 yönetmelik olmak üzere yaklaşık 1.450 madde.
-- Değerlendirme seti: 250 Türkçe soru-cevap çifti.
-- Soru türleri: 150 çoktan seçmeli ÖSYM tarzı soru ve 100 açık uçlu soru.
-- Bölünme: 50 geliştirme ve 200 test sorusu; eğitim seti kullanılmaz.
-- Tüm yöntemler aynı soru seti, korpus ve model ayarlarıyla karşılaştırılır.
-- Pilot çalışmada retrieval kullanılmayan Qwen3-8B, 20 soruda %55 doğruluk
-  göstermiş ve güncel olmayan para cezası tutarları gibi uydurma bilgiler
-  üretmiştir. Bu sonuç, RAG yaklaşımının kaynaklı ve güncel cevap üretme
-  potansiyelini test etmek için başlangıç noktasıdır.
+- **Korpus:** mevzuat.gov.tr'den alınan 20 resmi belge (6331, 4857 ve 5510 sayılı 3 kanun + 17 yönetmelik), 2.267 pasaj (1000 karakter, 100 örtüşme).
+- **Değerlendirme seti:** el ile etiketlenmiş 120 doğal soru (10 kategori × 12). 115'i cevaplanabilir, 5'i korpus dışıdır. Her soru için gold madde(ler) ve referans cevap vardır (`data/answers/answers_120.json`).
+- **Bölünme (dondurulmuş):** 40 geliştirme / 80 test, kategoriye göre tabakalı, seed 20261111 (`data/eval/split_midproject.json`). Eğitim seti yoktur.
+- **Sistemler:** S0 retrieval'sız Qwen3-8B (baseline), S1 BM25 RAG, S2 dense RAG, S3 hybrid RAG. Tüm sistemlerde aynı model ve ayarlar kullanılır; fark, getirilen pasajlar ve cevabın bu pasajlara dayandırılmasını isteyen talimattır.
+- **Ölçüt:** referans cevaba göre yargıçlanan cevap doğruluğu; Hit@5, Recall@5, MRR@5; atıf doğruluğu. Aralıklar: 1.000 yeniden örneklemeli bootstrap. Protokol: `docs/eval_protocol_midproject.md`.
+- **Baseline sonucu (dondurulmuş test, n=76 cevaplanabilir soru):** %10,5 doğru (8/76), %95 aralık %3,9–18,4.
+- Eski `isg_150_kullanilabilir_qa.json` dosyası yalnızca 20 farklı soru cümlesi içerdiği için başlık sonuçlarında kullanılmaz.
+
+Çalıştırma komutları: [README_FINAL.md](README_FINAL.md) ve [docs/MIDPROJECT_README.md](docs/MIDPROJECT_README.md).
 
 ## Başarı ölçütleri
 
