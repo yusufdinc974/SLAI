@@ -65,6 +65,30 @@ def prepare_data():
         client.close()
 
 
+def stream_qwen(model, tokenizer, system_prompt, question, contexts, emit, limit=512):
+    import torch
+    from transformers import TextStreamer
+
+    class Writer(TextStreamer):
+        def on_finalized_text(self, text, stream_end=False):
+            if text:
+                emit(text)
+
+    context = "".join(f"\n[Pasaj ID: {p['passage_id']}]\n{p['text']}\n" for p in contexts)
+    messages = [
+        {"role": "system", "content": system_prompt},
+        {"role": "user", "content": f"Bağlam:\n{context}\n\nSoru: {question}"},
+    ]
+    inputs = tokenizer.apply_chat_template(
+        messages, add_generation_prompt=True, return_tensors="pt", enable_thinking=False
+    )
+    ids = (inputs if isinstance(inputs, torch.Tensor) else inputs["input_ids"]).to(model.device)
+    with torch.inference_mode():
+        model.generate(input_ids=ids, attention_mask=torch.ones_like(ids),
+                       max_new_tokens=limit, do_sample=False,
+                       streamer=Writer(tokenizer, skip_prompt=True, skip_special_tokens=True))
+
+
 def serve_model(generate):
     token = secrets.token_urlsafe(32)
 
@@ -72,15 +96,22 @@ def serve_model(generate):
         def do_POST(self):
             if self.headers.get("Authorization") != token:
                 return self.send_error(403)
+            self.send_response(200)
+            self.send_header("Content-Type", "application/x-ndjson")
+            self.end_headers()
+
+            def send(**event):
+                self.wfile.write((json.dumps(event) + "\n").encode())
+                self.wfile.flush()
+
             try:
                 q, contexts = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
-                body = json.dumps(generate(q, contexts)).encode()
+                generate(q, contexts, lambda text: send(text=text))
+                send(done=True)
+            except (BrokenPipeError, ConnectionResetError):
+                return
             except Exception as error:
-                return self.send_error(500, type(error).__name__)
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json")
-            self.end_headers()
-            self.wfile.write(body)
+                send(error=type(error).__name__)
 
         def log_message(self, *args):
             pass
@@ -94,11 +125,20 @@ def serve_model(generate):
 
 def generate_answer(question, contexts):
     import requests
-    response = requests.post(os.environ["LOCAL_QWEN"],
-                             headers={"Authorization": os.environ["LOCAL_SESSION"]},
-                             json=[question, contexts], timeout=180)
-    response.raise_for_status()
-    answer = response.json()
-    if not answer.strip():
-        raise RuntimeError("Qwen boş yanıt döndürdü.")
-    return answer
+    with requests.post(os.environ["LOCAL_QWEN"],
+                       headers={"Authorization": os.environ["LOCAL_SESSION"]},
+                       json=[question, contexts], stream=True, timeout=180) as response:
+        response.raise_for_status()
+        received = False
+        for line in response.iter_lines(chunk_size=1):
+            event = json.loads(line)
+            if "error" in event:
+                raise RuntimeError(event["error"])
+            if event.get("done"):
+                if not received:
+                    raise RuntimeError("Qwen boş yanıt döndürdü.")
+                return
+            text = event["text"]
+            received |= bool(text.strip())
+            yield text
+        raise RuntimeError("Yanıt tamamlanmadan bağlantı kesildi.")

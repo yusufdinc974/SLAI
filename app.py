@@ -1,3 +1,4 @@
+from collections.abc import Iterator
 import base64
 import importlib
 import json
@@ -354,7 +355,6 @@ if prompt:
     with st.chat_message("user"):
         st.markdown(prompt)
 
-    records, demo_index, passages = load_demo_retrieval()
     generator = load_generator()
     settings = st.session_state.chat_settings
     active_method = settings["method"] if live_retriever else "bm25"
@@ -369,6 +369,7 @@ if prompt:
                     method=active_method,
                 )
             else:
+                records, demo_index, passages = load_demo_retrieval()
                 contexts = demo_search(
                     records,
                     demo_index,
@@ -378,31 +379,38 @@ if prompt:
                     method=active_method,
                 )
 
-            if generator:
-                try:
-                    generated = generator(prompt, contexts)
-                    if isinstance(generated, dict):
-                        answer = str(generated.get("answer", "")).strip()
-                        if not answer:
-                            answer = format_demo_answer(contexts)
-                        extra_citations = generated.get("citations", [])
-                        if extra_citations:
-                            contexts = contexts + [
-                                {"passage_id": str(citation), "text": "", "title": "Model atıfı", "section_marker": "Atıf"}
-                                for citation in extra_citations
-                                if isinstance(citation, str)
-                            ]
-                    else:
-                        answer = str(generated).strip()
-                except Exception as error:
-                    answer = (
-                        "LLM üretimi çalıştırılırken bir hata oluştu.\n\n"
-                        f"`{type(error).__name__}: {error}`"
-                    )
-            else:
-                answer = format_demo_answer(contexts)
+        output = st.empty()
+        if generator:
+            try:
+                output.caption("Kaynaklar bulundu. Yanıt hazırlanıyor…")
+                generated = generator(prompt, contexts)
+                if isinstance(generated, Iterator):
+                    answer = ""
+                    for part in generated:
+                        answer += part
+                        output.markdown(answer + " ▌")
+                elif isinstance(generated, dict):
+                    answer = str(generated.get("answer", "")).strip()
+                    if not answer:
+                        answer = format_demo_answer(contexts)
+                    extra_citations = generated.get("citations", [])
+                    if extra_citations:
+                        contexts = contexts + [
+                            {"passage_id": str(citation), "text": "", "title": "Model atıfı", "section_marker": "Atıf"}
+                            for citation in extra_citations
+                            if isinstance(citation, str)
+                        ]
+                else:
+                    answer = str(generated).strip()
+            except Exception as error:
+                answer = (
+                    "LLM üretimi çalıştırılırken bir hata oluştu.\n\n"
+                    f"`{type(error).__name__}: {error}`"
+                )
+        else:
+            answer = format_demo_answer(contexts)
 
-        st.markdown(answer)
+        output.markdown(answer)
         if settings["show_sources"]:
             render_sources(contexts)
 
