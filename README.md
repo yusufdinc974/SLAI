@@ -9,6 +9,18 @@
 3. **Tümünü çalıştır** düğmesine bir kez basın. Colab GitHub uyarısı gösterirse kodu inceleyip devam edin.
 4. Son hücredeki **SLAI · Canlı sohbeti aç** bağlantısına tıklayın. Sayfada **Qwen3-8B · Canlı arama** göründüğünde sorunuzu yazın.
 
+### Sohbet ekranı
+
+<img src="slai-avatar.png" alt="SLAI piksel avatarı" width="64" height="64">
+
+Botun yeni yanıtlarında ve sohbet geçmişinde aynı [piksel avatarı](slai-avatar.png) görünür. Önce **Mevzuat pasajları aranıyor**, ardından **Kaynaklar bulundu. Yanıt hazırlanıyor** mesajını görürsünüz. Qwen metni ürettikçe yanıt parça parça ekrana gelir. Yanıt tamamlandığında kaynakları açıp ilgili pasajları okuyabilirsiniz.
+
+Akış, ilk sözcükleri daha erken görmenizi sağlar. Toplam üretim süresi soruya, yanıt uzunluğuna ve GPU’ya göre değişir. İlk açılışta BGE-M3 modelinin yüklenmesi ek süre alabilir.
+
+### Oturum ve güncellemeler
+
+Eski bir Colab oturumunda defterin hücrelerini yeniden çalıştırmak mevcut proje kopyasını kullanır. En güncel kodu ve avatarı almak için yukarıdaki defteri yeni bir çalışma zamanında açın. Önce saklamak istediğiniz yanıtları kopyalayın. Sohbet geçmişi oturumlar arasında taşınmaz.
+
 Her kullanıcı kendi Colab oturumunu açar. GitHub anahtarı, Drive bağlama veya yerel kurulum gerekmez. İlk çalıştırma model ve veri indirmeleri nedeniyle birkaç dakika sürebilir. GPU kotası ve proje arşivlerine erişim gerekir. Sohbet bağlantısı geçicidir. Ekip arkadaşlarınızla yukarıdaki **defter bağlantısını** paylaşın.
 
 Varsayılan Hybrid yöntemi BM25 ve BGE-M3 sonuçlarını birleştirir. Qwen3-8B, 2.267 pasaj arasından seçilen beş pasajla yanıt üretir. Sol menüdeki **Ayarlar** bölümünden arama yöntemi, kaynak sayısı ve kaynak görünümünü değiştirebilirsiniz. Bu defter toplu deneyleri çalıştırmaz ve canlı arama başarısız olursa demo moduna geçmez.
