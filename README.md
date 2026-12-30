@@ -1,5 +1,24 @@
 # SLAI · Team 14 | Turkish occupational health and safety law
 
+## Canlı sohbeti Colab’da çalıştırın
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yusufdinc974/SLAI/blob/main/SLAI_Live.ipynb)
+
+1. [SLAI Live defterini açın](https://colab.research.google.com/github/yusufdinc974/SLAI/blob/main/SLAI_Live.ipynb) ve Google hesabınızla giriş yapın.
+2. **Çalışma zamanı → Çalışma zamanı türünü değiştir** menüsünde **T4 GPU** seçili olsun.
+3. **Tümünü çalıştır** düğmesine bir kez basın. Colab GitHub uyarısı gösterirse kodu inceleyip devam edin.
+4. Son hücredeki **SLAI · Canlı sohbeti aç** bağlantısına tıklayın. Sayfada **Qwen3-8B · Canlı arama** göründüğünde sorunuzu yazın.
+
+Her kullanıcı kendi Colab oturumunu açar. GitHub anahtarı, Drive bağlama veya yerel kurulum gerekmez. İlk çalıştırma model ve veri indirmeleri nedeniyle birkaç dakika sürebilir. GPU kotası ve proje arşivlerine erişim gerekir. Sohbet bağlantısı geçicidir. Ekip arkadaşlarınızla yukarıdaki **defter bağlantısını** paylaşın.
+
+Varsayılan Hybrid yöntemi BM25 ve BGE-M3 sonuçlarını birleştirir. Qwen3-8B, 2.267 pasaj arasından seçilen beş pasajla yanıt üretir. Sol menüdeki **Ayarlar** bölümünden arama yöntemi, kaynak sayısı ve kaynak görünümünü değiştirebilirsiniz. Bu defter toplu deneyleri çalıştırmaz ve canlı arama başarısız olursa demo moduna geçmez.
+
+**Sorun giderme**
+GPU yoksa T4 seçimini ve kotanızı kontrol edin. Drive indirme hatasında arşiv erişimini kontrol edip tekrar deneyin. Oturum kesildiyse yeniden bağlanın. Çalışma zamanı silindiyse tüm hücreleri yeniden çalıştırın. İşiniz bitince GPU kullanımını durdurmak için çalışma zamanının bağlantısını kesin ve silin.
+
+**Yerel demo**
+Depo kökünde `python -m pip install streamlit` ve ardından `python -m streamlit run app.py` çalıştırın. Yerel demo kayıtlı pasajlarda arama yapar. Canlı Qwen için yukarıdaki Colab defterini kullanın.
+
 Hybrid retrieval raised Qwen3-8B answer accuracy from **8/76 (10.5%) to 43/76 (56.6%)** on the frozen, answerable test questions. The paired gain was 46.1 percentage points (95% bootstrap interval +32.9 to +59.2, exact McNemar p < 0.001). Hybrid did not clearly outperform dense retrieval (p = 0.064).
 
 ## Reproduce the presentation table
@@ -36,24 +55,6 @@ The mid-project files needed by the table come from commit 361f466. For the fina
 
 [Document processing](docs/dilara-calisma.md) · [Hybrid retrieval](docs/evrim-calisma.md) · [Historical project plan](docs/proposal_readme_2026-11-06.md)
 
-## Chatbot arayuzu
+## Alternatif olarak defter içinde tam ekran sohbet
 
-Chat arayuzu ve Qwen3-8B'yi ayni Colab oturumunda calistirmak icin
-[SLAI.ipynb](SLAI.ipynb) dosyasini Google Colab'da acin. GPU runtime secin,
-modeli yukleyin ve Drive'dan veri/Qdrant indirme ile Retrieval hucrelerini
-calistirin. Ardindan **Colab Chatbot Arayuzu** hucresini calistirin. Arayuz
-notebook icinde acilir; **Tam ekran** dugmesi arayuzu notebook'un uzerine
-genisletir. Tünel ya da harici API gerekmez. Canli chunk/Qdrant verisi yoksa
-hucre, kaydedilmis pasajlarla demo aramaya gecer ve bunu belirtir.
-
-Yerel makinede Streamlit arayuzunu calistirmak icin alternatif olarak:
-
-```powershell
-py -m pip install -r requirements.txt
-py -m streamlit run app.py
-```
-
-Acik ve koyu tema paletleri `.streamlit/config.toml` dosyasinda tanimlidir.
-Sag ustteki cark menusunden kaynak sayisini ve kaynak gorunumunu ayarlayin.
-Canli retrieval varsa BM25, Dense veya Hybrid arama yontemi secilebilir; demo
-modunda yalnizca BM25 secenegi gosterilir.
+[SLAI.ipynb](SLAI.ipynb) içinde GPU seçin. Kurulum, model, ayarlar, sistem mesajı, fonksiyonlar, Drive veri indirme ve Retrieval hücrelerini sırayla çalıştırın. Ardından **Colab Chatbot Arayuzu** hücresindeki **Tam ekran** düğmesini kullanın. Bu sürümde canlı indeks bulunamazsa kayıtlı pasajlarla demo arama açılır. GTÜ temalı Streamlit sürümü için sayfanın başındaki Colab bağlantısını kullanın.

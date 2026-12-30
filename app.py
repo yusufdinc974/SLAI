@@ -279,8 +279,15 @@ def save_conversation():
 initialize_state()
 
 st.html((ROOT / "theme.html").read_text(encoding="utf8"))
-live_retriever = load_live_retriever()
-mode = "Canlı arama" if live_retriever else "Demo modu"
+if os.getenv("SLAI_LIVE") == "1":
+    live_retriever = _build_live_retriever()
+    if not load_generator():
+        st.error("Qwen bağlantısı kurulamadı. Colab hücrelerini kontrol edin.")
+        st.stop()
+    mode = "Qwen3-8B · Canlı arama"
+else:
+    live_retriever = load_live_retriever()
+    mode = "Canlı arama" if live_retriever else "Demo modu"
 st.html(f'<div class="mast"><strong>SLAI</strong><span>İSG Mevzuat Asistanı</span><small>{mode}</small></div>')
 
 with st.sidebar:
