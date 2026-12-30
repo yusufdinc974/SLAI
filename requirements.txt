@@ -13,3 +13,5 @@ sentence-transformers>=3.0
 
 # Vector database (query_points API requires >= 1.10)
 qdrant-client>=1.10
+streamlit>=1.40
+ipywidgets>=8.1

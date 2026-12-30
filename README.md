@@ -35,3 +35,24 @@ The command reads saved predictions and rankings using the Python standard libra
 The mid-project files needed by the table come from commit 361f466. For the final test, 299 distinct prompts produced 304 system records on a Tesla T4. Five cases reused identical inputs. Reordering passages raised test MRR by 0.0792, below the 0.08 threshold, and cost two correct answers.
 
 [Document processing](docs/dilara-calisma.md) · [Hybrid retrieval](docs/evrim-calisma.md) · [Historical project plan](docs/proposal_readme_2026-11-06.md)
+
+## Chatbot arayuzu
+
+Chat arayuzu ve Qwen3-8B'yi ayni Colab oturumunda calistirmak icin
+[SLAI.ipynb](SLAI.ipynb) dosyasini Google Colab'da acin. GPU runtime secin,
+modeli yukleyin ve Drive'dan veri/Qdrant indirme ile Retrieval hucrelerini
+calistirin. Ardindan **Colab Chatbot Arayuzu** hucresini calistirin. Arayuz
+notebook icinde acilir; tünel ya da harici API gerekmez. Canli chunk/Qdrant
+verisi yoksa hucre, kaydedilmis pasajlarla demo aramaya gecer ve bunu belirtir.
+
+Yerel makinede Streamlit arayuzunu calistirmak icin alternatif olarak:
+
+```powershell
+py -m pip install -r requirements.txt
+py -m streamlit run app.py
+```
+
+Acik ve koyu tema paletleri `.streamlit/config.toml` dosyasinda tanimlidir.
+Sag ustteki cark menusunden kaynak sayisini ve kaynak gorunumunu ayarlayin.
+Canli retrieval varsa BM25, Dense veya Hybrid arama yontemi secilebilir; demo
+modunda yalnizca BM25 secenegi gosterilir.
