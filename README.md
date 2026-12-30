@@ -42,8 +42,9 @@ Chat arayuzu ve Qwen3-8B'yi ayni Colab oturumunda calistirmak icin
 [SLAI.ipynb](SLAI.ipynb) dosyasini Google Colab'da acin. GPU runtime secin,
 modeli yukleyin ve Drive'dan veri/Qdrant indirme ile Retrieval hucrelerini
 calistirin. Ardindan **Colab Chatbot Arayuzu** hucresini calistirin. Arayuz
-notebook icinde acilir; tünel ya da harici API gerekmez. Canli chunk/Qdrant
-verisi yoksa hucre, kaydedilmis pasajlarla demo aramaya gecer ve bunu belirtir.
+notebook icinde acilir; **Tam ekran** dugmesi arayuzu notebook'un uzerine
+genisletir. Tünel ya da harici API gerekmez. Canli chunk/Qdrant verisi yoksa
+hucre, kaydedilmis pasajlarla demo aramaya gecer ve bunu belirtir.
 
 Yerel makinede Streamlit arayuzunu calistirmak icin alternatif olarak:
 
