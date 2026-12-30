@@ -1,3 +1,4 @@
+import base64
 import importlib
 import json
 import os
@@ -8,6 +9,7 @@ import streamlit as st
 
 
 ROOT = Path(__file__).resolve().parent
+BOT_AVATAR = ROOT / "slai-avatar.png"
 SAVED_CONTEXTS = ROOT / "results" / "retrieval" / "size_1000_overlap_100" / "llm_contexts.json"
 
 if str(ROOT) not in sys.path:
@@ -276,149 +278,21 @@ def save_conversation():
 
 initialize_state()
 
-st.markdown(
-    """
-    <style>
-    :root {
-        --slai-accent: #2dd4bf;
-    }
-    [data-testid="stHeader"] {
-        background: transparent;
-    }
-    #MainMenu {
-        display: none !important;
-    }
-    [data-testid="stAppDeployButton"] {
-        display: none;
-    }
-    [data-testid="stToolbar"] {
-        background: transparent;
-    }
-    [data-testid="stSidebar"] {
-        background: #0f172a;
-        border-right: 1px solid #1e293b;
-    }
-    [data-testid="stSidebarUserContent"] {
-        padding-top: 0.75rem !important;
-    }
-    [data-testid="stSidebar"] * {
-        color: #e5e7eb;
-    }
-    [data-testid="stSidebar"] [data-testid="stAlert"] {
-        background: #1e293b !important;
-        border: 1px solid #334155 !important;
-    }
-    [data-testid="stSidebar"] [data-testid="stAlert"] * {
-        color: #e5e7eb !important;
-    }
-    [data-testid="stChatMessage"] {
-        background: transparent;
-        border: none;
-        border-radius: 16px;
-        margin-bottom: 10px;
-    }
-    [data-testid="stChatInput"] {
-        border-radius: 18px;
-        background: transparent;
-    }
-    [data-testid="stChatInput"] textarea {
-        background: transparent !important;
-        color: inherit !important;
-        caret-color: #5eead4;
-        border: none !important;
-        box-shadow: none !important;
-    }
-    [data-testid="stChatInput"] textarea::placeholder {
-        opacity: 0.65;
-    }
-    [data-testid="stChatInput"] button {
-        color: inherit;
-    }
-    [data-testid="stBottom"] {
-        background: transparent;
-        border-top: 1px solid rgba(128, 128, 128, 0.2);
-    }
-    .st-key-settings_gear {
-        display: flex;
-        justify-content: flex-end;
-        position: relative;
-        z-index: 999999;
-        transform: translateY(-7rem);
-    }
-    .st-key-settings_gear button {
-        width: 2.5rem;
-        min-height: 2.5rem;
-        padding: 0;
-        border: 0;
-        border-radius: 0.75rem;
-        background: transparent;
-        font-size: 1.35rem;
-    }
-    .st-key-settings_gear button:hover {
-        background: rgba(128, 128, 128, 0.16);
-    }
-    .stButton > button,
-    .stButton > button[kind="secondary"] {
-        border-radius: 10px;
-    }
-    .stExpander {
-        border-radius: 10px;
-    }
-    .brand {
-        display: flex;
-        align-items: center;
-        font-size: 22px;
-        font-weight: 700;
-        margin: 0 0 4px 0;
-    }
-    .brand-subtitle {
-        color: #94a3b8;
-        font-size: 12px;
-        margin-bottom: 20px;
-    }
-    .hero {
-        max-width: 760px;
-        margin: 8vh auto 24px auto;
-        text-align: center;
-    }
-    .hero h1 {
-        font-size: clamp(34px, 5vw, 52px);
-        line-height: 1.08;
-        margin-bottom: 12px;
-    }
-    .hero p {
-        font-size: 18px;
-    }
-    .sample-card {
-        border-radius: 14px;
-        padding: 14px;
-    }
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
-
+st.html((ROOT / "theme.html").read_text(encoding="utf8"))
 live_retriever = load_live_retriever()
-_, gear_column = st.columns([0.92, 0.08])
-with gear_column:
-    if st.button("⚙️", key="settings_gear", help="Ayarlar"):
-        show_settings_dialog(live_retriever)
+mode = "Canlı arama" if live_retriever else "Demo modu"
+st.html(f'<div class="mast"><strong>SLAI</strong><span>İSG Mevzuat Asistanı</span><small>{mode}</small></div>')
 
 with st.sidebar:
-    st.markdown(
-        '<div class="brand">SLAI</div>',
-        unsafe_allow_html=True,
-    )
-    st.markdown(
-        '<div class="brand-subtitle">OHS LLM Chatbot</div>',
-        unsafe_allow_html=True,
-    )
-
-    if st.button("+ Yeni sohbet", use_container_width=True):
+    logo = base64.b64encode((ROOT / "gtu.png").read_bytes()).decode()
+    st.html(f'<img class="school" alt="Gebze Teknik Üniversitesi" src="data:image/png;base64,{logo}">')
+    if st.button("Yeni sohbet", icon=":material/add:", type="primary", use_container_width=True):
         new_chat()
         st.rerun()
+    if st.button("Ayarlar", icon=":material/tune:", use_container_width=True):
+        show_settings_dialog(live_retriever)
 
-    st.markdown("### Sohbetler")
+    st.html('<div class="history">SOHBET GEÇMİŞİ</div>')
     if not st.session_state.conversations:
         st.caption("Henüz kayıtlı sohbet yok")
     else:
@@ -431,33 +305,30 @@ with st.sidebar:
                 load_conversation(index)
                 st.rerun()
 
-    st.divider()
 
 if not st.session_state.messages:
-    st.markdown(
-        """
-        <div class="hero">
-            <h1>İş sağlığı ve güvenliği mevzuatına sorun</h1>
-            <p>Mevzuat maddelerini, kapsamı ve yükümlülükleri doğal dilde araştırın.</p>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
-
+    illustration = base64.b64encode((ROOT / "helmet.svg").read_bytes()).decode()
+    st.html(f"""
+        <div class="hero"><div>
+            <div class="eyebrow">İŞ SAĞLIĞI VE GÜVENLİĞİ</div>
+            <h1>Mevzuatta ne<br>arıyorsunuz?</h1>
+            <p>Sorunuzu yazın veya aşağıdaki örneklerden birini seçerek ilgili maddeleri inceleyin.</p>
+        </div><img alt="" src="data:image/svg+xml;base64,{illustration}"></div>
+    """)
     sample_prompts = [
-        "6331 sayılı Kanun kapsamında kimler vardır?",
-        "İşverenin iş sağlığı ve güvenliği yükümlülükleri nelerdir?",
-        "İşyeri hekimi ve iş güvenliği uzmanı görevlendirileceği işyerleri hangileridir?",
+        "6331 sayılı Kanun kimleri kapsar?",
+        "İşverenin İSG yükümlülükleri nelerdir?",
+        "Hangi işyerlerinde işyeri hekimi ve İSG uzmanı gerekir?",
     ]
-    columns = st.columns(3)
-    for column, prompt in zip(columns, sample_prompts):
-        with column:
-            if st.button(prompt, use_container_width=True):
+    with st.container(key="samples"):
+        for column, prompt in zip(st.columns(3), sample_prompts):
+            if column.button(prompt, use_container_width=True):
                 st.session_state.pending_prompt = prompt
 
 
 for message in st.session_state.messages:
-    with st.chat_message(message["role"]):
+    avatar = str(BOT_AVATAR) if message["role"] == "assistant" and BOT_AVATAR.exists() else None
+    with st.chat_message(message["role"], avatar=avatar):
         st.markdown(message["content"])
         if (
             message["role"] == "assistant"
@@ -481,7 +352,7 @@ if prompt:
     settings = st.session_state.chat_settings
     active_method = settings["method"] if live_retriever else "bm25"
 
-    with st.chat_message("assistant"):
+    with st.chat_message("assistant", avatar=str(BOT_AVATAR) if BOT_AVATAR.exists() else None):
         with st.spinner("Mevzuat pasajları aranıyor..."):
             if live_retriever:
                 contexts = live_search(
@@ -534,3 +405,4 @@ if prompt:
         "contexts": contexts,
     })
     save_conversation()
+    st.rerun()

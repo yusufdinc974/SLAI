@@ -1,0 +1,61 @@
+<style>
+[data-testid=stAppViewContainer], .stApp :is(p,span:not([data-testid*=Icon]),button,input,textarea,h1,h2,h3,label), [role=dialog] p {
+ font-family:"Segoe UI",sans-serif;
+}
+#MainMenu,[data-testid=stAppDeployButton]{display:none}
+[data-testid=stHeader]{background:transparent}
+.stApp,[data-testid=stBottom] > div,[data-testid=stBottomBlockContainer]{background:#F7F9FC}
+[data-testid=stSidebar]{background:#F7F9FC;border-right:0;color:#162f50}
+[data-testid=stSidebar]::after{
+ content:"";position:absolute;inset:0 0 0 auto;width:15px;z-index:10;pointer-events:none;
+ background:linear-gradient(to right,#003782 0 5px,#F99E0D 5px 10px,#BE1238 10px 15px);
+}
+[data-testid=stChatMessage] img[data-testid=stChatMessageAvatarCustom]{
+ width:48px;height:48px;flex:none;border-radius:50%;object-fit:cover;
+}
+.school{mix-blend-mode:multiply}
+[data-testid=stSidebarUserContent]{padding-top:0!important}
+.school{width:146px;display:block;margin:0 auto 26px}
+[data-testid=stSidebar] button[kind=primary]{background:#003782;color:white;border:0;min-height:46px}
+[data-testid=stSidebar] button[kind=primary]:hover{background:#064da8}
+[data-testid=stSidebar] button[kind=secondary]{background:white;color:#193962;border:1px solid #dae3ef;justify-content:flex-start;text-align:left}
+[data-testid=stSidebar] button[kind=secondary]:hover{background:#eff5fd}
+.history,.eyebrow{font:700 12px "Segoe UI",sans-serif;letter-spacing:1.6px}
+.history{color:#536984;margin-top:18px}
+[data-testid=stMainBlockContainer],[data-testid=stBottomBlockContainer]{max-width:1080px;margin:auto;padding-inline:clamp(20px,5vw,80px)}
+[data-testid=stMainBlockContainer]{padding-top:3.6rem}
+.mast{display:flex;align-items:center;gap:15px;color:#003782;border-bottom:1px solid #dce4f0;padding-bottom:18px}
+.mast strong{font:900 26px "Segoe UI Black","Segoe UI",sans-serif;letter-spacing:-1px}
+.mast strong:after{content:".";color:#be1238}
+.mast span{border-left:1px solid #bdcce1;padding-left:15px;font-size:14px;font-weight:600}
+.mast small{margin-left:auto;color:#526985;font-size:13px}
+.mast small:before{content:"";display:inline-block;background:#f99e0d;border-radius:100%;width:8px;height:8px;margin-right:7px}
+.hero{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:clamp(28px,8vh,105px) 0 30px}
+.eyebrow{color:#be1238;display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";background:#f99e0d;width:32px;height:4px}
+.stApp .hero h1{font:900 clamp(36px,4.3vw,60px)/1.09 "Segoe UI Black","Segoe UI",sans-serif;letter-spacing:-.04em;color:#003782;margin:0;padding:16px 0}
+.hero p{font-size:17px;color:#536984;max-width:440px;margin:0}
+.hero img{width:31%;max-width:265px;flex-shrink:0}
+.st-key-samples button{background:white;color:#163458;border:1px solid #d9e2f0;box-shadow:0 4px 12px #00378208;min-height:148px;border-radius:15px;align-items:flex-start;justify-content:flex-start;text-align:left;padding:18px;transition:.18s}
+.st-key-samples button p{font-size:16px;line-height:1.4;font-weight:600}
+.st-key-samples button p:before{display:block;color:#003782;font-size:13px;font-weight:700;margin-bottom:14px;content:"01   /   Kapsam"}
+.st-key-samples [data-testid=stColumn]:nth-child(2) button p:before{content:"02   /   Yükümlülükler";color:#be1238}
+.st-key-samples [data-testid=stColumn]:nth-child(3) button p:before{content:"03   /   Görevlendirme";color:#975600}
+.st-key-samples button:hover{transform:translateY(-3px);border-color:#003782;box-shadow:0 8px 22px #00378214}
+[data-testid=stChatInput]{background:white;border:1px solid #aec2dd;border-radius:18px;box-shadow:0 5px 25px #00378210;padding:6px;color:#162f50}
+[data-testid=stChatInput] textarea{font-size:16px;color:#162f50;caret-color:#003782;background:white}
+[data-testid=stChatInput] button{background:#003782;color:white;border-radius:12px}
+[data-testid=stChatInput] button:disabled{opacity:.6}
+[data-testid=stChatMessage]{border-radius:16px}
+@media(max-width:800px){
+.hero img,.mast span{display:none}
+.hero{margin:14px 0}
+.st-key-samples button{min-height:0;padding:12px}
+.st-key-samples button p:before{margin-bottom:4px}
+}
+@media(prefers-color-scheme:dark){.stApp{color-scheme:light}}
+
+.st-key-samples button *{white-space:normal!important;overflow:visible!important;-webkit-line-clamp:unset!important}
+[data-testid=stChatInput] > div{background:white;border:none}
+@media(max-height:800px){.hero{margin:24px 0 12px}.hero img{max-width:215px}}
+</style>

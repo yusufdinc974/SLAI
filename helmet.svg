@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" role="img" aria-label="Mevzuat kitapları üzerinde iş güvenliği bareti">
+<circle cx="146" cy="113" r="105" fill="#eef4fd"/>
+<g stroke="#003782" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M21 204h242" />
+<path fill="#003782" d="M235 167H61a18 18 0 0 0 0 36h174z"/>
+<path fill="white" d="M235 173H107a12 12 0 0 0 0 24h128q-6-12 0-24Z"/>
+<path stroke="#adc5e8" d="M114 185h104"/>
+<path fill="#be1238" stroke="#be1238" d="M58 130h169a17 17 0 0 1 0 34H58z"/>
+<path fill="white" stroke="#be1238" d="M58 135h128a12 12 0 0 1 0 24H58q5-12 0-24Z"/>
+<path fill="#f99e0d" stroke="none" d="M92 146h18v32l-9-7-9 7Z"/>
+<path fill="#f99e0d" d="M76 108q0-68 67-68t67 68l14 6q8 9-5 12H70q-16-4-5-12Z"/>
+<path fill="#ffcb59" d="M126 78l-5-37q21-12 44 0l-6 37"/>
+<path fill="none" stroke="white" stroke-width="6" d="M91 94q3-21 17-31"/>
+<path d="M77 108h103m12 0h18M39 58v16m-8-8h16m178-33v22m-11-11h22"/>
+</g></svg>
